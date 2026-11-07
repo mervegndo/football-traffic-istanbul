@@ -49,3 +49,15 @@ Emre'nin repo kopyası **OneDrive içindeki "FoDS Project" klasöründe**. Senkr
 - **Depolama:** Kod GitHub'da (private). Ham veri indirenin bilgisayarında + Drive'da sıkıştırılmış yedek. İşlenmiş küçük dosyalar Drive'da. Final veri seti proje sonunda Kaggle/Zenodo.
 - **Sağlamlık kontrolleri:** placebo (±24 saat) ve deplasman testi.
 - **Pazartesi'ye iş yok:** Tüm iş Cumartesi akşamı ve Pazar 13:00'e kadar.
+
+---
+
+## 07.11 gece: veri indikten sonra alınan kararlar (v3)
+| Konu | Karar | Neden |
+|---|---|---|
+| Saat dilimi | İBB `DATE_TIME` = yerel saat (61 ayın hepsinde kontrol edildi) | Hiçbir ayda 3 saatlik kayma yok. Maç akşamı düşüşleri başlama saatine hizalı. |
+| BJK–KAS ortak hücreleri | İki stadyumda da kullanılır. Aynı gün iç saha oynanan 8 tarih (16 maç) `overlap_same_day=1`, H1 ana analizinden çıkarılır, sağlamlıkta dahil edilir. | BJK'nın kendi hücresi yok, ortak hücreler BJK panelinin %30'u. Emre: aynı gün iki maçın etkisi karışabilir. |
+| Sabit hücre paneli | Saatlerin ≥%80'inde verisi olan hücreler. Payda tüm İBB dönemi (44.592 saat). | Gelip giden hücreler halka ortalamasını yapay olarak oynatıyor. Panel %72–88 eşik aralığında aynı. Etki sonuçlarının eşiğe duyarsızlığı ayrıca test edilmeden iddia edilmez (Emre). |
+| Raporlama | H1 için halka bazında hücre sayıları raporlanır. Maç-kontrol karşılaştırmasında aynı hücrelerin kullanıldığı belirtilir. | Emre'nin önerisi |
+
+*Hâlâ öneri durumunda olanlar (rehber bölüm 4–5):* pencere kapsamı formülü, `curfews.csv` şeması, kontrol gününde kısıtlama durumunun maç günüyle aynı olması.

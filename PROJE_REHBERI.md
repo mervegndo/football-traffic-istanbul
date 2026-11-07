@@ -62,21 +62,27 @@ Koordinatlar İngilizce Wikipedia'dan alındı. Beşiktaş'ınki alınamadı, es
 
 ## 4. Kesinleşmiş tanımlar ve kurallar
 
-**Saat dilimi:** Tüm zamanlar Europe/Istanbul (UTC+3, yaz saati yok). İBB `DATE_TIME`'ın yerel saat olup olmadığı **ilk iş** olarak bilinen maç akşamlarıyla doğrulanır. Doğrulanmadan tüm aylar birleştirilmez.
+**Saat dilimi:** Tüm zamanlar Europe/Istanbul (UTC+3, 2016'dan beri yaz saati yok). **61 ayın hepsinde doğrulandı (07.11): İBB `DATE_TIME` yerel saattir.** Gerekçe: (1) hiçbir ayın hafta içi hız profilinde 3 saatlik kayma yok, normal aylarda akşam en yavaş saat 18, sabah 8; (2) `collect_ibb.py tzcheck` ile bilinen maç akşamlarında hız düşüşü başlama saatine hizalı, en büyük düşüş `rel_hour` +2/+3'te. Ayrıntı: `docs/IBB_KAPSAM_OZETI.md`. Kullanılan maç saatleri TFF verisi gelince tekrar kontrol edilecek.
 
 **Göreli saat (`rel_hour`) ve saat yuvarlama:** `rel_hour = floor(saat) − floor(kickoff)`. Yani başlama saatini içeren saatlik kutu 0'dır. Örnek: 20:45 maçında 20:00–20:59 kutusu `rel_hour = 0`. Pencereler `pre` = −3…−1, `during` = 0…+1, `post` = +2…+3.
 
 **Halka (ring):** `src/geo_utils.py → ring_cells()` ile stadyumun kendi hücresinden hesaplanır (0 = kendi hücresi, 1 = 8 komşu, 2 = sonraki 16). Kendi hücresi veride yoksa (Beşiktaş) o stadyum halka 1–2 ile temsil edilir ve bu raporda yazılır. Halka bir mahalle düzeyi göstergesidir, kesin mesafe değil.
 
+**Ortak hücreler (kesinleşti 07.11):** Beşiktaş ve Kasımpaşa halkaları 6 hücrede çakışıyor (`sxk97s, sxk97t, sxk97w, sxk97x, sxk97y, sxk97z`). Bu hücreler iki stadyumda da kullanılır: `traffic_cells.parquet`'te her stadyum için ayrı satır olarak durur, her maç kendi stadyumunun hücreleriyle analiz edilir. Kontrol günü kuralı 5 stadyumdan herhangi birinde maç olan günleri zaten çıkardığı için diğer stadyumun maçı kontrol gününe karışmaz. BJK ve KAS'ın aynı gün iç sahada oynadığı **8 tarih (16 maç: 8 BJK + 8 KAS)** `overlap_same_day = 1` ile işaretlenir. Bu maçlar **H1 ana analizinden çıkarılır**, sağlamlık kontrolünde dahil edilerek tekrar test edilir.
+
+**Sabit hücre paneli (kesinleşti 07.11):** Her stadyum için yalnızca saatlerin en az %80'inde verisi olan hücreler kullanılır. Böylece maç ve kontrol günleri **aynı hücrelerle** karşılaştırılır. **Payda:** İBB verisinin tamamındaki saatler (01.01.2020–31.01.2025, 44.592 saat). Analiz dönemiyle (01.08.2020–31.01.2025, 39.480 saat) hesaplandığında da panel birebir aynı çıkıyor. **Duyarlılık:** Panel seçimi %72–88 (tüm dönem) ve %78–89 (analiz dönemi) eşik aralığında değişmiyor. Bu sadece *panelin* değişmediğini söyler. *Etki sonuçlarının* eşiğe duyarsız olduğu, analiz %70 ve %90 ile tekrarlanmadan iddia edilmez. **Raporlanacak hücre sayıları** (halka 0 / 1 / 2): FB 1/8/14, BJK 0/5/15, GS 1/7/14, IBFK 1/5/9, KAS 1/8/12. Panel dışı kalanlar: Haziran 2021'deki geçici hücreler, BJK `sxk9kq` (%30), IBFK `sxk9bj` (%71) ve `sxk3zm` (%23). Panel, seçilen hücrelerdeki saatlik eksikleri tek başına çözmez. Onu aşağıdaki pencere kapsamı kuralı ele alır. Uygulama: `build_dataset.py panel` → `cell_panel.csv`.
+
 **Ana sonuç değişkeni:** `avg_speed` (km/s). `n_vehicles` sadece **göreli yoğunluk** göstergesidir. "Araç sayısı arttı" gibi ifade kullanılmaz.
 
 **Kontrol günü kuralı (ana kural):**
 1. Adaylar: maçla **aynı hafta günü**, maçtan **±1, ±2, ±3, ±4 hafta** önce ve sonra (en fazla 8 gün).
-2. Çıkarılanlar: 5 stadyumdan herhangi birinde maç olan günler, resmi tatil ve arife günleri, o pencerede trafik kapsaması %80'in altında olan günler.
+2. Çıkarılanlar: 5 stadyumdan herhangi birinde maç olan günler, resmi tatil ve arife günleri, o pencerede trafik kapsaması %80'in altında olan günler (kapsam tanımı aşağıda). **Öneri (07.11):** Penceredeki genel sokağa çıkma kısıtlaması durumu maç gününden farklı olan günler de çıkarılır.
 3. Kalan adayların **medyanı**, hücre × `rel_hour` bazında baseline olur.
 4. En az **3 kontrol günü** kalmazsa o maç analizden çıkar ve sayısı raporlanır.
 
 **Eksik veri:** Maç penceresinde eksik saat **doldurulmaz**. Penceredeki kapsaması %80'in altındaki maçlar çıkarılır ve sayısı raporlanır. Eksik saat asla 0 hız sayılmaz.
+
+**Kapsam tanımı (öneri, 07.11):** Pencere = `rel_hour` −3…+3 (7 saat, gece yarısını geçebilir). **Kapsam = verisi olan (panel hücresi × saat) / (panel hücre sayısı × 7).** Aynı formül maç gününe ve kontrol günlerine uygulanır (kontrol gününde maçın başlama saati kullanılır). Örnek: FB'nin 23 panel hücresi var, 161 hücre-saatin en az 129'unda veri olmalı. Hazır fonksiyon: `from build_dataset import load_stadium_hourly, window_coverage`.
 
 **Analiz birimi:** İstatistiksel test için birim **maç**. Her maç ve her pencere için tek bir fark değeri üretilir (maç günü hızı − baseline). Binlerce hücre-saat satırı bağımsız gözlem gibi sayılmaz. Regresyonda standart hatalar **maç bazında kümelenir**.
 
@@ -96,6 +102,10 @@ Genel: sütunlar küçük harf `snake_case`, zamanlar `datetime_local` (`YYYY-MM
 
 **`data/interim/citywide_hourly.parquet`** (Merve): `datetime_local, n_cells, avg_speed_city, vehicles_city` (şehir geneli kontrol).
 
+**`data/interim/cell_panel.csv`** (Merve, `build_dataset.py panel`): `stadium_id, geohash, ring, hours_present, median_speed, median_vehicles, share_hours, in_panel, shared_with`
+
+**`data/interim/stadium_hourly.parquet`** (Merve, `build_dataset.py panel`): stadyum × **her** saat (verisi olmayan saatler dahil): `datetime_local, stadium_id, n_panel_cells, n_cells_present, coverage, speed_r0, speed_r1, speed_r2, speed_r01, vehicles_r01`. Hızlar panel hücrelerinin basit ortalaması. `speed_r01` H1'in ana ölçüsü.
+
 **`data/interim/matches.csv`** (Emre, `collect_fixtures.py`)
 | sütun | açıklama |
 |---|---|
@@ -110,10 +120,13 @@ Genel: sütunlar küçük harf `snake_case`, zamanlar `datetime_local` (`YYYY-MM
 | `home_goals`, `away_goals` | sadece betimsel, **tahmin modelinde kullanılmaz** (maçtan önce bilinmez) |
 
 **`data/interim/weather_hourly.csv`** (Emre, `collect_weather.py`)
-`datetime_local, stadium_id, temperature_2m, precipitation, rain, snowfall, wind_speed_10m, weather_code`
+`datetime_local, stadium_id, temperature_2m, precipitation, rain, snowfall, wind_speed_10m, weather_code`  
+API isteğinde `timezone=Europe/Istanbul` olmalı (yoksa saatler UTC gelir). Raporda: Open-Meteo Historical Weather API, varsayılan model ayarı, istek parametreleri `docs/data_dictionary.md`'de.
 
 **`data/interim/calendar.csv`** (Emre, `collect_calendar.py`)
-`date, is_public_holiday, holiday_name, is_arife, curfew_start_hour, curfew_end_hour` (kısıtlama yoksa boş)
+`date, is_public_holiday, holiday_name, is_arife, curfew_hours` (`curfew_hours` = o gün genel kısıtlama altındaki saat sayısı, `curfews.csv`'den türetilir). *Öneri (07.11), eski `curfew_start_hour/curfew_end_hour` yerine.*
+
+**`data/interim/curfews.csv`** (Emre, öneri 07.11): her kısıtlama aralığı bir satır: `start_local, end_local, scope, description, source`. Örn. hafta sonu yasağı tek satır: Cuma 21:00 → Pazartesi 05:00. `scope` = `genel` (herkes) / `yas` (yaşa bağlı). Faz 1'de sadece `genel` kullanılır. Her satırda resmî kaynak linki zorunlu, varsayımla doldurulmaz.
 
 **`data/interim/control_days.csv`** (Emre): `match_id, control_date, week_offset`
 
