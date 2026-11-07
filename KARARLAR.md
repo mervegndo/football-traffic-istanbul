@@ -1,0 +1,51 @@
+# Proje Kararları · Son hâli (v2)
+
+*07.11.2026 akşamı · Merve'nin taslağı + Emre'nin geri bildirimi birleştirildi*
+
+Bu dosya kararların **gerekçe kaydıdır**. Uygulama ayrıntıları (tanımlar, şemalar, iş bölümü, zaman çizelgesi)
+**`PROJE_REHBERI.md` v2**'de. İki dosya çelişirse rehber geçerlidir.
+
+---
+
+## Emre'nin geri bildirimi: ne kabul edildi, ne netleştirildi
+
+### ✅ Kabul edilenler (planı değiştirdi)
+| Geri bildirim | Karar |
+|---|---|
+| Çok hipotez, tesadüfi anlamlılık riski | **H1 tek birincil hipotez** (3 pencere, Holm düzeltmesi). H2–H6 **keşifsel**, FDR düzeltmeli. |
+| H1 maç sırasını kapsamıyordu | H1 artık `pre`, `during` ve `post` pencerelerinin üçünü de test ediyor. |
+| H5'teki nedensel iddia fazla güçlü (pandemi karıştırıcısı) | **Haklı.** 2020-21'de sokağa çıkma kısıtlamaları ve değişen ulaşım alışkanlıkları vardı. Bunu ilk planda yeterince vurgulamamıştım. H5 keşifsel, yüzde fark üzerinden, kısıtlama dışı saatlerde, etkileşim terimiyle test ediliyor. "Etki taraftar kaynaklıdır" diye kesin bir iddia kurulmayacak. |
+| "Birinde anlamlı, ötekinde değil" grup farkı demek değil | Grup karşılaştırmaları (H2, H3, H5, H6) etki farkını **doğrudan** test ediyor. |
+| Hücre-saat satırları bağımsız değil | Analiz birimi **maç**. Regresyonda SE maç bazında kümelenmiş. |
+| Kontrol günü kuralı belirsizdi | **Aynı hafta günü, ±1–4 hafta**. Maç/tatil/eksik veri günleri çıkarılıyor, kalanların medyanı alınıyor, en az 3 gün gerekiyor. ±7/±14 gün kuralı sağlamlık kontrolü olarak deneniyor. |
+| 20:45 gibi dakikalı başlama saatleri | `rel_hour = floor(saat) − floor(kickoff)`. Yuvarlama sağlamlık kontrolü olarak deneniyor. |
+| Beşiktaş hücresi yok, halka tanımı | Halka stadyumun kendi hücresinden hesaplanıyor. Beşiktaş halka 1–2 ile temsil ediliyor ve raporda yazılıyor. |
+| Kasımpaşa koordinatı eksikti | Eklendi. Tüm koordinatlar Wikipedia'dan yeniden alındı (Başakşehir ve Kasımpaşa eski değerlerden ~1–2 km farklı çıktı). |
+| H6 için ölçülebilir tanım | "Otoyol ağırlıklı hücre" = gece (02–05) medyan hızı > 60 km/s. H6 keşifsel. |
+| DiD diyorsak varsayımları açık olmalı | Regresyon formülü açıkça yazıldı. Paralel eğilim varsayımı maç öncesi saatlerin grafiğiyle gösterilecek. |
+| Faz 1 çok kalabalık | **Faz 2'ye ertelendi:** okul tatili, Ramazan, milli maç/maraton, kupa/Avrupa, seyirci sayısı, OSM. Faz 1'de sadece resmi tatil + arife + pandemi kısıtlamaları. |
+| İş bölümü sadeleşmeli | Emre: fikstür + hava + takvim + kontrol günleri + H1 testleri + placebo. Merve: İBB paneli + birleştirme + regresyon + deplasman testi. Kalite kontrolü, data dictionary ve rapor **ortak**. |
+| Python sürümü çelişkisi | **3.13**. `requirements-lock.txt` ile iki bilgisayarda aynı paket sürümleri kurulacak. |
+| Ham veri yedeği | Sıkıştırılmış yedek Drive'da. Arşiv açılıp kontrol edilecek, yedek doğrulanmadan ham veri silinmeyecek. |
+| Literatür sayıları | Rapora giren her sayı makalenin kendisinden doğrulanacak. Manchester'daki %47 bir **simülasyon** sonucu, gözlenmiş etki olarak sunulmayacak. Olug ve ark. (2024) ile metrik karşılaştırması ancak aynı hedef değişken seçilirse yapılacak. |
+| "İlk çalışma" iddiası | Kullanılmayacak. "Taradığımız kaynaklarda bulamadık" denecek. |
+
+### ℹ️ Netleştirilenler (Emre'nin AI'ı bu bilgileri görmemişti)
+| Konu | Durum |
+|---|---|
+| `legacy/data_pipeline.py` repoda yok | Merve'nin bilgisayarındaydı, henüz commit edilmemişti. **Bu akşam push ediliyor.** İBB indirme/filtreleme, kapsam raporu, hava ve TFF scraper'ı içeriyor. 2 aylık gerçek veriyle kısmen test edildi. |
+| Hocanın proje metni ve rapor şablonu | Mevcut. Faz 1 raporu **hocanın Word şablonu** (kaynakça **APA**). Final raporu proje metnine göre **IEEE**. APA/IEEE çelişkisi yok, iki farklı teslim. Şablon Emre'ye de gönderilecek. |
+| İBB verisi kapsamı ve saat dilimi | Merve'nin önceki çalışmasında Ekim 2023 ve Ocak 2025 dosyaları incelendi (şema aynı, Ekim 2023'te 3 gün eksik, akşam zirvesi ~2 saat kayık). Saat dilimi tam indirmeden **önce** doğrulanacak. Bu konuda Emre'nin AI'ı haklı. |
+| Takvim gerçekçi mi? | Sıkı ama script'lerin bir kısmı hazır (legacy). Kapsam daraltıldı. Pazar 13:00'te durum değerlendirilecek. Yetişmeyen keşifsel analizler rapora "Faz 2'de yapılacak" diye girer. |
+
+### ⚠️ Emre için acil not
+Emre'nin repo kopyası **OneDrive içindeki "FoDS Project" klasöründe**. Senkronizasyon `.git` ve `.venv` klasörlerini bozabilir. Repo'yu `C:\Users\<ad>\Documents\GitHub\` gibi senkronize olmayan bir klasöre yeniden clone etmesi gerekiyor.
+
+---
+
+## Değişmeyen kararlar (v1'den)
+- **Kapsam:** 5 stadyum, 2020-21 → Ocak 2025, sadece Süper Lig.
+- **Toplama:** Hiçbir veri elle indirilmiyor. Her kaynak için bir script, tek komutla yeniden üretilebilir. TFF scraper'ı robots.txt'e uyuyor ve istekler arasında bekliyor.
+- **Depolama:** Kod GitHub'da (private). Ham veri indirenin bilgisayarında + Drive'da sıkıştırılmış yedek. İşlenmiş küçük dosyalar Drive'da. Final veri seti proje sonunda Kaggle/Zenodo.
+- **Sağlamlık kontrolleri:** placebo (±24 saat) ve deplasman testi.
+- **Pazartesi'ye iş yok:** Tüm iş Cumartesi akşamı ve Pazar 13:00'e kadar.

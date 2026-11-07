@@ -1,14 +1,16 @@
 # The Impact of Football Matches on Local Traffic Patterns in Istanbul
 
-Ders projesi (2 kişi). Ortak kurallar, şemalar ve iş bölümü için: [PROJE_REHBERI.md](PROJE_REHBERI.md).
+Ders projesi (2 kişi). Ortak kurallar, şemalar ve iş bölümü için: [PROJE_REHBERI.md](PROJE_REHBERI.md). Kararların gerekçeleri: [KARARLAR.md](KARARLAR.md). Literatür: [docs/LITERATUR.md](docs/LITERATUR.md).
+
+⚠️ Repo'yu OneDrive/Google Drive ile senkronize olan bir klasöre koymayın.
 
 ## Kurulum
 ```bash
 git clone <repo-url>
 cd football-traffic-istanbul
-python -m venv .venv
+python -m venv .venv          # Python 3.13
 # Windows: .venv\Scripts\activate    |   macOS/Linux: source .venv/bin/activate
-pip install -r requirements.txt
+pip install -r requirements-lock.txt   # aynı paket sürümleri (yoksa requirements.txt)
 ```
 VS Code'da notebook açarken sağ üstten kernel olarak `.venv` seçin.
 
