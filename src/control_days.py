@@ -24,7 +24,7 @@ CANDIDATE_FIELDS = ("match_id", "control_date", "week_offset", "coverage", "reje
 
 
 def select_controls(matches: pd.DataFrame, sh: pd.DataFrame, calendar: pd.DataFrame,
-                    curfews: list[dict], weeks: int = 4):
+                    curfews: list[dict], weeks: int = 4, *, blackout_dates=None):
     if matches.match_id.duplicated().any():
         raise ValueError("matches.csv has duplicate match_id values")
     if sh.duplicated(["stadium_id", "datetime_local"]).any():
@@ -45,7 +45,8 @@ def select_controls(matches: pd.DataFrame, sh: pd.DataFrame, calendar: pd.DataFr
     missing_stadiums = set(matches.stadium_id) - set(sh.stadium_id)
     if missing_stadiums:
         raise ValueError(f"Missing stadium coverage: {sorted(missing_stadiums)}")
-    match_dates = set(matches.kickoff_local.dt.date)
+    # Placebo fixtures move; the dates excluded for real games must stay fixed.
+    match_dates = set(matches.kickoff_local.dt.date) if blackout_dates is None else set(blackout_dates)
     calendar_dates = set(pd.to_datetime(calendar.date).dt.date)
     holiday_dates = set(pd.to_datetime(
         calendar.loc[(calendar.is_public_holiday == 1) | (calendar.is_arife == 1), "date"]

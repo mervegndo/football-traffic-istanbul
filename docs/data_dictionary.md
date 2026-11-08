@@ -166,3 +166,33 @@ Kapsam, Merve'nin `build_dataset.window_coverage` fonksiyonuyla hesaplanır: pan
 `control_candidates.csv` 3.400 adayı ve ilk dışlama nedenini kaydeder: takvim dışı, herhangi bir hedef stadyumda maç günü, tatil/arife, düşük pencere kapsamı, farklı genel kısıtlama durumu. Maç düzeyindeki denetim, düşük maç kapsamı ve üçten az kontrol nedenlerinin ikisini birlikte tutabilir; bu sayılar doğrudan toplanmamalıdır.
 
 `--weeks 2` seçeneği ±7/±14 gün sağlamlık eşleştirmesini `_2weeks` ekli dosyalara yazar. Ana dosyaları değiştirmez.
+
+## 12. H1 ve placebo çıktıları (Emre, 08.11.2026)
+
+Script: `src/analyze_h1.py`. Girdi: Merve'nin hücre düzeyinde en az üç kontrol medyanıyla ürettiği `match_effects.csv` ve `match_effects_hourly.csv`. H1 ana filtre: `ring_group == 'r01'` ve `eligible_h1 == 1`; pre/during/post için ayrı ayrı 283 maç. İstatistiksel birim maçtır.
+
+| Dosya (`data/processed/`) | Satır birimi / içerik |
+|---|---|
+| `h1_tests.csv` | Ölçü × pencere (6): tek yönlü Wilcoxon, medyan ve %95 bootstrap aralıkları |
+| `h1_sensitivity.csv` | Örneklem × ölçü × pencere: `paired_support80` ve `include_overlap` |
+| `h1_by_stadium.csv` | Stadyum × pencere: betimsel maç sayısı, medyan km/sa ve yüzde fark |
+| `h1_hourly_summary.csv` | `rel_hour` −6…+6: mevcut maç sayısı, hız ve baseline medyanları, eşleşmiş fark medyanı, noktasal aralık |
+| `placebo_effects.csv` | Kaydırma × maç × pencere; yalnızca r01 |
+| `placebo_audit.csv` | Kaydırma × başlangıçtaki H1 maçı (566): uygunluk ve dışlama nedeni |
+| `placebo_control_days.csv` | Kaydırma × maç × yeniden seçilen kontrol tarihi |
+| `placebo_tests.csv` | Kaydırma × ölçü × pencere (12): iki yönlü Wilcoxon ve aralıklar |
+| `placebo_common_sample.csv` | Her kaydırmada aynı tamamlanmış maç kimliklerindeki gerçek ve sahte sonuçlar |
+| `h1_analysis_manifest.json` | Tohum, bootstrap sayısı, yöntem seçenekleri, paket sürümleri, çalışma başındaki Git commit'i ve girdi/kod SHA-256 değerleri |
+| `h1_input_validation.json` | İndirilen etki tablolarının satır sayıları, ana örneklem ve yerel `build_effects` ile yeniden üretim kontrolü |
+
+Test tablolarında `scenario`, `metric`, `window`, `alternative`, `n_matches`, `n_match_dates`, işaret sayıları, `wilcoxon_statistic`, `p_raw`, `p_holm_metric`, `p_holm_all_metrics`, `median`, `ci_low`, `ci_high` bulunur. `n_zero_rank`, sıralamada 10 ondalığa yuvarlama sonrası sıfır sayısıdır. `date_cluster_ci_low/high`, yalnızca ana H1 tablosunda aynı takvim tarihindeki maçlar birlikte seçilerek hesaplanan duyarlılık aralığıdır; diğer tablolarda boş bırakılır.
+
+Ana aile, `diff_kmh` için üç penceredir; Holm bunlara birlikte uygulanır. `diff_pct` ayrı destekleyici ailedir. `p_holm_all_metrics` her iki ölçü birlikte ele alınırsa çıkan daha geniş düzeltmeyi kaydeder. Placebo ana ailesi iki kaydırma × üç pencere = altı testtir. `placebo_common_sample.csv` düzeltmeleri her gerçek/sahte alt tablo içinde hesaplanır; bu dosya yeni birincil test ailesi değildir.
+
+Bootstrap: 10.000 tekrar, sabit tohum 20261108; medyanın yüzdelik %95 aralığı, maç satırları birlikte yeniden seçilir. Aralıklar çoklu karşılaştırmaya göre düzeltilmemiştir. Kontrol medyanları sabit kabul edilir; kontrol verilerinin tekrar kullanımından doğan bağımlılık tamamen giderilmez.
+
+`paired_support80`, her maç-pencerenin beklenen r01 hücre-saatlerinin en az %80'inin hem maç verisine hem en az üç kontrol değerine sahip olmasını ister; ana örneklemin tüm-panel kapsam kuralından farklı bir duyarlılıktır. Ana 849 satırın 12'si bunun altındadır. `include_overlap`, kontrol kurallarını geçen 12 ortak gün maçını geri ekler (295 maç).
+
+Placebo: `kickoff_local` ve `date` birlikte ±24 saat kaydırılır; kontroller kaydırılmış tarihle aynı hafta gününden yeniden seçilir. Gerçek beş stadyumun maç tarihleri sabit dışlama listesi kalır (`select_controls(..., blackout_dates=...)`). Sahte pencerenin dokunduğu gerçek maç günü, tatil/arife veya takvim dışı tarih çıkarılır. Mevcut kapsam, genel kısıtlama eşleştirmesi ve en az üç kontrol kuralı yeniden uygulanır. Sonuç: −24 saat için 139, +24 saat için 148 maç.
+
+Rapor: `reports/H1_ANALIZ_RAPORU.md`; grafikler: `reports/figures/h1_window_effects` ve `h1_hourly_curves` (PNG ve PDF). Saatlik üst panel iki ayrı hız medyanını, alt panel maç başına eşleşmiş fark medyanını gösterir; bu iki işlem aynı sonucu vermek zorunda değildir.

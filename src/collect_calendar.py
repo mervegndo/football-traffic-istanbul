@@ -23,16 +23,16 @@ CALENDAR_FIELDS = ("date", "is_public_holiday", "holiday_name", "is_arife", "cur
 CURFEW_FIELDS = ("start_local", "end_local", "scope", "description", "source")
 
 SOURCES = {
-    "november": "https://www.gemerek.gov.tr/ilce-hifzissihha-kurulunun-202053-sayili-karari",
-    "december": "https://www.espiye.gov.tr/icisleri-bakanliginin-30112020-tarihli-ve-20076-sayili-genelgesi",
-    "new_year": "https://www.bursa.gov.tr/il-hifzissihha-kurul-karari-karar-no-153",
-    "march_2": "https://istanbul.gov.tr/icisleri-bakanligi-yeni-kontrollu-normallesmeye-iliskin-genelge-yayinladi",
+    "november": "https://izmo.tr/media/dbe19a93-c5c8-48b8-a508-3642cc0e7669/JpOLZQ/2020/Covid_18.11.2020.pdf?download=false",
+    "december": "https://cdn.istanbul.edu.tr/FileHandler2.ashx?f=sokaga-cikma-kisitlamalari.pdf",
+    "new_year": "https://www.icisleri.gov.tr/kurumlar/icisleri.gov.tr/IcSite/illeridaresi/Haberler/Covid-19/GENELGE-SIKCA-SORULAN-SORULAR-30122020.pdf",
+    "march_2": "https://icisleri.gov.tr/koronavirus-ile-mucadelede-kontrollu-normallesme-sureci",
     "march_30": "https://www.siviltoplum.gov.tr/afyonkarahisar/81-il-valiligine-koronavirus-tedbirlerinin-gozden-gecirilmesi-genelgesi-gonderildi",
     "april_14": "https://cdn.istanbul.edu.tr/FileHandler2.ashx?f=kismi-kapanmatedbirleri-4.pdf",
     "april_23": "https://www.bursa.gov.tr/il-hifzissihha-kurul-karari-2021-27",
     "full_lockdown": "https://www.icisleri.gov.tr/kurumlar/icisleri.gov.tr/icerikYonetimi/haberler/2021/04/Gorev-Belgesi-Duzenlenmesi.pdf",
-    "may_17": "https://www.suloglu.gov.tr/kademeli-normallesme-tedbirleri-genelgesi-16052021-merkezicerik",
-    "june": "https://www.kadikoy.gov.tr/yeni-kademeli-normallesme010621",
+    "may_17": "https://iesob.tr/uploads/dosyalar/genelgeler/1664.pdf",
+    "june": "https://incesusmtio.meb.k12.tr/meb_iys_dosyalar/68/01/704500/dosyalar/2021_06/01110527_Haziran_AyY_NormalleYme.pdf",
 }
 
 # Each regime is bounded by its official change date; early-morning hours stay in the previous regime.

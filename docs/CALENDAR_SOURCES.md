@@ -16,19 +16,21 @@ Saatler `Europe/Istanbul` yerel saatidir. Aralık başlangıcı dahildir, bitiş
 
 | Dönem / karar | Kodlanan genel kısıtlama | Resmi kaynak |
 |---|---|---|
-| 21–30 Kasım 2020 | 21 ve 28 Kasım Cumartesi 20:00 → Pazar 10:00; Pazar 20:00 → Pazartesi 05:00 | [Gemerek Kaymakamlığı: 2020/53, ilk uygulama ve sonraki hafta sonları](https://www.gemerek.gov.tr/ilce-hifzissihha-kurulunun-202053-sayili-karari) |
-| 1 Aralık 2020 21:00 → 2 Mart 2021 05:00 | Hafta içi 21:00–05:00; Cuma 21:00 → Pazartesi 05:00 | [İçişleri 30.11.2020/20076 genelgesinin resmi yayını](https://www.espiye.gov.tr/icisleri-bakanliginin-30112020-tarihli-ve-20076-sayili-genelgesi) |
-| Yılbaşı istisnası | 31 Aralık 2020 21:00 → 4 Ocak 2021 05:00 kesintisiz | [Bursa Valiliği: İçişleri 15.12.2020/20856 genelgesine atıf](https://www.bursa.gov.tr/il-hifzissihha-kurul-karari-karar-no-153) |
-| 2–29 Mart 2021 | İstanbul yüksek risk grubunda: her gece 21:00–05:00; Cumartesi 21:00 → Pazartesi 05:00 | [İstanbul Valiliği: 02.03.2021 genelgesi ve İstanbul'un risk grubu](https://istanbul.gov.tr/icisleri-bakanligi-yeni-kontrollu-normallesmeye-iliskin-genelge-yayinladi) |
+| 21–30 Kasım 2020 | 21 ve 28 Kasım Cumartesi 20:00 → Pazar 10:00; Pazar 20:00 → Pazartesi 05:00 | [İçişleri 18.11.2020/19161 genelgesinin PDF kopyası](https://izmo.tr/media/dbe19a93-c5c8-48b8-a508-3642cc0e7669/JpOLZQ/2020/Covid_18.11.2020.pdf?download=false) |
+| 1 Aralık 2020 21:00 → 2 Mart 2021 05:00 | Hafta içi 21:00–05:00; Cuma 21:00 → Pazartesi 05:00 | [İstanbul Üniversitesi resmi yazı eki: İçişleri 30.11.2020/20076 genelgesi](https://cdn.istanbul.edu.tr/FileHandler2.ashx?f=sokaga-cikma-kisitlamalari.pdf) |
+| Yılbaşı istisnası | 31 Aralık 2020 21:00 → 4 Ocak 2021 05:00 kesintisiz | [İçişleri: 30.12.2020 güncel genelge açıklaması, Soru 13](https://www.icisleri.gov.tr/kurumlar/icisleri.gov.tr/IcSite/illeridaresi/Haberler/Covid-19/GENELGE-SIKCA-SORULAN-SORULAR-30122020.pdf) |
+| 2–29 Mart 2021 | İstanbul yüksek risk grubunda: her gece 21:00–05:00; Cumartesi 21:00 → Pazartesi 05:00 | [İçişleri: 02.03.2021 genelgesi ve İstanbul'un risk grubu](https://icisleri.gov.tr/koronavirus-ile-mucadelede-kontrollu-normallesme-sureci) |
 | 30 Mart → 14 Nisan 2021 19:00 | İstanbul çok yüksek risk grubuna geçti: hafta içi 21:00–05:00; Cuma 21:00 → Pazartesi 05:00 | [İçişleri/Sivil Toplumla İlişkiler: 30.03.2021, 81 ile genelge](https://www.siviltoplum.gov.tr/afyonkarahisar/81-il-valiligine-koronavirus-tedbirlerinin-gozden-gecirilmesi-genelgesi-gonderildi) |
 | 14 Nisan 2021 19:00 → 29 Nisan 2021 19:00 | Hafta içi 19:00–05:00; Cuma 19:00 → Pazartesi 05:00 | [İstanbul Valiliğinin 14.04.2021 tarihli resmi yazısı ve kısmi kapanma genelgesi](https://cdn.istanbul.edu.tr/FileHandler2.ashx?f=kismi-kapanmatedbirleri-4.pdf) |
 | 23 Nisan istisnası | 22 Nisan 2021 19:00 → 26 Nisan 2021 05:00 kesintisiz | [Bursa Valiliği: İçişleri 21.04.2021/7377 genelgesi](https://www.bursa.gov.tr/il-hifzissihha-kurul-karari-2021-27) |
 | Tam kapanma | 29 Nisan 2021 19:00 → 17 Mayıs 2021 05:00 kesintisiz | [İçişleri: 29.04.2021 tarihli resmi belge](https://www.icisleri.gov.tr/kurumlar/icisleri.gov.tr/icerikYonetimi/haberler/2021/04/Gorev-Belgesi-Duzenlenmesi.pdf) |
-| 17 Mayıs 2021 05:00 → 1 Haziran 2021 05:00 | Hafta içi 21:00–05:00; Cuma 21:00 → Pazartesi 05:00 | [Kademeli normalleşme genelgesinin resmi yayını](https://www.suloglu.gov.tr/kademeli-normallesme-tedbirleri-genelgesi-16052021-merkezicerik) |
-| 1 Haziran 2021 05:00 → 1 Temmuz 2021 05:00 | Pazartesi–Cumartesi 22:00–05:00; Cumartesi 22:00 → Pazartesi 05:00 | [Kadıköy Kaymakamlığı: 01.06.2021 tedbirleri](https://www.kadikoy.gov.tr/yeni-kademeli-normallesme010621) |
+| 17 Mayıs 2021 05:00 → 1 Haziran 2021 05:00 | Hafta içi 21:00–05:00; Cuma 21:00 → Pazartesi 05:00 | [İçişleri 16.05.2021/8160 genelgesi; İESOB yazı ekindeki kopya](https://iesob.tr/uploads/dosyalar/genelgeler/1664.pdf) |
+| 1 Haziran 2021 05:00 → 1 Temmuz 2021 05:00 | Pazartesi–Cumartesi 22:00–05:00; Cumartesi 22:00 → Pazartesi 05:00 | [İçişleri 01.06.2021/8878 genelgesi; MEB sunucusundaki elektronik imzalı belge](https://incesusmtio.meb.k12.tr/meb_iys_dosyalar/68/01/704500/dosyalar/2021_06/01110527_Haziran_AyY_NormalleYme.pdf) |
 | 1 Temmuz 2021 05:00 | Genel COVID sokağa çıkma kısıtlamasının sonu | [Resmi kaldırılma duyurusu](https://www.ego.gov.tr/tr/haber/5722/1-temmuz-2021-itibariyla-uygulanacak-toplu-ulasim-tedbirleri) |
 
 Ulusal kurallar için İçişleri genelgelerinin resmi kurum sitelerindeki yayımları kullanıldı; Mart risk grupları ayrıca İstanbul'un adı geçen kaynaklarla doğrulandı. Bazı eski resmi sayfalar aralıklı HTTP 500/zaman aşımı hatası verdiğinden erişilebilen resmi yeniden yayımlar da kullanıldı. Yerel güvenlik/etkinlik yasakları bu COVID takviminde taranmadı.
+
+08.11.2026 güncellemesi: Dört ilçe duyurusu bağlantısı genelge PDF'leriyle değiştirildi. Doğrulanabilen yerlerde Bakanlığın kendi alan adı kullanıldı; diğerlerinde aynı Bakanlık belgesinin üniversite, MEB veya meslek kuruluşu sunucusundaki kopyasına gidiliyor. Bu kopyalar Bakanlık sunucusunda barındırılıyor diye sunulmaz. Kaynak metinlerine göre tarih/saat kuralları değişmedi.
 
 `curfews.csv` bitişik/örtüşen kısıtlama aralıklarını birleştirir. Birleşen satırın `source` alanında ilgili resmi bağlantılar ` | ` ile tutulur. `calendar.csv.curfew_hours`, bu aralıkların her günle kesişiminden hesaplanır; çift sayım yapılmaz.
 
