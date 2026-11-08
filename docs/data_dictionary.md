@@ -58,17 +58,34 @@ Kurallar ve tanımlar: `PROJE_REHBERI.md` bölüm 4. Tüm zamanlar **Europe/Ista
 | `speed_r01` | halka 0+1 ortalama hız, **H1'in ana ölçüsü** | %4,4 |
 | `vehicles_r01` | halka 0+1 toplam araç (göreli) | %4,4 |
 
-## 6. `data/processed/analysis_dataset.parquet` ve `match_windows.parquet` (Merve, `build_dataset.py merge` / `events`)
-*Satır sayıları Emre'nin gerçek dosyalarıyla çalıştırınca doldurulacak.*
+## 6. `data/processed/` tabloları (Merve, `build_dataset.py merge` / `events`)
 
-**`analysis_dataset.parquet`**: panel hücresi × saat. `traffic_cells` sütunlarına ek olarak:
-`date`, `hour`, `dow` (0 = Pazartesi), `is_weekend`, `year_month`, `any_match_day` (o gün 5 stadyumdan birinde maç), `match_id`, `rel_hour` (−6…+6, sadece o stadyumun maçı etrafında),
+**`analysis_dataset.parquet`** (`merge`): panel hücresi × saat, analiz dönemi 01.08.2020–31.01.2025 · **3.782.524 satır**, 95 hücre (101 panel satırı, 6 ortak hücre). Hava ve takvim eksiği yok.
+`traffic_cells` sütunlarına ek olarak: `date`, `hour`, `dow` (0 = Pazartesi), `is_weekend`, `year_month`, `any_match_day` (o gün 5 stadyumdan birinde maç), `match_id`, `rel_hour` (−6…+6, sadece o stadyumun maçı etrafında; 425 maçın 419'unda trafik verisi var),
 `window` (pre/during/post/outside), `season`, `home_team`, `away_team`, `is_derby`, `fans_allowed`, `overlap_same_day`, hava sütunları (stadyum × saat), takvim sütunları (gün).
 
-**`match_windows.parquet`**: (maç veya kontrol günü) × `rel_hour` −6…+6, stadyum düzeyinde.
+**`match_windows.parquet`** (`events`): (maç veya kontrol günü) × `rel_hour` −6…+6, stadyum düzeyinde · 23.556 satır (425 maç günü + 1.387 kontrol günü).
 `match_id`, `stadium_id`, `kickoff_local`, `date`, `kind` (match/control), `week_offset`, `rel_hour`, `datetime_local`, `window`, `stadium_hourly` sütunları, hava sütunları,
 `window_coverage` (rel −3…+3 kapsamı), `valid` (kapsam ≥ %80), `any_match_day`, `is_public_holiday`, `is_arife`, `curfew_hours`.
-Kontrol gününde maçın başlama **saati** kullanılır, yani aynı saatler karşılaştırılır.
+Kontrol gününde maçın başlama **saati** kullanılır, yani aynı saatler karşılaştırılır. Bağımsız kontrol: 407/425 maç gününün kapsamı geçerli, 295 maç ≥3 geçerli kontrol gününe sahip (Emre'nin `control_days_audit.csv`'siyle aynı). Kontrol günlerinin hiçbiri maç günü ya da tatil/arife değil.
+
+**`match_windows_cells.parquet`** (`events`): gün × panel hücresi × `rel_hour`, sadece verisi olan satırlar · 468.182 satır. Baseline hesabının ham girdisi.
+
+**`match_effects.csv`** (`events`): **maç × pencere × halka grubu**, H1 ve H2–H6 testlerinin girdisi · 295 maç (H1 ana örneklem `eligible_h1 = 1`: 283 maç).
+Hesap: (1) her hücre ve `rel_hour` için baseline = kontrol günlerindeki `avg_speed`'in **medyanı** (en az 3 kontrol değeri); (2) fark = maç günü − baseline;
+(3) pencere içindeki eşleşmiş hücre-saatler üzerinden ortalama. Maç günü değeri ya da baseline'ı olmayan hücre-saat iki taraftan da dışarıda kalır.
+
+| sütun | açıklama |
+|---|---|
+| `window` | pre (−3…−1), during (0…+1), post (+2…+3) |
+| `ring_group` | `r01` (halka 0+1, **H1**), `r0`, `r1`, `r2` (H4) |
+| `match_speed`, `baseline` | eşleşmiş hücre-saatlerin ortalama hızı, km/s |
+| `diff_kmh`, `diff_pct` | `match_speed − baseline` ve `(match_speed / baseline − 1) × 100` |
+| `n_cell_hours`, `n_cells` | farka giren hücre-saat ve hücre sayısı |
+| `n_control_days` | maçın kontrol günü sayısı (3–8) |
+| `is_derby`, `is_weekend`, `dow`, `fans_allowed`, `overlap_same_day`, `eligible_h1` | grup karşılaştırmaları için |
+
+**`match_effects_hourly.csv`** (`events`): aynı hesap, maç × `rel_hour` (−6…+6) × halka grubu. Saatlik eğriler için.
 
 ---
 

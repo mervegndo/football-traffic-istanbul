@@ -27,6 +27,10 @@ Emre'nin control_days.py'si kapsamı şöyle kullanır:
       Her maç ve kontrol günü için rel_hour -6...+6 saatlik stadyum düzeyi tablo
       -> data/processed/match_windows.parquet      (H1 testleri, placebo, saatlik eğriler için)
       Gerekli: matches.csv. control_days.csv yoksa sadece maç günleri yazılır.
+      control_days.csv varsa ayrıca hücre düzeyinde baseline (kontrol günlerinin medyanı, hücre x rel_hour) ve fark:
+      -> data/processed/match_windows_cells.parquet  gün x hücre x rel_hour
+      -> data/processed/match_effects.csv            maç x pencere x halka grubu   (H1, H2-H6 testlerinin girdisi)
+      -> data/processed/match_effects_hourly.csv     maç x rel_hour x halka grubu  (saatlik eğriler)
 """
 from __future__ import annotations
 
@@ -45,6 +49,7 @@ WINDOW = range(-3, 4)  # rel_hour -3 ... +3 (pre + during + post), kapsam bu 7 s
 MIN_WINDOW_COVERAGE = 0.80
 CURVE = range(-6, 7)   # saatlik eğriler için rel_hour -6 ... +6
 STADIUM_IDS = ["FB", "BJK", "GS", "IBFK", "KAS"]
+ANALYSIS_START = pd.Timestamp("2020-08-01")  # analiz dönemi: 2020-21 sezonu öncesi -> Ocak 2025 (hava/takvim de buradan başlıyor)
 
 
 # ---------------------------------------------------------------------------
@@ -215,6 +220,7 @@ def load_calendar() -> pd.DataFrame | None:
 def build_analysis_dataset(tc, panel, m, w, cal) -> pd.DataFrame:
     keep = panel[panel.in_panel][["stadium_id", "geohash", "ring"]]
     d = tc.merge(keep, on=["stadium_id", "geohash", "ring"], how="inner")
+    d = d[d.datetime_local >= ANALYSIS_START]
     d["date"] = d.datetime_local.dt.normalize()
     d["hour"] = d.datetime_local.dt.hour
     d["dow"] = d.datetime_local.dt.day_of_week          # 0 = Pazartesi
@@ -252,17 +258,23 @@ def build_analysis_dataset(tc, panel, m, w, cal) -> pd.DataFrame:
 # ---------------------------------------------------------------------------
 # 5) events: maç ve kontrol günleri, stadyum düzeyinde, rel_hour -6..+6
 # ---------------------------------------------------------------------------
-def build_match_windows(sh, m, cd, w, cal=None) -> pd.DataFrame:
+def event_hours(m, cd) -> pd.DataFrame:
+    """Her maç günü ve her kontrol günü için rel_hour -6..+6 saatleri (tek satır = gün x göreli saat).
+    Kontrol gününde maçın SAATİ kullanılır: aynı saatler karşılaştırılır."""
     rows = m[["match_id", "stadium_id", "kickoff_local", "date"]].assign(kind="match", week_offset=0)
     if cd is not None:
         c = cd.merge(m[["match_id", "stadium_id", "kickoff_local"]], on="match_id", how="inner")
         c = c.assign(kind="control", date=pd.to_datetime(c.control_date).dt.normalize())
         rows = pd.concat([rows, c[rows.columns]], ignore_index=True)
-    # Kontrol gününde maçın SAATİ kullanılır: aynı saatler karşılaştırılır
     tod = rows.kickoff_local.dt.floor("h") - rows.kickoff_local.dt.normalize()
     ev = pd.concat([rows.assign(rel_hour=k, datetime_local=rows.date + tod + pd.Timedelta(hours=k)) for k in CURVE],
                    ignore_index=True)
     ev["window"] = ev.rel_hour.map(window_label)
+    return ev
+
+
+def build_match_windows(sh, m, cd, w, cal=None) -> pd.DataFrame:
+    ev = event_hours(m, cd)
     ev = ev.merge(sh, on=["stadium_id", "datetime_local"], how="left")
     ev["n_cells_present"] = ev.n_cells_present.fillna(0)
     if w is not None:
@@ -280,6 +292,68 @@ def build_match_windows(sh, m, cd, w, cal=None) -> pd.DataFrame:
         ev = ev.merge(cal[[c for c in ["date", "is_public_holiday", "is_arife", "curfew_hours"] if c in cal]],
                       on="date", how="left")
     return ev.sort_values(["match_id", "kind", "date", "rel_hour"]).reset_index(drop=True)
+
+
+# ---------------------------------------------------------------------------
+# 6) Hücre düzeyinde baseline ve maç etkisi (rehber bölüm 4: "baseline = kontrol günlerinin medyanı, hücre x rel_hour")
+# ---------------------------------------------------------------------------
+RING_GROUPS = {"r01": [0, 1], "r0": [0], "r1": [1], "r2": [2]}
+
+
+def build_effects(tc, panel, m, cd):
+    """Önce HÜCRE x rel_hour düzeyinde baseline (kontrol günlerinin medyanı) ve fark hesaplanır,
+    sonra maç x pencere düzeyine ortalanır. Böylece eksik hücreler eşleşmiş kalır: bir hücre-saatin
+    maç günü değeri ya da baseline'ı yoksa o hücre-saat iki taraftan da dışarıda kalır.
+
+    Döndürür: (cells, eff_window, eff_hourly)
+      cells        gün x hücre x rel_hour (veri olan satırlar)
+      eff_window   maç x pencere (pre/during/post) x halka grubu
+      eff_hourly   maç x rel_hour (-6..+6) x halka grubu (saatlik eğriler için)
+    """
+    keep = panel[panel.in_panel][["stadium_id", "geohash", "ring"]]
+    d = tc.merge(keep, on=["stadium_id", "geohash", "ring"], how="inner")
+    d = d[["stadium_id", "geohash", "ring", "datetime_local", "avg_speed"]]
+    ev = event_hours(m, cd)
+    cells = ev.merge(d, on=["stadium_id", "datetime_local"], how="inner")
+
+    key = ["match_id", "geohash", "ring", "rel_hour"]
+    ctrl = (cells[cells.kind == "control"].groupby(key).avg_speed
+              .agg(baseline="median", n_ctrl="count").reset_index())
+    mt = cells[cells.kind == "match"][key + ["avg_speed"]].rename(columns={"avg_speed": "match_speed"})
+    e = mt.merge(ctrl, on=key, how="inner")
+    e = e[e.n_ctrl >= 3]                     # baseline en az 3 kontrol günü değeriyle
+    e["window"] = e.rel_hour.map(window_label)
+
+    def agg(df, by):
+        out = []
+        for gname, rings in RING_GROUPS.items():
+            g = df[df.ring.isin(rings)].groupby(by).agg(
+                match_speed=("match_speed", "mean"), baseline=("baseline", "mean"),
+                n_cell_hours=("match_speed", "size"), n_cells=("geohash", "nunique")).reset_index()
+            g["ring_group"] = gname
+            out.append(g)
+        r = pd.concat(out, ignore_index=True)
+        r["diff_kmh"] = r.match_speed - r.baseline
+        r["diff_pct"] = (r.match_speed / r.baseline - 1) * 100
+        return r
+
+    attrs = m[["match_id", "stadium_id", "season", "kickoff_local", "is_derby", "fans_allowed",
+               "overlap_same_day"]].copy()
+    attrs["dow"] = attrs.kickoff_local.dt.day_of_week
+    attrs["is_weekend"] = (attrs.dow >= 5).astype(int)
+    attrs["eligible_h1"] = (attrs.overlap_same_day.fillna(0).astype(int) == 0).astype(int)
+    nctl = cd.groupby("match_id").size().rename("n_control_days").reset_index()
+    attrs = attrs.merge(nctl, on="match_id", how="left")
+
+    eff_w = agg(e[e.window != "outside"], ["match_id", "window"]).merge(attrs, on="match_id", how="left")
+    eff_h = agg(e, ["match_id", "rel_hour"]).merge(attrs, on="match_id", how="left")
+    order_w = ["match_id", "stadium_id", "season", "kickoff_local", "window", "ring_group", "match_speed", "baseline",
+               "diff_kmh", "diff_pct", "n_cell_hours", "n_cells", "n_control_days", "is_derby", "is_weekend", "dow",
+               "fans_allowed", "overlap_same_day", "eligible_h1"]
+    eff_w = eff_w[order_w].sort_values(["match_id", "ring_group", "window"]).reset_index(drop=True)
+    eff_h = eff_h[[c if c != "window" else "rel_hour" for c in order_w]].sort_values(
+        ["match_id", "ring_group", "rel_hour"]).reset_index(drop=True)
+    return cells, eff_w, eff_h
 
 # ---------------------------------------------------------------------------
 # Komutlar
@@ -372,6 +446,19 @@ def cmd_events(args):
         else:
             bad_h = 0
         print(f"  KALİTE: maç günü olan kontrol günü: {bad}, tatil/arife olan kontrol günü: {bad_h} (ikisi de 0 olmalı)")
+
+        print("\nHücre düzeyinde baseline ve maç etkileri hesaplanıyor...")
+        tc = pd.read_parquet(need("traffic_cells.parquet"))
+        panel = pd.read_csv(need("cell_panel.csv"), dtype={"stadium_id": str, "geohash": str})
+        cells, eff_w, eff_h = build_effects(tc, panel, m, cd)
+        cells.to_parquet(PROCESSED / "match_windows_cells.parquet", index=False)
+        eff_w.to_csv(PROCESSED / "match_effects.csv", index=False)
+        eff_h.to_csv(PROCESSED / "match_effects_hourly.csv", index=False)
+        main = eff_w[(eff_w.ring_group == "r01") & (eff_w.eligible_h1 == 1)]
+        print(f"match_windows_cells.parquet: {len(cells):,} satır")
+        print(f"match_effects.csv: {eff_w.match_id.nunique()} maç, H1 ana örneklem (overlap=0): {main.match_id.nunique()} maç")
+        print("Ön bakış (TEST DEĞİL, sadece akıl kontrolü): halka 0-1, medyan fark")
+        print(main.groupby("window")[["diff_kmh", "diff_pct"]].median().reindex(["pre", "during", "post"]).round(2).to_string())
 
 
 def main():
