@@ -18,8 +18,15 @@ Emre'nin control_days.py'si kapsamı şöyle kullanır:
   sh = load_stadium_hourly()
   window_coverage(sh, "FB", pd.Timestamp("2023-10-29 19:00"))   # -> 0.0 ile 1.0 arası
 
-Bir sonraki adım (fikstür, hava, takvim ve kontrol günleri hazır olunca eklenecek):
-  python src/build_dataset.py merge   -> data/processed/analysis_dataset.parquet
+  python src/build_dataset.py merge
+      Panel hücreleri x saat tablosuna maç, hava ve takvim bilgisini ekler
+      -> data/processed/analysis_dataset.parquet   (regresyon ve Faz 2 modelleri için)
+      Gerekli: matches.csv, weather_hourly.csv. calendar.csv yoksa uyarır, takvim sütunları boş kalır.
+
+  python src/build_dataset.py events
+      Her maç ve kontrol günü için rel_hour -6...+6 saatlik stadyum düzeyi tablo
+      -> data/processed/match_windows.parquet      (H1 testleri, placebo, saatlik eğriler için)
+      Gerekli: matches.csv. control_days.csv yoksa sadece maç günleri yazılır.
 """
 from __future__ import annotations
 
@@ -36,6 +43,8 @@ PROCESSED = ROOT / "data" / "processed"
 MIN_SHARE = 0.80   # sabit hücre paneli eşiği (rehber bölüm 4). Karar değişirse sadece bu sayı değişir.
 WINDOW = range(-3, 4)  # rel_hour -3 ... +3 (pre + during + post), kapsam bu 7 saatte ölçülür
 MIN_WINDOW_COVERAGE = 0.80
+CURVE = range(-6, 7)   # saatlik eğriler için rel_hour -6 ... +6
+STADIUM_IDS = ["FB", "BJK", "GS", "IBFK", "KAS"]
 
 
 # ---------------------------------------------------------------------------
@@ -135,6 +144,143 @@ def window_coverage(sh: pd.DataFrame, stadium_id: str, kickoff: pd.Timestamp) ->
     return float(present / (s.n_panel_cells.iloc[0] * len(hrs)))
 
 
+
+# ---------------------------------------------------------------------------
+# 3) Diğer kaynakları okuma (şemalar: PROJE_REHBERI bölüm 5)
+# ---------------------------------------------------------------------------
+def window_label(rel: int) -> str:
+    """H1 pencereleri: pre = -3..-1, during = 0..+1, post = +2..+3. Diğerleri 'outside' (sadece eğriler için)."""
+    if -3 <= rel <= -1:
+        return "pre"
+    if 0 <= rel <= 1:
+        return "during"
+    if 2 <= rel <= 3:
+        return "post"
+    return "outside"
+
+
+def need(name: str) -> Path:
+    f = INTERIM / name
+    if not f.exists():
+        sys.exit(f"{f} yok. Drive'daki 'interim' klasöründen indirip data/interim/ içine koyun.")
+    return f
+
+
+def load_matches() -> pd.DataFrame:
+    """matches.csv'yi okur. Sadece bizim 5 stadyumdaki maçları döndürür (stadium_id dolu olanlar)."""
+    m = pd.read_csv(need("matches.csv"), dtype={"match_id": str, "stadium_id": str})
+    m["kickoff_local"] = pd.to_datetime(m.kickoff_local)
+    m["date"] = m.kickoff_local.dt.normalize()
+    m = m[m.stadium_id.isin(STADIUM_IDS)].copy()
+    dup = m.match_id.duplicated().sum()
+    if dup:
+        sys.exit(f"matches.csv'de {dup} tekrar eden match_id var, önce düzeltilmeli.")
+    # overlap_same_day: Emre eklediyse kontrol et, eklemediyse hesapla (BJK ve KAS aynı gün iç sahada)
+    hosts = m.groupby("date").stadium_id.apply(set)
+    both = set(hosts[hosts.apply(lambda x: {"BJK", "KAS"} <= x)].index)
+    calc = (m.date.isin(both) & m.stadium_id.isin(["BJK", "KAS"])).astype(int)
+    if "overlap_same_day" in m:
+        diff = int((m.overlap_same_day.fillna(0).astype(int) != calc).sum())
+        if diff:
+            print(f"  ! UYARI: overlap_same_day {diff} maçta hesaplananla uyuşmuyor, kontrol edin.")
+    else:
+        m["overlap_same_day"] = calc
+    print(f"  maç: {len(m)} (5 stadyumda iç saha), overlap_same_day=1: {int(m.overlap_same_day.sum())} maç, "
+          f"{len(both)} tarih")
+    return m
+
+
+def load_weather() -> pd.DataFrame:
+    w = pd.read_csv(need("weather_hourly.csv"), dtype={"stadium_id": str})
+    w["datetime_local"] = pd.to_datetime(w.datetime_local)
+    dup = w.duplicated(["stadium_id", "datetime_local"]).sum()
+    if dup:
+        sys.exit(f"weather_hourly.csv'de {dup} tekrar eden (stadium_id, datetime_local) var.")
+    return w
+
+
+def load_calendar() -> pd.DataFrame | None:
+    f = INTERIM / "calendar.csv"
+    if not f.exists():
+        print("  ! calendar.csv yok: tatil/arife/kısıtlama sütunları boş kalacak.")
+        return None
+    c = pd.read_csv(f)
+    c["date"] = pd.to_datetime(c.date)
+    return c
+
+
+# ---------------------------------------------------------------------------
+# 4) merge: hücre x saat analiz tablosu
+# ---------------------------------------------------------------------------
+def build_analysis_dataset(tc, panel, m, w, cal) -> pd.DataFrame:
+    keep = panel[panel.in_panel][["stadium_id", "geohash", "ring"]]
+    d = tc.merge(keep, on=["stadium_id", "geohash", "ring"], how="inner")
+    d["date"] = d.datetime_local.dt.normalize()
+    d["hour"] = d.datetime_local.dt.hour
+    d["dow"] = d.datetime_local.dt.day_of_week          # 0 = Pazartesi
+    d["is_weekend"] = (d.dow >= 5).astype(int)
+    d["year_month"] = d.datetime_local.dt.strftime("%Y-%m")
+    # O gün 5 stadyumdan herhangi birinde maç var mı (kontrol günü kuralı için de gerekli)
+    d["any_match_day"] = d.date.isin(set(m.date)).astype(int)
+
+    # Her maçın kendi stadyumunda rel_hour -6..+6 saatlerini işaretle
+    base = m.kickoff_local.dt.floor("h")
+    ann = pd.concat([pd.DataFrame({"stadium_id": m.stadium_id.values, "match_id": m.match_id.values,
+                                   "datetime_local": (base + pd.Timedelta(hours=k)).values, "rel_hour": k})
+                     for k in CURVE], ignore_index=True)
+    if ann.duplicated(["stadium_id", "datetime_local"]).any():
+        sys.exit("Aynı stadyumda iki maçın -6..+6 saatleri çakışıyor, matches.csv'yi kontrol edin.")
+    ann["window"] = ann.rel_hour.map(window_label)
+    ann["rel_hour"] = ann.rel_hour.astype("Int64")
+    d = d.merge(ann, on=["stadium_id", "datetime_local"], how="left")
+    attrs = ["match_id", "season", "home_team", "away_team", "is_derby", "fans_allowed", "overlap_same_day"]
+    d = d.merge(m[[c for c in attrs if c in m]], on="match_id", how="left")
+
+    wcols = [c for c in w.columns if c not in ("stadium_id", "datetime_local")]
+    d = d.merge(w, on=["stadium_id", "datetime_local"], how="left")
+    if cal is not None:
+        d = d.merge(cal, on="date", how="left")
+    order = ["datetime_local", "date", "hour", "dow", "is_weekend", "year_month", "stadium_id", "geohash", "ring",
+             "min_speed", "max_speed", "avg_speed", "n_vehicles", "any_match_day", "match_id", "rel_hour", "window"]
+    rest = [c for c in d.columns if c not in order]
+    d = d[order + rest].sort_values(["stadium_id", "geohash", "datetime_local"]).reset_index(drop=True)
+    miss_w = d[wcols].isna().all(axis=1).mean() if wcols else 1.0
+    print(f"  hava verisi olmayan satır oranı: {miss_w:.2%}")
+    return d
+
+
+# ---------------------------------------------------------------------------
+# 5) events: maç ve kontrol günleri, stadyum düzeyinde, rel_hour -6..+6
+# ---------------------------------------------------------------------------
+def build_match_windows(sh, m, cd, w, cal=None) -> pd.DataFrame:
+    rows = m[["match_id", "stadium_id", "kickoff_local", "date"]].assign(kind="match", week_offset=0)
+    if cd is not None:
+        c = cd.merge(m[["match_id", "stadium_id", "kickoff_local"]], on="match_id", how="inner")
+        c = c.assign(kind="control", date=pd.to_datetime(c.control_date).dt.normalize())
+        rows = pd.concat([rows, c[rows.columns]], ignore_index=True)
+    # Kontrol gününde maçın SAATİ kullanılır: aynı saatler karşılaştırılır
+    tod = rows.kickoff_local.dt.floor("h") - rows.kickoff_local.dt.normalize()
+    ev = pd.concat([rows.assign(rel_hour=k, datetime_local=rows.date + tod + pd.Timedelta(hours=k)) for k in CURVE],
+                   ignore_index=True)
+    ev["window"] = ev.rel_hour.map(window_label)
+    ev = ev.merge(sh, on=["stadium_id", "datetime_local"], how="left")
+    ev["n_cells_present"] = ev.n_cells_present.fillna(0)
+    if w is not None:
+        ev = ev.merge(w, on=["stadium_id", "datetime_local"], how="left")
+    # Pencere kapsamı (rel -3..+3) ve geçerlilik
+    inw = ev[ev.rel_hour.isin(list(WINDOW))]
+    cov = (inw.groupby(["match_id", "kind", "date"])
+              .apply(lambda g: g.n_cells_present.sum() / (g.n_panel_cells.max() * len(WINDOW)), include_groups=False)
+              .rename("window_coverage").reset_index())
+    ev = ev.merge(cov, on=["match_id", "kind", "date"], how="left")
+    ev["valid"] = (ev.window_coverage >= MIN_WINDOW_COVERAGE).astype(int)
+    # Kalite kontrolü için: o gün 5 stadyumda maç var mı, tatil/arife mi (kontrol günlerinde 0 olmalı)
+    ev["any_match_day"] = ev.date.isin(set(m.date)).astype(int)
+    if cal is not None:
+        ev = ev.merge(cal[[c for c in ["date", "is_public_holiday", "is_arife", "curfew_hours"] if c in cal]],
+                      on="date", how="left")
+    return ev.sort_values(["match_id", "kind", "date", "rel_hour"]).reset_index(drop=True)
+
 # ---------------------------------------------------------------------------
 # Komutlar
 # ---------------------------------------------------------------------------
@@ -181,6 +327,53 @@ def cmd_wincov(args):
           f"(eşik %{MIN_WINDOW_COVERAGE * 100:.0f})")
 
 
+def cmd_merge(args):
+    print("Okunuyor...")
+    tc = pd.read_parquet(need("traffic_cells.parquet"))
+    panel = pd.read_csv(need("cell_panel.csv"), dtype={"stadium_id": str, "geohash": str})
+    m, w, cal = load_matches(), load_weather(), load_calendar()
+    d = build_analysis_dataset(tc, panel, m, w, cal)
+    PROCESSED.mkdir(parents=True, exist_ok=True)
+    d.to_parquet(PROCESSED / "analysis_dataset.parquet", index=False)
+    n_m = d.match_id.nunique()
+    print(f"analysis_dataset.parquet: {len(d):,} satır, {d.geohash.nunique()} hücre, "
+          f"{d.datetime_local.min()} -> {d.datetime_local.max()}")
+    print(f"  trafik verisi olan saatlerde işaretlenen maç: {n_m} / {len(m)}")
+
+
+def cmd_events(args):
+    print("Okunuyor...")
+    sh = load_stadium_hourly()
+    m = load_matches()
+    f = INTERIM / "control_days.csv"
+    cd = pd.read_csv(f, dtype={"match_id": str}) if f.exists() else None
+    if cd is None:
+        print("  ! control_days.csv yok: sadece maç günleri yazılıyor.")
+    wf = INTERIM / "weather_hourly.csv"
+    w = load_weather() if wf.exists() else None
+    cal = load_calendar()
+    ev = build_match_windows(sh, m, cd, w, cal)
+    PROCESSED.mkdir(parents=True, exist_ok=True)
+    ev.to_parquet(PROCESSED / "match_windows.parquet", index=False)
+
+    days = ev.drop_duplicates(["match_id", "kind", "date"])
+    md = days[days.kind == "match"]
+    print(f"match_windows.parquet: {len(ev):,} satır")
+    print(f"  maç günü penceresi geçerli (kapsam >= %{MIN_WINDOW_COVERAGE * 100:.0f}): {int(md.valid.sum())} / {len(md)}")
+    if cd is not None:
+        nc = days[(days.kind == "control") & (days.valid == 1)].groupby("match_id").size()
+        ok = md[(md.valid == 1) & md.match_id.map(nc).fillna(0).ge(3)]
+        print(f"  en az 3 geçerli kontrol günü olan ve kendisi geçerli maç: {len(ok)} / {len(md)}")
+        print("  stadyuma göre:", ok.stadium_id.value_counts().to_dict())
+        cdays = days[days.kind == "control"]
+        bad = int(cdays.any_match_day.sum())
+        if cal is not None:
+            bad_h = int((cdays.is_public_holiday.fillna(0).astype(bool) | cdays.is_arife.fillna(0).astype(bool)).sum())
+        else:
+            bad_h = 0
+        print(f"  KALİTE: maç günü olan kontrol günü: {bad}, tatil/arife olan kontrol günü: {bad_h} (ikisi de 0 olmalı)")
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sp = ap.add_subparsers(dest="cmd", required=True)
@@ -188,6 +381,8 @@ def main():
     p.add_argument("--min-share", type=float, default=MIN_SHARE)
     p = sp.add_parser("wincov"); p.set_defaults(fn=cmd_wincov)
     p.add_argument("--stadium", required=True); p.add_argument("--kickoff", required=True)
+    p = sp.add_parser("merge"); p.set_defaults(fn=cmd_merge)
+    p = sp.add_parser("events"); p.set_defaults(fn=cmd_events)
     args = ap.parse_args()
     args.fn(args)
 
