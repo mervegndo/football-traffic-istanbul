@@ -8,7 +8,8 @@ Galatasaray, Başakşehir, Kasımpaşa), Ağustos 2020 – Ocak 2025, 425 iç sa
 - Kararların gerekçeleri: [KARARLAR.md](KARARLAR.md)
 - Sütun sütun veri sözlüğü: [docs/data_dictionary.md](docs/data_dictionary.md)
 - İBB verisinin kapsamı ve kalitesi: [docs/IBB_KAPSAM_OZETI.md](docs/IBB_KAPSAM_OZETI.md)
-- H1 ve placebo sonuçları: [reports/H1_ANALIZ_RAPORU.md](reports/H1_ANALIZ_RAPORU.md)
+- H1 ve placebo sonuçları (Faz 1): [reports/H1_ANALIZ_RAPORU.md](reports/H1_ANALIZ_RAPORU.md)
+- H1 regresyon modeli (final): [reports/MODEL_H1_RAPORU.md](reports/MODEL_H1_RAPORU.md), sade anlatım [docs/KOD_ACIKLAMA_model_h1.md](docs/KOD_ACIKLAMA_model_h1.md)
 - Literatür (APA): [docs/LITERATUR.md](docs/LITERATUR.md)
 
 ⚠️ Repo'yu OneDrive/Google Drive ile senkronize olan bir klasöre koymayın.
@@ -49,10 +50,13 @@ Proje kökünde, `.venv` açıkken:
 | 7 | `python src/analyze_h1.py` | Emre | `h1_*.csv`, `placebo_*.csv`, `reports/H1_ANALIZ_RAPORU.md`, `reports/figures/h1_*.png` |
 | 8 | `python src/analyze_exploratory.py` | Merve | `exploratory_tests.csv`, `exploratory_groups.csv`, `exploratory_regression.csv`, `stadium_types.csv` |
 | 9 | `python src/make_figures.py` | Merve | `reports/figures/fig1…fig6.png`, `descriptive_*.csv` |
-| 10 | `python -m unittest discover -s tests -v` | ikisi | otomatik kontroller |
+| 10 | `python src/collect_calendar_faz2.py` | Merve | `calendar_faz2.csv` (okul tatili, Ramazan, iftar saati) |
+| 11 | `python src/collect_events.py` (Wikipedia'yı yeniden okumak için `--refresh`) | Merve | `events.csv` (stadyumdaki diğer maçlar, İstanbul Maratonu) |
+| 12 | `python src/model_h1.py` (hızlı deneme: `--skip-slow`) | Merve | `model_h1_*.csv`, `model_h1_manifest.json`, `reports/MODEL_H1_RAPORU.md`, `reports/figures/model_*.png` |
+| 13 | `python -m unittest discover -s tests -v` | ikisi | otomatik kontroller (25 test) |
 
 Beklenen kontrol çıktıları: 6. adımın sonunda **"295 maç, H1 ana örneklem (overlap=0): 283 maç"**, 8. adımın sonunda
-**"q < 0.05 olan keşifsel test: 15 / 24"**.
+**"q < 0.05 olan keşifsel test: 15 / 24"**, 12. adımın sonunda **"Model tablosu: 80,286 satır, 276 maç, 14,161 FE grubu"** ve maç sonrası etkisi **-9.2455**.
 
 ## Hangi tabloyu ne için kullanırım?
 | Dosya | Bir satır | Ne için |
@@ -61,6 +65,8 @@ Beklenen kontrol çıktıları: 6. adımın sonunda **"295 maç, H1 ana örnekle
 | `data/processed/match_effects.csv` | maç × pencere × halka grubu | H1 ve keşifsel testler (birim = maç) |
 | `data/processed/match_effects_hourly.csv` | maç × göreli saat × halka grubu | Saatlik eğriler |
 | `data/interim/control_days_audit.csv` | maç | Hangi maç neden analize girmedi |
+| `data/processed/model_h1_results.csv` | senaryo × pencere | H1 regresyonu, sağlamlık, placebo, deplasman testi |
+| `data/processed/model_h1_event_study.csv` | stadyum × göreli saat | Saat saat regresyon etkisi |
 
 Ayrıntılı sütun açıklamaları: [docs/data_dictionary.md](docs/data_dictionary.md).
 
@@ -69,6 +75,7 @@ Ayrıntılı sütun açıklamaları: [docs/data_dictionary.md](docs/data_diction
 - Maç fikstürleri: Türkiye Futbol Federasyonu (tff.org)
 - Hava durumu: Open-Meteo Historical Weather API
 - Resmi tatiller: `holidays` paketi; COVID kısıtlamaları: İçişleri Bakanlığı genelgeleri (kaynak listesi [docs/CALENDAR_SOURCES.md](docs/CALENDAR_SOURCES.md))
+- Okul tatilleri (MEB), Ramazan (Diyanet), stadyumdaki diğer etkinlikler (Wikipedia): [docs/CALENDAR_SOURCES_FAZ2.md](docs/CALENDAR_SOURCES_FAZ2.md)
 
 ## AI kullanımı
 Bu projede Claude (Merve) ve ChatGPT/Codex (Emre) kullanıldı. Hangi dosyada ne için kullanıldığı ve nasıl
