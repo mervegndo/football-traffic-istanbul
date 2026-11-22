@@ -1,0 +1,160 @@
+stadium_id,date,time_raw,home,away,round_raw,wikipedia_page
+FB,2020-08-31,21:00,Fenerbahçe,Antalyaspor,Pre-season and friendlies LOL Cup SF,2020–21 Fenerbahçe S.K. season
+GS,2020-09-03,17:00(CET),Galatasaray,Hatayspor,"Pre-season, mid-season and friendlies",2020–21 Galatasaray S.K. season
+KAS,2020-09-03,19:00,Kasımpaşa,İstanbul Başakşehir,Pre-season and friendlies Friendly,2020–21 İstanbul Başakşehir F.K. season
+FB,2020-09-05,21:00,Fenerbahçe,Sivasspor,Pre-season and friendlies LOL Cup Final,2020–21 Fenerbahçe S.K. season
+GS,2020-09-24,21:00,Galatasaray,Hajduk Split,Competitions Third qualifying round,2020–21 Galatasaray S.K. season
+BJK,2020-09-24,,Beşiktaş,Rio Ave,Competitions Third qualifying round,2020–21 Beşiktaş J.K. season
+GS,2020-10-14,,Turkey,,2020–21 Nations League,Turkey national football team results (2020–present)
+IBFK,2020-10-28,18:55(CET),İstanbul Başakşehir,Paris Saint-Germain,Competitions 2,2020–21 İstanbul Başakşehir F.K. season
+IBFK,2020-11-04,18:55(CET),İstanbul Başakşehir,Manchester United,Competitions 3,2020–21 İstanbul Başakşehir F.K. season
+BJK,2020-11-11,,Turkey,,Friendly,Turkey national football team results (2020–present)
+FB,2020-11-15,,Turkey,,2020–21 Nations League,Turkey national football team results (2020–present)
+FB,2020-11-24,21:00,Fenerbahçe,Sivas Belediyespor,,2020–21 Turkish Cup
+KAS,2020-11-26,15:00,Kasımpaşa,24Erzincanspor,Competitions Fourth round,2020–21 Kasımpaşa S.K. season
+IBFK,2020-12-02,18:55(CET),İstanbul Başakşehir,RB Leipzig,Competitions 5,2020–21 İstanbul Başakşehir F.K. season
+GS,2020-12-15,21:00,Galatasaray,Darıca Gençlerbirliği,Competitions Fifth Round,2020–21 Galatasaray S.K. season
+KAS,2020-12-15,13:00,Kasımpaşa,Muğlaspor,Competitions Fifth round,2020–21 Kasımpaşa S.K. season
+FB,2020-12-16,21:00,Fenerbahçe,Karacabey Belediyespor,,2020–21 Turkish Cup
+BJK,2020-12-17,21:00,Beşiktaş,Tarsus İdman Yurdu,Competitions Fifth round,2020–21 Beşiktaş J.K. season
+IBFK,2020-12-17,19:00,İstanbul Başakşehir,Turgutluspor,Competitions Fifth round,2020–21 İstanbul Başakşehir F.K. season
+BJK,2021-01-13,20:45,Beşiktaş,Çaykur Rizespor,Competitions Sixth round,2020–21 Beşiktaş J.K. season
+FB,2021-01-14,20:45,Fenerbahçe,Kasımpaşa,Competitions Round of 16,2020–21 Kasımpaşa S.K. season
+GS,2021-01-19,16:00,Yeni Malatyaspor,Fatih Karagümrük,22,2020–21 Fatih Karagümrük S.K. season
+FB,2021-02-09,20:45,Fenerbahçe,İstanbul Başakşehir,Competitions Quarter-finals,2020–21 İstanbul Başakşehir F.K. season
+GS,2021-02-10,20:45,Galatasaray,Alanyaspor,Competitions Quarter-finals,2020–21 Galatasaray S.K. season
+BJK,2021-03-16,20:45,Beşiktaş,İstanbul Başakşehir,Competitions Semi-finals,2020–21 Beşiktaş J.K. season
+IBFK,2021-08-03,19:00,İstanbul Başakşehir,Hatayspor,Pre-season and friendlies Friendly,2021–22 İstanbul Başakşehir F.K. season
+IBFK,2021-08-06,19:00,İstanbul Başakşehir,Yeni Malatyaspor,Pre-season and friendlies Friendly,2021–22 İstanbul Başakşehir F.K. season
+FB,2021-08-19,21:45,Fenerbahçe,HJK,Competitions First leg,2021–22 Fenerbahçe S.K. season
+BJK,2021-09-01,,Turkey,,2022 World Cup qualification,Turkey national football team results (2020–present)
+BJK,2021-09-15,19:45,Beşiktaş,Borussia Dortmund,Competitions 1,2021–22 Beşiktaş J.K. season
+GS,2021-09-16,19:45,Galatasaray,Lazio,Competitions 1,2021–22 Galatasaray S.K. season
+FB,2021-09-30,19:45,Fenerbahçe,Olympiacos,Competitions 2,2021–22 Fenerbahçe S.K. season
+FB,2021-10-08,,Turkey,,2022 World Cup qualification,Turkey national football team results (2020–present)
+BJK,2021-10-19,19:45,Beşiktaş,Sporting CP,Competitions 3,2021–22 Beşiktaş J.K. season
+FB,2021-10-21,19:45,Fenerbahçe,Antwerp,Competitions 3,2021–22 Fenerbahçe S.K. season
+GS,2021-11-04,20:45,Galatasaray,Lokomotiv Moscow,Competitions 4,2021–22 Galatasaray S.K. season
+IBFK,2021-11-13,,Turkey,,2022 World Cup qualification,Turkey national football team results (2020–present)
+BJK,2021-11-24,20:45,Beşiktaş,Ajax,Competitions 5,2021–22 Beşiktaş J.K. season
+GS,2021-11-25,20:45,Galatasaray,Marseille,Competitions 5,2021–22 Galatasaray S.K. season
+IBFK,2021-11-30,17:00,İstanbul Başakşehir,Bodrumspor,Competitions Fourth round,2021–22 İstanbul Başakşehir F.K. season
+KAS,2021-11-30,13:00,Kasımpaşa,Alanya Kestelspor,,2021–22 Turkish Cup
+FB,2021-12-09,20:45,Fenerbahçe,Eintracht Frankfurt,Competitions 6,2021–22 Fenerbahçe S.K. season
+GS,2021-12-28,21:00,Galatasaray,Denizlispor,Competitions Fifth round,2021–22 Galatasaray S.K. season
+KAS,2021-12-28,13:00,Kasımpaşa,Kocaelispor,,2021–22 Turkish Cup
+FB,2021-12-29,21:00,Fenerbahçe,Afjet Afyonspor,Competitions Fifth round,2021–22 Fenerbahçe S.K. season
+BJK,2021-12-30,21:00,Beşiktaş,Altay,Competitions Fifth round,2021–22 Beşiktaş J.K. season
+GS,2022-01-28,14:00(CET),Galatasaray,Tuzlaspor,Pre-season and friendlies Friendly,2021–22 Galatasaray S.K. season
+FB,2022-02-08,20:30,Fenerbahçe,Kayserispor,Competitions Round of 16,2021–22 Fenerbahçe S.K. season
+KAS,2022-02-08,14:30,Kasımpaşa,Gaziantep FK,,2021–22 Turkish Cup
+BJK,2022-02-10,20:30,Beşiktaş,Göztepe,Competitions Round of 16,2021–22 Beşiktaş J.K. season
+FB,2022-02-17,20:45,Fenerbahçe,Slavia Prague,Competitions First leg,2021–22 Fenerbahçe S.K. season
+BJK,2022-03-02,20:30,Beşiktaş,Kayserispor,Competitions Quarterfinal,2021–22 Beşiktaş J.K. season
+GS,2022-04-14,17:00(CET),Galatasaray,Dynamo Kyiv,Pre-season and friendlies Global Tour for Peace,2021–22 Galatasaray S.K. season
+FB,2022-04-19,17:00,Fenerbahçe,Shakhtar Donetsk,Pre-season and friendlies Global Tour for Peace,2021–22 Fenerbahçe S.K. season
+IBFK,2022-06-04,,Turkey,,2022–23 Nations League,Turkey national football team results (2020–present)
+IBFK,2022-07-15,18:00,İstanbul Başakşehir,Konyaspor,Pre-season and friendlies Friendly,2022–23 İstanbul Başakşehir F.K. season
+IBFK,2022-07-21,20:45,İstanbul Başakşehir,Maccabi Netanya,Competitions First leg,2022–23 İstanbul Başakşehir F.K. season
+GS,2022-07-24,20:00,Galatasaray,Kasımpaşa,Pre-season and friendlies Friendly,2022–23 Galatasaray S.K. season
+FB,2022-07-27,20:00,Fenerbahçe,Dynamo Kyiv,Competitions Second leg,2022–23 Fenerbahçe S.K. season
+BJK,2022-07-30,19:00,Beşiktaş,Sampdoria,Friendlies,2022–23 Beşiktaş J.K. season
+KAS,2022-07-30,20:00,Kasımpaşa,Pendikspor,Pre-season and friendlies Friendly,2022–23 Kasımpaşa S.K. season
+FB,2022-08-04,20:00,Fenerbahçe,Slovácko,Competitions First leg,2022–23 Fenerbahçe S.K. season
+IBFK,2022-08-11,20:45,İstanbul Başakşehir,Breiðablik,Competitions Second leg,2022–23 İstanbul Başakşehir F.K. season
+IBFK,2022-08-18,20:45,İstanbul Başakşehir,Antwerp,Competitions First leg,2022–23 İstanbul Başakşehir F.K. season
+FB,2022-08-25,20:00,Fenerbahçe,Austria Wien,Competitions Second leg,2022–23 Fenerbahçe S.K. season
+FB,2022-09-08,19:45,Fenerbahçe,Dynamo Kyiv,Competitions 1,2022–23 Fenerbahçe S.K. season
+IBFK,2022-09-15,22:00,İstanbul Başakşehir,Fiorentina,Competitions 2,2022–23 İstanbul Başakşehir F.K. season
+IBFK,2022-09-22,,Turkey,,2022–23 Nations League,Turkey national football team results (2020–present)
+GS,2022-09-24,19:00,Galatasaray,İstanbulspor,Pre-season and friendlies Friendly,2022–23 Galatasaray S.K. season
+FB,2022-10-06,22:00,Fenerbahçe,AEK Larnaca,Competitions 3,2022–23 Fenerbahçe S.K. season
+IBFK,2022-10-13,19:45,İstanbul Başakşehir,RFS,Competitions 4,2022–23 İstanbul Başakşehir F.K. season
+GS,2022-10-19,21:00,Galatasaray,Kastamonuspor 1966,Competitions Third round,2022–23 Galatasaray S.K. season
+FB,2022-10-27,19:45,Fenerbahçe,Rennes,Competitions 5,2022–23 Fenerbahçe S.K. season
+IBFK,2022-11-03,18:30,İstanbul Başakşehir,Heart of Midlothian,Competitions 6,2022–23 İstanbul Başakşehir F.K. season
+GS,2022-11-08,21:00,Galatasaray,Yeşilyurt Ofspor,Competitions Fourth round,2022–23 Galatasaray S.K. season
+BJK,2022-11-09,21:00,Beşiktaş,Serik Belediyespor,Competitions Fourth round,2022–23 Beşiktaş J.K. season
+BJK,2022-11-29,19:00,Beşiktaş,İstanbulspor,Friendlies,2022–23 Beşiktaş J.K. season
+FB,2022-11-30,20:00,Fenerbahçe,Rayo Vallecano,Pre-season and friendlies Friendly,2022–23 Fenerbahçe S.K. season
+BJK,2022-12-02,19:00,Beşiktaş,Fatih Karagümrük,Friendlies,2022–23 Beşiktaş J.K. season
+FB,2022-12-03,19:00,Fenerbahçe,Villarreal,Pre-season and friendlies Friendly,2022–23 Fenerbahçe S.K. season
+GS,2022-12-03,16:00,Galatasaray,Rayo Vallecano,Pre-season and friendlies Friendly,2022–23 Galatasaray S.K. season
+GS,2022-12-06,20:00,Galatasaray,Villarreal,Pre-season and friendlies Friendly,2022–23 Galatasaray S.K. season
+FB,2022-12-20,21:00,Fenerbahçe,İstanbulspor,Competitions Fifth round,2022–23 Fenerbahçe S.K. season
+IBFK,2022-12-20,19:00,İstanbul Başakşehir,Göztepe,Competitions Fifth round,2022–23 İstanbul Başakşehir F.K. season
+KAS,2022-12-20,13:00,Kasımpaşa,Ümraniyespor,,2022–23 Turkish Cup
+BJK,2022-12-21,21:00,Beşiktaş,Şanlıurfaspor,Competitions Fifth round,2022–23 Beşiktaş J.K. season
+GS,2022-12-22,21:00,Galatasaray,Ankara Keçiörengücü,Competitions Fifth round,2022–23 Galatasaray S.K. season
+FB,2023-01-19,20:30,Fenerbahçe,Çaykur Rizespor,Competitions Round of 16,2022–23 Fenerbahçe S.K. season
+IBFK,2023-03-15,,İstanbul Başakşehir,Gent,Competitions Second leg,2022–23 İstanbul Başakşehir F.K. season
+FB,2023-03-16,20:45,Fenerbahçe,Sevilla,Competitions Second leg,2022–23 Fenerbahçe S.K. season
+FB,2023-03-23,19:00,Fenerbahçe,Zenit Saint Petersburg,Pre-season and friendlies Friendly,2022–23 Fenerbahçe S.K. season
+GS,2023-04-05,20:30,Galatasaray,Başakşehir,Competitions Quarter-finals,2022–23 Galatasaray S.K. season
+FB,2023-04-06,20:30,Fenerbahçe,Kayserispor,Competitions Quarter-finals,2022–23 Fenerbahçe S.K. season
+BJK,2023-04-12,20:30,Beşiktaş,Atlético Madrid,Friendlies,2022–23 Beşiktaş J.K. season
+IBFK,2023-05-04,20:30,İstanbul Başakşehir,Ankaragücü,Competitions Semi-finals first leg,2022–23 İstanbul Başakşehir F.K. season
+KAS,2023-05-16,20:00,İstanbulspor,Galatasaray,Competitions 34,2022–23 Galatasaray S.K. season
+FB,2023-05-24,20:30,Fenerbahçe,Sivasspor,Competitions Semi-finals Second leg,2022–23 Fenerbahçe S.K. season
+FB,2023-07-26,21:00,Fenerbahçe,Zimbru Chișinău,Competitions First leg,2023–24 Fenerbahçe S.K. season
+BJK,2023-07-27,,Beşiktaş,Tirana,Competitions First leg,2023–24 Beşiktaş J.K. season
+GS,2023-08-02,21:30,Galatasaray,Žalgiris,Competitions Second leg,2023–24 Galatasaray S.K. season
+KAS,2023-08-05,,Kasımpaşa,Ümraniyespor,Pre-season and friendlies Friendly,2023–24 Kasımpaşa S.K. season
+FB,2023-08-10,21:00,Fenerbahçe,Maribor,Competitions First leg,2023–24 Fenerbahçe S.K. season
+GS,2023-08-15,21:00,Galatasaray,Olimpija Ljubljana,Competitions Second leg,2023–24 Galatasaray S.K. season
+BJK,2023-08-17,,Beşiktaş,Neftchi Baku,Competitions First leg,2023–24 Beşiktaş J.K. season
+FB,2023-08-24,20:00,Fenerbahçe,Twente,Competitions First leg,2023–24 Fenerbahçe S.K. season
+GS,2023-08-29,22:00,Galatasaray,Molde,Competitions Second leg,2023–24 Galatasaray S.K. season
+BJK,2023-08-31,,Beşiktaş,Dynamo Kyiv,Competitions Second leg,2023–24 Beşiktaş J.K. season
+FB,2023-09-21,19:45,Fenerbahçe,Nordsjælland,Competitions 1,2023–24 Fenerbahçe S.K. season
+FB,2023-10-26,19:45,Fenerbahçe,Ludogorets Razgrad,Competitions 3,2023–24 Fenerbahçe S.K. season
+KAS,2023-10-31,12:00,Kasımpaşa,68 Aksaray Belediye Spor,Competitions Third round,2023–24 Kasımpaşa S.K. season
+KAS,2023-12-06,13:00,Kasımpaşa,Kırşehirspor,Competitions Fourth round,2023–24 Kasımpaşa S.K. season
+IBFK,2023-12-07,21:00,İstanbul Başakşehir,Şanlıurfaspor,,2023–24 Turkish Cup
+FB,2023-12-14,20:45,Fenerbahçe,Spartak Trnava,Competitions 6,2023–24 Fenerbahçe S.K. season
+BJK,2024-01-16,21:00,Beşiktaş,Eyüpspor,Competitions Fifth round,2023–24 Beşiktaş J.K. season
+KAS,2024-01-16,15:00,Kasımpaşa,Bandırmaspor,,2023–24 Turkish Cup
+FB,2024-01-17,21:00,Fenerbahçe,Adanaspor,Competitions Fifth round,2023–24 Fenerbahçe S.K. season
+IBFK,2024-01-17,13:00,İstanbul Başakşehir,Boluspor,,2023–24 Turkish Cup
+GS,2024-01-18,21:00,Galatasaray,Ümraniyespor,Competitions Fifth round,2023–24 Galatasaray S.K. season
+GS,2024-02-06,20:45,Galatasaray,Bandırmaspor,Competitions Round of 16,2023–24 Galatasaray S.K. season
+IBFK,2024-02-07,17:30,İstanbul Başakşehir,Hatayspor,,2023–24 Turkish Cup
+GS,2024-02-15,20:45,Galatasaray,Sparta Prague,Competitions First leg,2023–24 Galatasaray S.K. season
+BJK,2024-02-28,20:45,Beşiktaş,Konyaspor,Competitions Quarter-finals,2023–24 Beşiktaş J.K. season
+GS,2024-02-29,20:45,Galatasaray,Fatih Karagümrük,Competitions Quarter-finals,2023–24 Galatasaray S.K. season
+FB,2024-03-14,20:45,Fenerbahçe,Union Saint-Gilloise,Competitions Second leg,2023–24 Fenerbahçe S.K. season
+FB,2024-04-18,22:00,Fenerbahçe,Olympiacos,Competitions Second leg,2023–24 Fenerbahçe S.K. season
+BJK,2024-05-07,20:30,Beşiktaş,MKE Ankaragücü,Competitions Semi-finals Second leg,2023–24 Beşiktaş J.K. season
+FB,2024-07-18,20:30,Fenerbahçe,Hull City,Pre-season and friendlies Friendly,2024–25 Fenerbahçe S.K. season
+IBFK,2024-07-25,,Başakşehir,SP La Fiorita,Competitions First leg,2024–25 İstanbul Başakşehir F.K. season
+FB,2024-07-30,20:00,Fenerbahçe,Lugano,Competitions Second leg,2024–25 Fenerbahçe S.K. season
+FB,2024-08-13,20:00,Fenerbahçe,Lille,Competitions Second leg,2024–25 Fenerbahçe S.K. season
+IBFK,2024-08-15,,Başakşehir,Iberia,Competitions Second leg,2024–25 İstanbul Başakşehir F.K. season
+KAS,2024-08-19,,Eyüpspor,Bodrum,2,2024–25 Eyüpspor season
+GS,2024-08-27,22:00,Galatasaray,Young Boys,Competitions Second leg,2024–25 Galatasaray S.K. season
+IBFK,2024-08-28,,Başakşehir,St Patrick's Athletic,Competitions Second leg,2024–25 İstanbul Başakşehir F.K. season
+BJK,2024-08-29,,Beşiktaş,Lugano,Competitions Second leg,2024–25 Beşiktaş J.K. season
+KAS,2024-09-01,,Eyüpspor,Trabzonspor,4,2024–25 Eyüpspor season
+GS,2024-09-25,22:00,Galatasaray,PAOK,Competitions 1,2024–25 Galatasaray S.K. season
+FB,2024-09-26,19:45,Fenerbahçe,Union Saint-Gilloise,Competitions 1,2024–25 Fenerbahçe S.K. season
+KAS,2024-09-29,,Eyüpspor,Gaziantep,7,2024–25 Eyüpspor season
+BJK,2024-10-03,,Beşiktaş,Eintracht Frankfurt,Competitions 2,2024–25 Beşiktaş J.K. season
+KAS,2024-10-19,,Eyüpspor,Göztepe,9,2024–25 Eyüpspor season
+GS,2024-10-23,17:30(CET),Galatasaray,IF Elfsborg,Competitions 3,2024–25 Galatasaray S.K. season
+FB,2024-10-24,22:00,Fenerbahçe,Manchester United,Competitions 3,2024–25 Fenerbahçe S.K. season
+KAS,2024-11-03,,Eyüpspor,Hatayspor,11,2024–25 Eyüpspor season
+BJK,2024-11-06,,Beşiktaş,Malmö FF,Competitions 4,2024–25 Beşiktaş J.K. season
+GS,2024-11-07,20:45,Galatasaray,Tottenham Hotspur,Competitions 4,2024–25 Galatasaray S.K. season
+FB,2024-11-15,20:00,Fenerbahçe,Zenit Saint Petersburg,Pre-season and friendlies Friendly,2024–25 Fenerbahçe S.K. season
+KAS,2024-11-23,,Eyüpspor,Çaykur Rizespor,13,2024–25 Eyüpspor season
+KAS,2024-12-08,,Eyüpspor,Samsunspor,15,2024–25 Eyüpspor season
+FB,2024-12-11,18:30,Fenerbahçe,Athletic Bilbao,Competitions 6,2024–25 Fenerbahçe S.K. season
+KAS,2024-12-17,,Eyüpspor,Etimesgut Belediyespor,Fifth round,2024–25 Eyüpspor season
+KAS,2024-12-20,20:00,Eyüpspor,Fenerbahçe,Competitions 17,2024–25 Fenerbahçe S.K. season
+GS,2025-01-08,20:30,Galatasaray,Başakşehir,Competitions 1,2024–25 Galatasaray S.K. season
+KAS,2025-01-08,,Eyüpspor,Boluspor,1,2024–25 Eyüpspor season
+KAS,2025-01-09,20:30,Kasımpaşa,Fenerbahçe,Competitions 1,2024–25 Fenerbahçe S.K. season
+KAS,2025-01-19,,Eyüpspor,Alanyaspor,20,2024–25 Eyüpspor season
+GS,2025-01-21,18:30,Galatasaray,Dynamo Kyiv,Competitions 7,2024–25 Galatasaray S.K. season
+BJK,2025-01-22,,Beşiktaş,Athletic Bilbao,Competitions 7,2024–25 Beşiktaş J.K. season
+FB,2025-01-23,20:45,Fenerbahçe,Lyon,Competitions 7,2024–25 Fenerbahçe S.K. season
