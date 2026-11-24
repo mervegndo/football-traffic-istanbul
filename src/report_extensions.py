@@ -164,14 +164,13 @@ def fig_results(e1, groups):
 
 
 def fig_permutation(e3, draws):
-    fig, axes = plt.subplots(1, 3, figsize=(12, 3.2))
+    fig, axes = plt.subplots(1, 3, figsize=(12, 3.5))
     for ax, w in zip(axes, WINDOWS):
         d = draws[f"{w}_pct"]
         obs = float(e3.loc[e3.window == w, "effect_pct_obs"].iloc[0])
         ax.hist(d, bins=40, color=BLUE, alpha=.85, edgecolor="white", lw=.5)
         ax.axvline(obs, color=ORANGE, lw=2.5)
-        ax.text(obs, ax.get_ylim()[1] * .92, f" gerçek: {tr(obs)} %", color=INK, fontsize=9,
-                ha="left" if obs > d.min() else "right")
+        ax.text(obs, ax.get_ylim()[1] * .92, f"  gerçek: {tr(obs)} %", color=INK, fontsize=9, ha="left")
         ax.set_title(WLAB[w], color=INK, fontsize=10)
         ax.set_xlabel("Etiketler karıştırılınca etki (%)")
         ax.grid(axis="y", color=GRID, lw=.6)
