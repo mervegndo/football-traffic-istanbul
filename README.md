@@ -53,10 +53,14 @@ Proje kökünde, `.venv` açıkken:
 | 10 | `python src/collect_calendar_faz2.py` | Merve | `calendar_faz2.csv` (okul tatili, Ramazan, iftar saati) |
 | 11 | `python src/collect_events.py` (Wikipedia'yı yeniden okumak için `--refresh`) | Merve | `events.csv` (stadyumdaki diğer maçlar, İstanbul Maratonu) |
 | 12 | `python src/model_h1.py` (hızlı deneme: `--skip-slow`) | Merve | `model_h1_*.csv`, `model_h1_manifest.json`, `reports/MODEL_H1_RAPORU.md`, `reports/figures/model_*.png` |
-| 13 | `python -m unittest discover -s tests -v` | ikisi | otomatik kontroller (25 test) |
+| 13 | `python src/collect_attendance.py` | Merve | `attendance.csv` (Wikipedia seyirci sayıları, `data/external/` anlık görüntüsünden) |
+| 14 | `python src/model_extensions.py` (hızlı deneme: `--perms 200`) | Merve | `ext_*.csv`, `reports/EXTENSIONS_RAPORU.md` (mesafe, seyirci doz-etki, maç sonucu/derbi, permütasyon testi) |
+| 15 | `python src/ml_predict.py` | Merve | `ml_*.csv`, `reports/ML_RAPORU.md` (LightGBM: maç bilgisiyle / maç bilgisi olmadan tahmin, SHAP) |
+| 16 | `python src/make_dashboard.py` | Merve | `reports/dashboard/index.html` (etkileşimli sonuç gezgini; tarayıcıda açılır) |
+| 17 | `python -m unittest discover -s tests -v` | ikisi | otomatik kontroller (30 test) |
 
 Beklenen kontrol çıktıları: 6. adımın sonunda **"295 maç, H1 ana örneklem (overlap=0): 283 maç"**, 8. adımın sonunda
-**"q < 0.05 olan keşifsel test: 15 / 24"**, 12. adımın sonunda **"Model tablosu: 80,286 satır, 276 maç, 14,161 FE grubu"** ve maç sonrası etkisi **-9.2455**.
+**"q < 0.05 olan keşifsel test: 15 / 24"**, 12. adımın sonunda **"Model tablosu: 80,286 satır, 276 maç, 14,161 FE grubu"** ve maç sonrası etkisi **-9.2455**; 13. adımın sonunda **"214 seyircili maçta sayı var, ... 0 skor uyuşmazlığı"**, 14. adımda permütasyon p değerleri **0.0005**.
 
 ## Hangi tabloyu ne için kullanırım?
 | Dosya | Bir satır | Ne için |
