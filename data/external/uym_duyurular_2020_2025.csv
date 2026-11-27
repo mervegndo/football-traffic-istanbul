@@ -1,0 +1,826 @@
+announcement_id,type,start_local,end_local,latitude,longitude,title
+579842,Yolun Trafiğe Kapanması,2020-07-01 23:52:40,2020-07-02 06:00:00,41.054783,28.968522,"Piyalepaşa Tünel-Kağıthane Yönü,bakım - onarım çalışması nedeniyle tüm şeritler trafiğe kapatılmıştır. Alternatif güzergahları tercih ediniz"
+580104,Yolun Trafiğe Kapanması,2020-07-04 03:20:41,2020-07-04 07:00:00,41.058099,28.974936,"Bomonti -Dolmabahçe Tüneli, Bomonti - Dolmabahçe yönü trafiğe kapatılmıştır."
+580197,Yolun Trafiğe Kapanması,2020-07-05 20:43:00,2020-07-05 23:30:00,41.102182,28.996418,TEM Seyrantepe Yanyol Galatasaray A.Ş. - Trabzonspor A.Ş. takımları arasında oynananacak olan futbol müsabakası nedeni ile trafiğe kapatılmı
+580663,Yolun Trafiğe Kapanması,2020-07-09 23:18:35,2020-07-10 06:00:00,41.058099,28.974936,"Dolmabahçe Tüneli Bomonti-Dolmabahçe Yönü,bakım-onarım çalışması nedeniyle trafiğe kapatılmıştır. Alternatif güzergahları kullanınız."
+580672,Kontrollü Kapama (Protokol),2020-07-10 01:05:26,2020-07-10 10:00:00,41.042307,29.037924,Kontrollü Kapama
+580887,Yolun Trafiğe Kapanması,2020-07-12 16:25:24,2020-07-12 23:52:00,41.009539,28.955581,Beyazıt Ordu Caddesi Trafiğe kapalıdır.
+581014,Yolun Trafiğe Kapanması,2020-07-13 23:06:43,2020-07-14 06:30:00,41.040356,28.994917,"Dolmabahçe Tüneli Dolmabahçe-Bomonti Yönü, bakım onarım çalışması nedeniyle trafiğe kapatılmıştır. Alternatif güzergahları kullanınız."
+581485,Yolun Trafiğe Kapanması,2020-07-19 17:15:55,2020-07-19 20:44:00,41.00983033,28.95382145,Ordu Caddesi Yayalaştırma Projesi kapsamında her iki yönde trafiğe kapatılmıştır. Alternatif güzergahları kullanınız.
+581598,Haber,2020-07-20 17:00:53,2020-07-21 03:34:00,41.020248,28.973214,Yolun Trafiğe Kapanması!
+581881,Haber,2020-07-23 14:15:03,2020-07-24 16:59:00,41.008365,28.976548,AYASOFYA CAMİSİ'NİN İBADETE AÇILMASI NEDENİYLE KAPATILACAK YOLLAR VE ALTERNATİF GÜZERGAHLAR
+583132,Yolun Trafiğe Kapanması,2020-07-26 10:21:54,2020-08-09 21:00:00,41.009555,28.954979,Ordu Caddesi Yayalaştırma Projesi kapsamında her iki yönde trafiğe kapatılmıştır. Alternatif güzergahları kullanınız.
+583247,Haber,2020-07-27 16:53:48,2020-07-28 03:32:00,41.02334,28.967206,Yolun Trafiğe Kapanması!
+584056,Haber,2020-07-29 22:39:28,2020-07-29 23:58:00,41.003333,28.958681,Yolun Trafiğe Kapanması
+584843,Yolun Trafiğe Kapanması,2020-08-09 08:06:23,2020-08-09 22:34:00,41.097642,28.952112,D-020 DEVLET YOLU HASDAL KIŞLASI MEVKİİ TEM OTOYOLU İSTİKAMETİ ÜST GEÇİT ÇÖKMESİ
+585182,Yolun Trafiğe Kapanması,2020-08-13 11:10:27,2020-08-16 09:30:00,41.03435,28.93159,EDİRNEKAPI METROBÜS İSTASYONU ÜST GEÇİT ÇALIŞMASI
+586230,Yolun Trafiğe Kapanması,2020-08-16 10:28:01,2020-08-16 20:56:00,41.009458,28.953639,Ordu Caddesi Yayalaştırma Projesi kapsamında her iki yönde trafiğe kapatılmıştır. Alternatif güzergahları kullanınız.
+586346,Yolun Trafiğe Kapanması,2020-08-18 01:29:55,2020-08-18 04:31:00,41.024207,28.965132,Yolun trafiğe kapatılması.
+588560,Yolun Trafiğe Kapanması,2020-08-23 11:00:14,2020-08-23 21:29:00,41.00983033,28.95382145,Ordu Caddesi Yayalaştırma Projesi kapsamında her iki yönde trafiğe kapatılmıştır. Alternatif güzergahları kullanınız.
+588676,Haber,2020-08-24 23:04:58,2020-08-25 04:30:00,41.024339,28.965332,Atatürk Köprüsü bakım onarım çalışması
+588946,Yolun Trafiğe Kapanması,2020-08-27 20:08:10,2020-08-28 05:01:00,41.005421,28.994105,Avrasya Tüneli planlı bakım çalışmaları sebebiyle 00:01-05:00 arası her iki yönde geçici olarak trafiğe kapatılmıştır.
+588957,Yolun Trafiğe Kapanması,2020-08-28 00:27:41,2020-08-28 04:46:00,41.000023,29.056033,D100 Uzunçayır dönüşü Bostancı yönü trafiğe geçici süreyle kapatılmıştır. Alternatif güzergahları tercih ediniz.
+589510,Haber,2020-09-03 21:02:45,2020-09-03 21:31:00,41.005795,28.997133,Yolun Trafiğe Kapatılması!
+589677,Yolun Trafiğe Kapanması,2020-09-06 09:58:25,2020-09-06 20:20:00,41.009549,28.955798,Ordu Caddesi Yayalaştırma Projesi kapsamında her iki yönde trafiğe kapatılmıştır. Alternatif güzergahları kullanınız.
+591243,Yolun Trafiğe Kapanması,2020-09-13 13:34:57,2020-10-04 20:03:00,41.00983033,28.95382145,Ordu Caddesi Yayalaştırma Projesi kapsamında her iki yönde trafiğe kapatılmıştır. Alternatif güzergahları kullanınız.
+591247,Diğer,2020-09-13 15:28:21,2020-09-13 15:56:00,41.0833435,28.97669727,Seyrantepe -Kağıthane yönü sol şeritte İSKİ çalışması nedeniyle 2 şerit trafiğe kapalı.Bölge trafiği yoğun.
+591804,Haber,2020-09-20 05:56:18,2020-09-20 14:59:00,41.011908,28.987778,Vodafone İstanbul Yarı Maratonu!
+591885,Haber,2020-09-21 15:48:44,2020-09-22 03:35:00,41.023971,28.965189,Yolun Trafiğe Kapanması
+591902,Yolun Trafiğe Kapanması,2020-09-21 23:27:18,2020-09-22 02:00:00,41.064097,28.953159,"Kağıthane Tünel-Piyalepaşa Yönü Sütlüce Girişi, trafiğe kapatılmıştır."
+594329,Haber,2020-09-28 17:02:03,2020-09-29 04:24:00,41.02269828,28.96145523,Haber
+594358,Yolun Trafiğe Kapanması,2020-09-29 02:33:49,2020-12-17 03:40:00,41.023702,28.964288,Yolun Trafiğe Kapanması Yeni Galata ve Atatürk Köprüleri (Unkapanı)
+594732,Yolun Trafiğe Kapanması,2020-09-30 15:54:27,2020-10-01 03:30:00,41.020257,28.973372,Yeni Galata ve Atatürk Köprülerii 02:30-03:30 saatleri arasında araç ve yaya trafiğine kapatılarak deniz trafiğine açılmıştır.
+598487,Haber,2020-10-05 15:43:51,2020-10-06 03:30:00,41.020063,28.973243,Haber
+601079,Yolun Trafiğe Kapanması,2020-10-11 10:13:31,2020-10-11 21:42:00,41.009604,28.953521,Ordu Caddesi Yayalaştırma Projesi kapsamında her iki yönde trafiğe kapatılmıştır. Alternatif güzergahları kullanınız.
+601664,Haber,2020-10-12 16:21:52,2020-10-13 04:30:00,41.023939,28.964545,Yeni Galata ve Atatürk Köprülerinin Deniz Trafiğine Açılması (Haber)
+602524,Haber,2020-10-14 16:05:59,2020-10-16 05:19:00,41.00517,28.995872,Yolun Trafiğe Kapanması!
+602654,Yolun Trafiğe Kapanması,2020-10-15 03:00:50,2020-10-15 06:27:00,41.005889,28.998821,Avrasya Tüneli Bakım Onarım çalışması nedeni ile geçici süreyle trafiğe kapatılmıştır.
+603734,Yolun Trafiğe Kapanması,2020-10-18 16:15:03,2020-10-25 22:00:00,41.009531,28.956709,Ordu caddesi yayalaştırma projesi kapsamında her iki yönde trafiğe kapatılmışır.Alternatif güzergahları kullanınız.
+604010,Haber,2020-10-19 19:11:24,2020-10-20 04:30:00,41.019978,28.973042,Yolun Trafiğe Kapanması
+604921,Haber,2020-10-24 06:00:09,2020-10-24 11:59:00,41.001722,28.950693,Haber
+605101,Yolun Trafiğe Kapanması,2020-10-25 08:13:41,2020-10-25 12:39:00,40.967377,29.062835,İSTANBULU KOŞUYORUM!
+608761,Haber,2020-10-28 19:54:42,2020-10-29 14:14:00,41.015436,28.95404,29 EKİM CUMHURİYET BAYRAMI DOLAYISIYLA KAPATILACAK YOLLAR
+608780,Yolun Trafiğe Kapanması,2020-10-28 23:20:29,2020-10-29 04:00:00,41.023929,28.96476,Yeni Galata ve Atatürk Köprüsü!
+609271,Haber,2020-11-01 01:20:30,2020-11-01 17:00:00,41.010558,29.021681,Haber
+609544,Haber,2020-11-02 15:55:07,2020-11-03 04:00:00,41.02269828,28.96145523,Haber
+610296,Haber,2020-11-06 17:07:00,2020-11-08 17:00:00,41.045902,29.033931,Haber
+610594,Yolun Trafiğe Kapanması,2020-11-08 10:52:40,2020-11-08 20:51:00,41.00983033,28.95382145,Ordu caddesi yayalaştırma projesi kapsamında her iki yönde trafiğe kapatılmışır.Alternatif güzergahları kullanınız.
+610696,Haber,2020-11-08 23:03:18,2020-11-11 17:00:00,41.044495,29.035245,"""Formula 1"" Tanıtım çekimleri için kapatılacak yollar!"
+615848,Yolun Trafiğe Kapanması,2020-11-15 09:57:25,2020-11-22 20:30:00,41.00983033,28.95382145,"Ordu Caddesi,Yayalaştırma Projesi kapsamında her iki yönde trafiğe kapalıdır.Alternatif güzergahları kullanınız."
+618304,Haber,2020-11-24 03:16:36,2020-11-24 04:00:00,41.024263,28.964974,Atatürk ve Yeni Galata Köprüsü'nün Deniz trafiğine açılması.
+621516,Yolun Trafiğe Kapanması,2020-11-29 10:05:36,2020-11-29 20:30:00,41.00983033,28.95382145,"Ordu Caddesi,Yayalaştırma Projesi kapsamında her iki yönde trafiğe kapalıdır.Alternatif güzergahları kullanınız."
+625339,Haber,2020-12-09 21:38:38,2020-12-12 01:00:00,41.005889,28.997404,Yolun Trafiğe Kapanması! Avrasya Tüneli
+626934,Yolun Trafiğe Kapanması,2020-12-13 10:26:46,2020-12-13 21:52:00,41.00983033,28.95382145,"Ordu Caddesi,Yayalaştırma Projesi kapsamında her iki yönde trafiğe kapalıdır.Alternatif güzergahları kullanınız."
+638187,Yolun Trafiğe Kapanması,2020-12-29 02:06:22,2020-12-29 04:35:00,41.020063,28.973329,"Yeni Galata ve Unkapanı Köprüleri Çift Yönlü, geçici olarak trafiğe kapatılmıştır."
+640618,Yolun Trafiğe Kapanması,2021-01-01 19:40:54,2021-01-03 05:00:00,41.069601,29.018966,Levazım Tüneli tünel bağlantı yolu Alt yapı çalışması sebebiyle trafiğe kapatılmıştır.
+646722,Haber,2021-01-18 17:03:41,2021-01-19 03:30:00,41.020289,28.973243,Yeni Galata ve Atatürk Köprüleri 19.01.2021 tarihinde 02:30-03:30 saatleri arasında araç ve yaya trafiğine kapatılarak deniz trafiğine açıla
+646788,Yolun Trafiğe Kapanması,2021-01-19 09:45:16,2021-01-19 15:48:00,41.05131907,28.98741789,Harbiye-Şişli arası geçici süreliğine çift yönlü trafiğe kapatılmıştır.
+650151,Yolun Trafiğe Kapanması,2021-01-24 10:36:04,2021-01-24 20:30:00,41.00983033,28.95382145,"Ordu Caddesi,Yayalaştırma Projesi kapsamında her iki yönde trafiğe kapalıdır.Alternatif güzergahları kullanınız."
+653822,Haber,2021-02-03 23:43:13,2021-02-04 04:10:00,41.024133,28.965103,Atatürk Köprüsü’nde bakım onarım çalışmalarından dolayı köprü 04 Şubat 2021 Perşembe günü saat 00.30’dan 04.30’a kadar araç ve yaya trafiğin
+654402,Yolun Trafiğe Kapanması,2021-02-07 10:46:36,2021-02-14 21:16:00,41.009548,28.954279,Ordu caddesi yayalaştırma projesi kapsamında her iki yönde trafiğe kapatılmışır.Alternatif güzergahları kullanınız.
+659765,Yolun Trafiğe Kapanması,2021-02-11 00:52:39,2021-02-11 06:00:00,41.06145,29.011309,"Alt Geçit Balmumcu Beşiktaş - Zincirlikuyu Yönü, bakım - onarım çalışması sebebiyle trafiğe kapatılmıştır."
+662051,Yolun Trafiğe Kapanması,2021-02-14 11:01:25,2021-02-14 21:00:00,41.00983033,28.95382145,Ordu caddesi yayalaştırma projesi kapsamında her iki yönde trafiğe kapatılmışır. Alternatif güzergahları kullanınız.
+663765,Haber,2021-02-17 21:20:30,2021-02-18 05:00:00,41.005869,28.998456,Yolun Trafiğe Kapatılması!!
+665043,Yolun Trafiğe Kapanması,2021-02-21 10:03:41,2021-02-21 21:00:00,41.00944,28.953514,Ordu caddesi yayalaştırma projesi kapsamında her iki yönde trafiğe kapatılmışır.Alternatif güzergahları kullanınız.
+668795,Yolun Trafiğe Kapanması,2021-02-26 13:45:56,2021-02-28 22:00:00,41.009645,28.95544,Ordu caddesi yayalaştırma projesi kapsamında her iki yönde trafiğe kapatılmışır.Alternatif güzergahları kullanınız.
+671109,Haber,2021-03-01 17:32:41,2021-03-02 05:00:00,41.020156,28.973305,Yeni Galata Köprüsü bakım onarım çalışması
+674872,Yolun Trafiğe Kapanması,2021-03-07 10:55:05,2021-03-07 21:00:00,41.009652,28.953457,Ordu caddesi yayalaştırma projesi kapsamında her iki yönde trafiğe kapatılmışır.Alternatif güzergahları kullanınız.
+674939,Haber,2021-03-08 03:15:30,2021-03-08 20:40:00,41.029731,28.97178,Haber
+675104,Haber,2021-03-08 18:21:33,2021-03-09 01:30:00,41.020273,28.973394,Yeni Galata Köprüsünde bakım onarım çalışması.
+677858,Yolun Trafiğe Kapanması,2021-03-14 16:46:54,2021-03-14 18:14:00,41.019425,28.972894,"Sahil Yolu Sirkeci-Karaköy Yönü, Geçici olarak trafiğe kapatılmıştır. Alternatif güzergahları kullanınız!"
+679036,Haber,2021-03-15 23:13:55,2021-03-16 04:30:00,41.019771,28.973072,Yeni Galata Köprüsünde yapılacak olan bakım onarım çalışmasından dolayı 16.03.2021 tarihinde 01:30-04:30 saatleri arasında araç ve yayaların
+680552,Yolun Trafiğe Kapanması,2021-03-19 16:38:35,2021-03-19 17:07:00,41.002375,28.983446,"Avrasya Tüneli Avrupa -Anadolu, sağ şerit trafiğe kapatılmıştır. Bölgede yoğun trafik yaşanmaktadır."
+680686,Yolun Trafiğe Kapanması,2021-03-20 11:55:42,2022-03-20 17:00:00,41.003301,28.950243,"Etkinlik nedeniyle Namık Kemal Caddesi, Yenikapı arası her iki yönde trafiğe kapatılmıştır. Alternatif güzergahları kullanınız."
+681694,Yolun Trafiğe Kapanması,2021-03-21 08:07:50,2021-03-21 22:00:00,41.009547,28.955956,"Ordu Caddesi ""Yayalaştırma Projesi"" kapsamında her iki yönde trafiğe kapatılmıştır. Sürücülerin alternatif güzergahları kullanmaları gerekme"
+681945,Yolun Trafiğe Kapanması,2021-03-23 02:23:58,2021-03-23 03:50:00,41.024263,28.965232,Yolun Trafiğe Kapanması
+684700,Yolun Trafiğe Kapanması,2021-03-28 10:38:27,2021-03-28 21:07:00,41.009424,28.953525,Ordu caddesi yayalaştırma projesi kapsamında her iki yönde trafiğe kapatılmıştır. Alternatif güzergahları kullanınız.
+684929,Haber,2021-03-30 09:44:16,2021-04-04 15:09:00,41.01633919,28.9856936,N KOLAY İSTANBUL YARI MARATONU 4 NİSAN 2021 TARİHİNDE YAPILIYOR!
+687749,Haber,2021-04-05 15:58:41,2021-04-06 04:00:00,41.024366,28.965071,Köprülerin Deniz Trafiğine Açilmasi
+688109,Yolun Trafiğe Kapanması,2021-04-08 00:13:36,2021-04-08 05:00:00,41.005852,28.999302,Avrasya Tüneli planlı bakım çalışmaları sebebiyle 00:01-05:00 arası her iki yönde geçici olarak trafiğe kapatılmıştır.
+690482,Yolun Trafiğe Kapanması,2021-04-18 10:17:35,2021-04-18 20:46:00,41.009442,28.953577,Ordu caddesi yayalaştırma projesi kapsamında her iki yönde trafiğe kapatılmıştır. Alternatif güzergahları kullanınız.
+693172,Yolun Trafiğe Kapanması,2021-04-25 13:14:35,2021-04-25 20:43:00,41.009519,28.953728,Ordu caddesi yayalaştırma projesi kapsamında her iki yönde trafiğe kapatılmıştır. Alternatif güzergahları kullanınız.
+696445,Yolun Trafiğe Kapanması,2021-05-02 16:53:10,2021-05-02 21:00:00,41.009668,28.95372,Ordu caddesi yayalaştırma projesi kapsamında her iki yönde trafiğe kapatılmıştır. Alternatif güzergahları kullanınız.
+703544,Yolun Trafiğe Kapanması,2021-05-19 13:41:20,2021-05-19 21:00:00,41.038884,28.99613,Vodafone Park Stadyum Çevresi Etkinlik Nedeniyle Trafiğe Kapalıdır.
+703545,Yolun Trafiğe Kapanması,2021-05-19 13:43:06,2021-05-19 21:00:00,41.052339,28.981631,"Bomonti -Dolmabahçe Tüneli, iki yönlü trafiğe kapatılmıştır."
+703639,Yolun Trafiğe Kapanması,2021-05-19 23:15:43,2021-05-30 04:30:00,41.019739,28.973158,Yeni Galata Köprüsü bakım onarım çalışması nedeniyle saat 01:30-04.30 arasında araç ve yaya trafiğine kapatılacak olup aynı zamanda Atatürk
+704048,Yolun Trafiğe Kapanması,2021-05-23 10:40:51,2021-12-30 22:00:00,41.009531,28.953827,Ordu caddesi yayalaştırma projesi kapsamında her iki yönde trafiğe kapatılmıştır. Alternatif güzergahları kullanınız.
+704925,Yolun Trafiğe Kapanması,2021-05-30 10:10:10,2022-01-30 22:00:00,41.009472,28.953801,Ordu caddesi yayalaştırma projesi kapsamında her iki yönde trafiğe kapatılmıştır. Alternatif güzergahları kullanınız.
+708287,Haber,2021-06-09 16:06:08,2021-06-11 05:02:00,41.007632,28.998962,00:01 - 05:00 saatleri arasında yapılan bakım çalışmaları nedeniyle Avrasya Tüneli her iki yönde geçici olarak trafiğe kapatılmıştır.
+708319,Yolun Trafiğe Kapanması,2021-06-09 21:43:38,2021-06-10 04:05:00,41.024055,28.964961,Yeni Galata Köprüsü Kapanması
+708333,Yolun Trafiğe Kapanması,2021-06-10 00:04:17,2021-06-10 05:00:00,41.003447,28.988398,10-11 Haziran 2021 tarihleri 00:01 - 05:00 saatleri arasında gerçekleştirilecek bakım çalışmaları nedeniyle Avrasya Tüneli her iki yönde geç
+708875,Yolun Trafiğe Kapanması,2021-06-13 10:31:33,2021-06-13 10:55:00,40.967679,29.055489,Kadıköy ilçesinde düzenlenen “Cadde 10K Koşusu” nedeniyle araç trafiğine kapatılmıştır.Alternatif güzarahlar için tıklayınız.
+709750,Yolun Trafiğe Kapanması,2021-06-19 21:33:43,2021-06-20 18:01:00,41.023634,28.964017,Atatürk Köprüsü bakım-onarım çalışmalarından dolayı 20 Haziran 2021 Pazar günü saat 09:00’dan 18:00’a kadar araç ve yaya trafiğine kapatılac
+710601,Yolun Trafiğe Kapanması,2021-06-20 09:14:30,2021-06-20 09:43:00,41.00983033,28.95382145,Ordu caddesi yayalaştırma projesi kapsamında her iki yönde trafiğe kapatılmıştır. Alternatif güzergahları kullanınız.
+710615,Yolun Trafiğe Kapanması,2021-06-20 14:19:55,2021-06-20 22:47:00,41.009539,28.958242,Ordu Caddesi yayalaştırma projesi kapsamında her iki yönde trafiğe kapalıdır.Alternatif güzergahları kullanınız.
+717179,Yolun Trafiğe Kapanması,2021-07-02 21:29:43,2021-07-03 06:00:00,41.005889,28.999164,"Avrasya Tüneli planlı bakım çalışmaları kapsamında; Asya-Avrupa yönü Sağ şerit, 22:00-06:00, Avrupa-Asya yönü Sağ şerit 22:00-06:00 saatleri"
+718999,Haber,2021-07-05 16:20:49,2021-09-07 03:32:00,41.020493,28.973287,"Yeni Galata ve Atatürk Köprüleri 07.09.2021 tarihinde, 02:30-03:30 saatleri arasında araç ve yaya trafiğine kapatılarak deniz trafiğine açıl"
+719071,Yolun Trafiğe Kapanması,2021-07-06 01:22:30,2021-07-06 05:00:00,41.099399,28.958438,"O-2 TEM Kemerburgaz Kavşağı-Hasdal yönü, bakım onarım çalışması"
+719378,Yolun Trafiğe Kapanması,2021-07-08 00:44:37,2021-07-09 05:12:00,41.099773,28.962734,"O-2 TEM Kemerburgaz Kavşağı-Hasdal yönü, bakım onarım çalışması"
+720287,Yolun Trafiğe Kapanması,2021-07-12 22:57:27,2021-07-13 06:00:00,41.00563,28.995559,"Avrasya Tüneli planlı bakım çalışmaları kapsamında; Asya-Avrupa yönü Sağ şerit, 22:00-06:00, Avrupa-Asya yönü Sağ şerit 22:00-06:00 saatleri"
+725212,Yolun Trafiğe Kapanması,2021-07-25 13:10:01,2021-07-25 22:36:00,41.009561,28.955562,"Ordu Caddesi, yayalaştırma projesi kapsamında her iki yönde trafiğe kapatılmıştır.Alternatif güzergahları kullanınız."
+726428,Haber,2021-07-26 17:24:13,2021-07-27 04:30:00,41.020205,28.973317,Yeni Galata Köprüsü bakım onarım çalışması nedeniyle 01:30-04.30 saatleri arasında araç ve yaya trafiğine kapatılacak olup aynı zamanda Atat
+731107,Yolun Trafiğe Kapanması,2021-08-01 09:57:59,2022-12-01 19:48:00,41.00983033,28.95382145,"Ordu Caddesi, yayalaştırma projesi kapsamında her iki yönde trafiğe kapatılmıştır. Alternatif güzergahları kullanınız."
+734072,Yolun Trafiğe Kapanması,2021-08-06 23:12:11,2021-08-07 06:00:00,41.067931,28.984312,"Çağlayan alt geçidi Şişli - Piyalepaşa Bulvarı Yönü, sağ şerit trafiğe kapatılmıştır."
+735127,Yolun Trafiğe Kapanması,2021-08-08 10:29:55,2021-08-08 18:00:00,41.009377,28.955796,"Ordu Caddesi, yayalaştırma projesi kapsamında her iki yönde trafiğe kapatılmıştır. Alternatif güzergahları kullanınız."
+735424,Haber,2021-08-09 16:44:24,2021-08-10 05:30:00,41.020401,28.973458,Yeni Galata Köprüsünde bakım onarım çalışmalarından dolayı köprü 10.08.2021 tarihinde salı günü saat 01:30'dan 04:30'a kadar araç ve yaya tr
+736113,Yolun Trafiğe Kapanması,2021-08-13 17:39:33,2021-09-21 23:59:00,41.058099,28.974936,"Dolmabahçe Tüneli Bomonti-Dolmabahçe Yönü, Vodafone Park stadyumunda oynanacak futbol müsabakası nedeniyle trafik çift yönlü olarak trafiğe"
+737375,Yolun Trafiğe Kapanması,2021-08-15 10:08:27,2021-08-15 22:19:00,41.009604,28.957169,"Ordu Caddesi, yayalaştırma projesi kapsamında her iki yönde trafiğe kapatılmıştır. Alternatif güzergahları kullanınız."
+737486,Haber,2021-08-15 21:11:01,2021-12-31 23:59:00,41.009522,28.955511,""" ORDU CADDESİ VE ÇEVRESİ KONTROLLÜ TRAFİK SİRKÜLASYONU PROJESİ"" Detaylar İçin Tıklayınız. "" ORDU CADDESİ VE ÇEVRESİ KONTROLLÜ TRAFİK SİRKÜL"
+739053,Yolun Trafiğe Kapanması,2021-08-19 00:03:55,2021-08-19 00:30:00,41.023906,28.964674,Atatürk Köprüsü 19.08.2021 tarihinde 00:30-04:30 saatleri arasında bakım onarım çalışması nedeniyle trafiğe kapatılacaktır.
+739054,Yolun Trafiğe Kapanması,2021-08-19 00:06:35,2021-08-19 00:34:00,41.02003,28.973201,Yeni Galata Köprüsü 19.08.2021 tarihinde 02:30-03:30 saatleri arasında deniz trafiğine açılması nedeniyle trafiğe kapatılacaktır.
+742582,Haber,2021-08-23 17:28:18,2021-08-24 04:47:00,41.020515,28.973488,Yeni Galata ve Atatürk Köprülerinin Deniz Trafiğine Açılması (Haber)
+743227,Haber,2021-08-27 19:33:02,2021-08-28 05:00:00,41.023812,28.964442,Trafiğe Kapalı Yol
+743417,Yolun Trafiğe Kapanması,2021-08-28 18:53:01,2021-09-22 23:59:00,41.05839,28.975312,"Dolmabahçe Tüneli Bomonti-Dolmabahçe Yönü, Vodafone Park stadyumunda oynanacak futbol müsabakası nedeniyle trafik çift yönlü olarak trafiğe"
+743520,Haber,2021-08-29 06:48:44,2021-08-29 14:01:00,41.01580393,28.94198379,Haber
+743527,Haber,2021-08-29 09:35:08,2021-08-29 15:56:00,41.019733,28.973089,Galata Köprüsü Karaköy İstikametinde 29.08.2021 tarihinde 06:00 15:00 saatleri arasında trafiğe kapalı olacaktır. Sürücülerin alternatif güz
+743615,Haber,2021-08-29 20:12:18,2021-08-29 20:33:00,41.016662,28.940771,Haber
+743681,Yolun Trafiğe Kapanması,2021-08-30 06:19:07,2021-08-30 15:00:00,41.027257,28.925592,Vatan Caddesi trafiğe kapalıdır
+743728,Yolun Trafiğe Kapanması,2021-08-30 15:01:54,2021-08-31 04:30:00,41.024079,28.964767,"Atatürk köprüsü 31 Ağustos 2021 saat 00:30-04:30, Yeni Galata Köprüsü ise 02:30-03:30 arası araç ve yaya trafiğine kapatılarak deniz trafiği"
+744129,Yolun Trafiğe Kapanması,2021-09-01 18:15:22,2021-09-02 00:59:00,41.051182,28.981838,"Bomonti - Dolmabahçe Tüneli, Vodafone Park Stadyumunda oynanacak müsabaka nedeniyle çift yönlü olarak trafiğe kapatılmıştır. Alternatif güze"
+744832,Yolun Trafiğe Kapanması,2021-09-05 09:05:23,2021-09-05 08:27:00,41.05769855,29.01806351,İstanbul Boğazında gerçekleşecek uçuş gösterisi nedeniyle Yıldız Katılımı 08.00-09.00 saatleri arasında trafiğe kapatılacak!
+744833,Yolun Trafiğe Kapanması,2021-09-05 09:08:52,2021-09-05 09:27:00,41.045627,29.034076,15 Temmuz Şehitler köprüsünde gerçekleşecek uçuş gösterisi nedeniyle kısa süreliğine trafiğe kapatılmıştır.
+748863,Yolun Trafiğe Kapanması,2021-09-11 16:20:19,2021-09-11 23:59:00,41.040492,28.986536,Taksim Cumhuriyet caddesi alt geçidi Tarlabaşı - Dolmabahçe dönüşü Vodafone Park stadyumunda oynanacak futbol müsabakası nedeniyle kapatılmı
+748867,Yolun Trafiğe Kapanması,2021-09-11 16:47:58,2021-09-11 23:59:00,41.05852,28.975502,"Dolmabahçe Tüneli Bomonti-Dolmabahçe Yönü, Vodafone Park stadyumunda oynanacak futbol müsabakası nedeniyle trafik çift yönlü olarak trafiğe"
+749860,Yolun Trafiğe Kapanması,2021-09-12 11:34:17,2021-09-12 14:58:00,41.009763,28.987361,"Sahil Yolu Kumkapı-Sirkeci Yönü, sağ şerit trafiğe kapatılmıştır. Bölgede yoğun trafik yaşanmaktadır."
+751316,Yolun Trafiğe Kapanması,2021-09-15 15:29:34,2021-09-15 23:58:00,41.058265,28.976304,"Dolmabahçe Tüneli Bomonti-Dolmabahçe Yönü, Vodafone Park stadyumunda oynanacak futbol müsabakası nedeniyle trafik çift yönlü olarak trafiğe"
+751359,Haber,2021-09-15 19:18:24,2021-09-16 04:47:00,41.020639,28.972993,"Atatürk köprüsü 16 Eylül 2021 saat 00:30-04:30, Yeni Galata Köprüsü ise 02:30-03:30 arası araç ve yaya trafiğine kapatılarak deniz trafiğine"
+752418,Yolun Trafiğe Kapanması,2021-09-16 00:43:41,2021-09-16 04:30:00,41.024241,28.965108,"Atatürk köprüsü saat 00:30-04:30 arası trafiğe kapatılmıştır, Ulaşım Yeni Galata Köprüsünden sağlanmaktadır."
+754287,Haber,2021-09-21 12:55:48,2021-09-22 18:00:00,41.045831,28.993144,"AVRUPA HAREKETLİLİK HAFTASI ""OTOMOBİLSİZ KENT GÜNÜ"" ETKİNLİĞİ NEDENİYLE ABDİ İPEKÇİ CADDESİ TRAFİĞE KAPATILACAKTIR."
+754326,Yolun Trafiğe Kapanması,2021-09-21 16:41:31,2021-09-22 01:00:00,41.058249,28.976309,"Dolmabahçe Tüneli Bomonti-Dolmabahçe Yönü, Vodafone Park stadyumunda oynanacak futbol müsabakası nedeniyle trafik çift yönlü olarak trafiğe"
+756217,Yolun Trafiğe Kapanması,2021-09-26 20:06:49,2021-09-26 20:59:00,41.102485,28.994793,"TEM Seyrantepe-Hasdal Yönü, sağ şerit trafiğe kapatılmıştır. Bölgede yoğun trafik yaşanmaktadır."
+757352,Yolun Trafiğe Kapanması,2021-09-28 03:26:36,2021-09-28 04:53:00,41.019831,28.973129,Yeni Galata ve Atatürk Köprülerinin Deniz Trafiğine Açılması
+759819,Yolun Trafiğe Kapanması,2021-10-02 15:51:44,2021-10-02 23:59:00,41.058099,28.974936,"Dolmabahçe Tüneli Bomonti-Dolmabahçe Yönü, Vodafone Park stadyumunda oynanacak futbol müsabakası nedeniyle trafik çift yönlü olarak trafiğe"
+762800,Haber,2021-10-08 19:08:31,2021-10-08 23:15:00,40.988943,29.037279,Ülker Şükrü Saraçoğlu stadyumunda oynanacak spor müsabakası nedeniyle stadyum çevresinde yoğun trafik oluşmaktadır.
+763051,Haber,2021-10-10 09:32:15,2021-10-10 12:03:00,41.01786615,29.00866093,İstanbul'u Koşuyorum Üsküdar Etabı
+765751,Yolun Trafiğe Kapanması,2021-10-17 16:29:48,2021-10-17 19:59:00,41.102283,28.996577,"TEM Seyrantepe-Hasdal Yönü(Yanyol), tüm şeritler trafiğe kapatılmıştır. Bölgede trafik yoğunlaşmaktadır"
+765930,Haber,2021-10-18 15:37:31,2021-10-19 05:00:00,41.024683,28.966219,Atatürk ve Yeni Galata Köprüsü'nün Trafiğe Kapatılması!
+766112,Yolun Trafiğe Kapanması,2021-10-19 14:58:11,2021-10-19 23:50:00,41.058099,28.974936,Vodafone Park Stadyumu'nda Yapılacak Olan Müsabaka Nedeniyle Trafiğe Dolmabahçe Tüneli Her İki Yönlü Trafiğe Kapalıdır.
+767353,Haber,2021-10-21 05:36:00,2021-10-22 05:00:00,41.006083,28.999,Haber
+767454,Haber,2021-10-21 16:06:01,2021-12-05 21:59:00,40.988778,29.037547,Ülker Şükrü Saraçoğlu stadyumunda oynanacak spor müsabakası nedeniyle stadyum çevresinde yoğun trafik oluşmaktadır.
+767599,Yolun Trafiğe Kapanması,2021-10-22 14:49:13,2021-10-22 18:46:00,41.040482,28.986483,"Cumhuriyet Caddesi Altgeçidi, Tarlabaşı - Mecidiyeköy İstikameti Dolmabahçe Dönüşü Emniyet Birimleri Tarafından Geçici Olarak Trafiğe Kapatı"
+767843,Yolun Trafiğe Kapanması,2021-10-24 07:14:52,2021-10-24 12:27:00,41.01580393,28.94198379,Vatan Caddesi trafiğe açılmıştır.
+768081,Yolun Trafiğe Kapanması,2021-10-25 15:56:13,2021-10-25 23:59:00,41.058099,28.974936,"Bomonti -Dolmabahçe Tüneli, Vodafone Park Stadyumu'nda Yapılacak Olan Müsabaka Nedeniyle stadyum çevresi ve Bomonti Tüneli çift yönlü olarak"
+770374,Haber,2021-10-27 14:33:03,2021-10-28 06:00:00,41.02457,28.966112,Atatürk ve Yeni Galata Köprülerinin Deniz Trafiğine Açılması!
+770395,Haber,2021-10-27 16:46:44,2022-08-16 04:30:00,41.02507197,28.96733478,Atatürk ve Yeni Galata Köprülerinin Deniz Trafiğine Açılması!
+770399,Haber,2021-10-27 16:57:01,2021-10-28 04:30:00,41.02507197,28.96733478,Yeni Galata ve Atatürk Köprülerinin Deniz Trafiğine Açılması (Haber)
+771477,Haber,2021-10-28 10:21:48,2021-10-29 23:38:00,41.039352,28.989991,AKM (ATATÜRK KÜLTÜR MERKEZİ) BİNA AÇILIŞ TÖRENİ
+771529,Yolun Trafiğe Kapanması,2021-10-28 15:32:36,2021-10-29 23:59:00,41.059736,28.987336,29 Ekim Cumhuriyet Bayramı etkinliği nedeniyle Kapanacak Yollar için Tıklayınız!
+771810,Haber,2021-10-30 00:12:01,2021-10-30 01:40:00,41.020448,28.973398,Yolun Trafiğe Kapatılması
+774235,Haber,2021-11-01 17:06:28,2021-11-02 04:30:00,41.024789,28.966514,Atatürk ve Yeni Galata Köprüleri'nin Deniz Trafiğine Açılması!
+774706,Haber,2021-11-04 12:05:42,2021-11-07 18:31:00,41.04399,29.036052,N Kolay 43. İstanbul Maratonu nedeniyle kapatılacak yollar ve alternatif güzergahlar için tıklayınız.
+775136,Yolun Trafiğe Kapanması,2021-11-06 14:39:53,2021-11-06 23:59:00,41.058099,28.974936,Vodafone Park Stadyumu'nda Yapılacak Olan Müsabaka Nedeniyle Dolmabahçe Tüneli Her İki Yönlü Trafiğe Kapalıdır.
+775251,Yolun Trafiğe Kapanması,2021-11-07 08:16:46,2021-11-07 16:00:00,41.04123,29.003116,"Sahil Yolu Beşiktaş - Yeşilköy Yönü NKolay 43. İstanbul Maratonu Nedeniyle, trafiğe kapatılmıştır."
+775252,Yolun Trafiğe Kapanması,2021-11-07 08:31:40,2021-11-07 16:00:00,41.005579,28.996727,Avrasya Tüneli çift yönlü N Kolay 43. İstanbul Maratonu nedeniyle geçici süre trafiğe kapatılmıştır.
+775295,Haber,2021-11-07 13:37:53,2021-11-07 14:06:00,41.05769855,29.01806351,15 Temmuz Şehitler Köprüsü Avrupa-Anadolu Yönü hizmet vermeye başlamıştır.
+775297,Haber,2021-11-07 13:48:11,2021-11-07 16:15:00,41.00541,28.984025,Sahil Yolu Sirkeci-Yeşilköy arası N Kolay 43. İstanbul Maratonu Nedeniyle trafiğe kapatılmıştır.
+778602,Haber,2021-11-10 16:51:52,2021-11-11 05:20:00,41.023974,28.964668,Haber
+783051,Yolun Trafiğe Kapanması,2021-11-14 15:16:52,2021-11-14 20:00:00,41.040651,28.986449,"Tarlabaşı - Mecidiyeköy İstikameti Dolmabahçe Dönüşü, trafiğe kapatılmıştır."
+783224,Haber,2021-11-15 15:09:39,2021-11-16 05:30:00,41.024938,28.966616,Atatürk Köprüsü Bakım Onarım Çalışması ve Köprülerin Deniz Trafiğine Açılması!
+786452,Yolun Trafiğe Kapanması,2021-11-23 03:07:04,2021-11-23 04:36:00,41.019677,28.97312,Yeni Galata Köprüsü Deniz Trafiğine Açılması
+787705,Yolun Trafiğe Kapanması,2021-11-24 16:43:18,2021-11-24 23:58:00,41.058099,28.974936,"Bomonti -Dolmabahçe Tüneli, Vodafone Park Stadyumu'nda Yapılacak Olan Müsabaka Nedeniyle Dolmabahçe Tüneli Her İki Yönlü Trafiğe Kapalıdır."
+787902,Yolun Trafiğe Kapanması,2021-11-25 23:47:24,2021-11-26 02:15:00,41.006113,28.999146,Avrasya Tüneli Bakım Onarım çalışması
+788134,Yolun Trafiğe Kapanması,2021-11-27 14:47:24,2021-11-27 23:59:00,41.040356,28.994917,Vodafone Park Stadyumu'nda Yapılacak Olan Müsabaka Nedeniyle Dolmabahçe Tüneli Her İki Yönlü Trafiğe Kapalıdır.
+790419,Haber,2021-12-06 15:04:35,2021-12-07 04:45:00,41.024117,28.965211,Atatürk köprüsü 00:30-04:30 arası araç ve yaya trafiğine kapalıdır.
+793619,Diğer,2021-12-08 00:08:08,2021-12-08 06:00:00,41.03196,28.964321,Kasımpaşa Tüneli Kasımpaşa - Hasköy yönü trafiğe kapatılmıştır.
+793744,Yolun Trafiğe Kapanması,2021-12-09 00:07:46,2021-12-09 05:00:00,41.004302,28.991645,"Avrasya Tüneli, planlı bakım çalışmaları sebebi ile 00:01-05:00 saatleri arsında trafiğe kapalıdır."
+793833,Haber,2021-12-09 16:24:53,2021-12-10 05:00:00,41.006052,28.998711,Haber
+793847,Haber,2021-12-09 16:54:18,2021-12-09 22:13:00,40.98998,29.039106,Haber
+793936,Yolun Trafiğe Kapanması,2021-12-10 09:51:24,2021-12-10 11:14:00,41.040493,28.986873,"Taksim alt geçit Tarlabaşı - Harbiye Yönü, Taşkışla Ayrımı trafiğe kapatılmıştır."
+795131,Yolun Trafiğe Kapanması,2021-12-12 14:45:52,2021-12-12 23:59:00,41.058099,28.974936,Vodafone Park Stadyumu'nda Yapılacak Olan Müsabaka Nedeniyle Dolmabahçe Tüneli Her İki Yönlü Trafiğe Kapalıdır.
+795680,Yolun Trafiğe Kapanması,2021-12-15 20:31:59,2021-12-18 20:46:00,41.04525,28.989862,3. Afrika Ortaklık Zirvesi nedeniyle 15-18 Aralık tarihlerinde Taksim Taşkışla Caddesi
+795683,Haber,2021-12-15 20:43:29,2021-12-18 21:09:00,41.044386,28.991665,Haber
+795685,Haber,2021-12-15 20:51:35,2021-12-18 21:19:00,41.047958,28.992279,Haber
+795690,Haber,2021-12-15 21:00:21,2021-12-18 21:26:00,41.046484,28.991322,3. Afrika Ortaklık Zirvesi nedeniyle 17-18 Aralık saat 05:00 ile program bitiş saatine kadar Kadırgalar Caddesi
+795692,Haber,2021-12-15 21:02:34,2021-12-18 21:30:00,41.04794,28.992297,3. Afrika Ortaklık Zirvesi nedeniyle 17-18 Aralık saat 05:00 ile program bitiş saatine kadar Mim Kemal Öke Caddesi
+795694,Yolun Trafiğe Kapanması,2021-12-15 21:35:26,2021-12-16 06:01:00,41.005757,28.998928,Avrasya Tüneli Bakım Onarım çalışması
+795865,Yolun Trafiğe Kapanması,2021-12-17 10:36:16,2021-12-17 17:00:00,41.040501,28.986418,"Cumhuriyet Caddesi alt geçidi, Taşkışla yönü trafiğe kapatılmıştır."
+795879,Yolun Trafiğe Kapanması,2021-12-17 12:44:05,2021-12-18 18:04:00,41.058099,28.974936,"3. Afrika Ortaklık Zirvesi nedeniyle Dolmabahçe tüneli, Bomonti - Dolmabahçe yönü trafiğe kapatılmıştır."
+797294,Haber,2021-12-20 15:23:04,2021-12-23 04:30:00,41.020118,28.973343,Yeni Galata köprüsü 23.12.2021 tarihinde 02:30-03:30 saatleri arasında kademeli olarak araç ve yaya trafiğine kapatılarak deniz trafiğine aç
+797694,Yolun Trafiğe Kapanması,2021-12-23 00:55:26,2021-12-23 04:30:00,41.023776,28.96427,"Unkapanı Köprüsü, Bakım Onarım çalışması nedeniyle 00:30-04:30 saatleri arasında araç ve yaya trafiğine kapalıdır."
+797770,Yolun Trafiğe Kapanması,2021-12-23 15:49:39,2021-12-23 23:59:00,41.058099,28.974936,Vodafone Park Stadyumu'nda Yapılacak Olan Müsabaka Nedeniyle Dolmabahçe Tüneli Her İki Yönlü Trafiğe Kapalıdır.
+797831,Yolun Trafiğe Kapanması,2021-12-24 06:41:39,2021-12-24 07:09:00,41.005482,29.019901,"Avrasya Tüneli Anadolu - Avrupa, sağ şerit trafiğe kapatılmıştır. Bölgede yoğun trafik yaşanmaktadır."
+799291,Haber,2021-12-27 16:11:05,2022-02-10 04:39:00,41.024071,28.964882,"Atatürk köprüsü 10.02.2022 saat 02:30-03:30, Yeni Galata Köprüsü ise 01:30-04:30 arası araç ve yaya trafiğine kapatılarak deniz trafiğine aç"
+799292,Haber,2021-12-27 16:12:20,2021-12-28 04:41:00,41.024233,28.964753,"Atatürk köprüsü 28 Aralık 2021 saat 00:30-04:30, Yeni Galata Köprüsü ise 02:30-03:30 arası araç ve yaya trafiğine kapatılarak deniz trafiğin"
+799719,Haber,2021-12-30 16:17:22,2022-01-01 08:30:00,41.037458,28.986405,Haber
+799720,Haber,2021-12-30 16:20:21,2022-01-01 08:31:00,40.991297,29.030974,Haber
+799721,Haber,2021-12-30 16:21:51,2022-01-01 08:30:00,41.020434,28.973564,Haber
+799724,Yolun Trafiğe Kapanması,2021-12-30 16:38:53,2022-01-14 23:59:00,41.058099,28.974936,Vodafone Park Stadyumu'nda Yapılacak Olan Müsabaka Nedeniyle Dolmabahçe Tüneli Her İki Yönlü Trafiğe Kapalıdır.
+801974,Yolun Trafiğe Kapanması,2022-01-02 10:48:20,2022-12-31 21:00:00,41.00962,28.953843,Ordu caddesi yayalaştırma projesi kapsamında her iki yönde trafiğe kapatılmıştır. Alternatif güzergahları kullanınız.
+803686,Yolun Trafiğe Kapanması,2022-01-09 10:11:42,2022-11-09 22:00:00,41.009508,28.954663,Ordu caddesi yayalaştırma projesi kapsamında her iki yönde trafiğe kapatılmıştır. Alternatif güzergahları kullanınız.
+804941,Haber,2022-01-11 00:44:39,2022-01-11 05:00:00,41.023704,28.964235,Atatürk ve Yeni Galata Köprüleri Çalışma
+806414,Yolun Trafiğe Kapanması,2022-01-14 15:57:17,2022-01-14 23:59:00,41.058099,28.974936,Vodafone Park Stadyumu'nda Yapılacak Olan Müsabaka Nedeniyle Dolmabahçe Tüneli Her İki Yönlü Trafiğe Kapalıdır.
+807956,Yolun Trafiğe Kapanması,2022-01-19 10:22:05,2022-01-19 17:46:00,41.055163,28.987089,Yolun Trafiğe Kapanması
+807984,Haber,2022-01-19 14:13:19,2022-02-08 22:40:00,40.98952,29.038818,Şükrü Saraçoğlu Stadyumu'nda Saat: 20:30'da yapılacak olan futbol müsabakası nedeni ile bölgede trafik akışı kontrollü olarak sağlanmaktadır
+810514,Haber,2022-01-25 06:32:27,2022-01-25 13:00:00,41.044162,28.942349,Haber
+810515,Haber,2022-01-25 06:33:32,2022-01-25 13:02:00,41.046799,29.033155,Haber
+817400,Yolun Trafiğe Kapanması,2022-01-30 10:12:36,2022-02-06 21:00:00,41.009515,28.95351,"Ordu Caddesi, yayalaştırma projesi kapsamında her iki yönde trafiğe kapatılmıştır. Alternatif güzergahları kullanınız."
+818564,Yolun Trafiğe Kapanması,2022-01-31 18:37:39,2022-02-01 05:01:00,41.023877,28.964496,Atatürk köprüsü Bakım Onarım çalışması!
+819163,Yolun Trafiğe Kapanması,2022-02-03 23:15:40,2022-02-04 05:00:00,41.006035,28.999667,Avrasya Tüneli Bakım Çalışması
+820438,Haber,2022-02-06 14:54:49,2022-02-10 23:59:00,41.038509,28.995407,Vodafone Park Stadyumu'nda Yapılacak Olan Futbol Müsabakası Nedeniyle Bölgedeki trafik akışı yavaşlamaktadır.
+821737,Haber,2022-02-08 16:34:55,2022-03-06 21:30:00,40.989553,29.038346,Şükrü Saraçoğlu Stadyumu'nda Saat: 19:00'da yapılacak olan futbol müsabakası nedeni ile bölgede trafik akışı kontrollü olarak sağlanmaktadır
+823012,Diğer,2022-02-10 15:16:59,2022-02-10 15:46:00,40.9965959,29.0358434,Diğer
+823025,Haber,2022-02-10 16:47:45,2022-02-10 23:59:00,41.039237,28.994428,Vodafone Park Stadyumu'nda Yapılacak Olan Futbol Müsabakası Nedeniyle Bölgedeki trafik akışı yavaşlamaktadır.
+823029,Yolun Trafiğe Kapanması,2022-02-10 17:12:37,2022-02-11 00:15:00,41.058099,28.974936,Vodafone Park Stadyumu'nda Yapılacak Olan Müsabaka Nedeniyle Dolmabahçe Tüneli Her İki Yönlü Trafiğe Kapalıdır.
+824502,Yolun Trafiğe Kapanması,2022-02-14 16:23:09,2022-02-15 04:30:00,41.024101,28.964974,Atatürk ve Yeni Galata Köprüleri 00:30-04:30 saatleri arasında Bakım Onarım çalışması!
+824710,Yolun Trafiğe Kapanması,2022-02-15 23:08:59,2022-02-16 05:35:00,41.022844,28.962393,Yolun Trafiğe Kapanması
+824822,Haber,2022-02-16 19:02:05,2022-02-17 04:27:00,41.023674,28.96419,Atatürk ve Yeni Galata Köprüleri 00:30-04:30 saatleri arasında Bakım Onarım çalışması!
+824961,Haber,2022-02-17 18:14:12,2022-02-17 23:59:00,40.986443,29.038604,Ülker Stadyumunda gerçekleşecek olan futbol müsabakası sebebiyle bölgede alınan önlemler kapsamında trafik yoğunlaşmaktadır.
+825212,Yolun Trafiğe Kapanması,2022-02-19 14:51:40,2022-02-19 23:59:00,41.058099,28.974936,Vodafone Park Stadyumu'nda yapılacak olan müsabaka nedeniyle Dolmabahçe Tüneli her iki yönlü trafiğe kapalıdır.
+827217,Haber,2022-02-20 15:31:08,2022-02-20 22:00:00,40.98903432,29.03757358,Ülker Stadyumunda gerçekleşecek olan futbol müsabakası sebebiyle bölgede alınan önlemler kapsamında trafik yoğunlaşmaktadır.
+827280,Yolun Trafiğe Kapanması,2022-02-20 23:48:18,2022-02-21 06:15:00,41.064939,29.012351,"Balmumcu alt geçidi Beşiktaş - Zincirlikuyu yönü, trafiğe kapatılmıştır."
+828220,Haber,2022-02-21 20:43:52,2022-02-22 06:00:00,41.005182,28.995453,Avrasya Tüneli planlı bakım çalışmaları.
+831949,Haber,2022-02-28 15:14:35,2022-03-01 05:00:00,41.023958,28.964657,Atatürk ve Yeni Galata Köprüleri Çalışma
+833207,Yolun Trafiğe Kapanması,2022-03-02 16:15:57,2022-03-02 23:59:00,41.058099,28.974936,Vodafone Park Stadyumu'nda Yapılacak Olan Müsabaka Nedeniyle Dolmabahçe Tüneli Her İki Yönlü Trafiğe Kapalıdır.
+833735,Yolun Trafiğe Kapanması,2022-03-07 15:44:19,2022-03-07 23:59:00,41.058099,28.974936,Vodafone Park Stadyumu'nda Yapılacak Olan Müsabaka Nedeniyle Dolmabahçe Tüneli Her İki Yönlü Trafiğe Kapalıdır.
+836303,Yolun Trafiğe Kapanması,2022-03-11 12:03:38,2022-03-11 17:31:00,41.024039,28.964925,Unkapanı Köprüsü-Şişhane Yönü çift yönlü geçici süreliğine trafiğe kapatılmıştır.
+837465,Yolun Trafiğe Kapanması,2022-03-12 13:35:05,2022-03-12 18:45:00,41.02378,28.964539,Unkapanı Köprüsü çift yönlü olarak geçici süreliğine trafiğe kapatılmıştır.
+837474,Haber,2022-03-12 14:19:42,2022-03-12 14:34:00,41.023809,28.96476,Unkapanı Köprüsü trafiğe açılmıştır
+841418,Haber,2022-03-16 23:30:37,2022-03-17 04:30:00,41.024006,28.964796,"Atatürk Köprüsü (Unkapanı Köprüsü), Bakım Onarım Çalışması."
+841425,Yolun Trafiğe Kapanması,2022-03-17 00:30:45,2022-03-17 04:50:00,41.021675,28.961964,"Atatürk Köprüsü (Unkapanı Köprüsü), Bakım Onarım Çalışması."
+841543,Haber,2022-03-17 17:03:25,2022-03-17 23:00:00,41.10242025,28.99783984,Haber
+841946,Yolun Trafiğe Kapanması,2022-03-19 14:35:23,2022-03-19 23:59:00,41.058099,28.974936,Vodafone Park Stadyumu'nda Yapılacak Olan Müsabaka Nedeniyle Dolmabahçe Tüneli Her İki Yönlü Trafiğe Kapalıdır.
+842145,Yolun Trafiğe Kapanması,2022-03-20 10:20:49,2022-03-20 22:00:00,41.009668,28.953489,"Ordu Caddesi, yayalaştırma projesi kapsamında her iki yönde trafiğe kapatılmıştır. Alternatif güzergahları kullanınız."
+846627,Haber,2022-03-23 20:37:42,2022-03-24 05:05:00,41.006531,28.999134,"Avrasya Tüneli, planlı bakım çalışmaları kapsamında her iki yönde 00:01-05:00 saatleri arasında trafiğe kapatılmıştır."
+846803,Yolun Trafiğe Kapanması,2022-03-24 21:37:07,2022-03-25 05:00:00,41.0044,28.991954,Avrasya Tüneli planlı bakım çalışmaları kapsamında 00:00-05:00 saatleri arasında iki yönlü olarak trafiğe katılmıştır.
+847028,Yolun Trafiğe Kapanması,2022-03-26 10:47:59,2022-04-09 10:35:19,41.009571,28.958328,"Ordu Caddesi,Yayalaştırma Projesi Kapsamında Her İki Yönde Trafiğe Kapalıdır.Alternatif Güzergahları Kullanınız."
+847035,Haber,2022-03-26 11:15:47,2022-03-27 17:08:00,41.039876,28.942843,İstanbul Yarı Maratonu Nedeniyle Trafiğe Kapatılacak Yollar!
+847037,Haber,2022-03-26 11:23:40,2022-03-27 17:52:00,41.02024,28.973394,İstanbul Yarı Maratonu Nedeniyle Trafiğe Kapatılacak Yollar!
+847407,Haber,2022-03-28 15:11:22,2022-03-29 05:00:00,41.023579,28.96393,Haber
+847480,Haber,2022-03-29 00:30:50,2022-03-31 03:30:00,41.020016,28.973248,"Atatürk (Unkapanı) ve Yeni Galata köprüleri,"
+847481,Yolun Trafiğe Kapanması,2022-03-29 00:31:09,2022-03-31 05:30:00,41.023917,28.964564,"Atatürk Köprüsü (Unkapanı Köprüsü), Bakım Onarım Çalışması."
+847739,Haber,2022-03-30 17:14:01,2022-03-31 04:42:00,41.020484,28.973501,"Atatürk köprüsü 31.03.2022 saat 00:30-04:30, Yeni Galata Köprüsü ise 02:30-03:30 arası araç ve yaya trafiğine kapatılarak deniz trafiğine aç"
+848011,Yolun Trafiğe Kapanması,2022-04-01 16:33:32,2022-04-01 23:59:00,41.040356,28.994917,"Dolmabahçe Tüneli, Vodafone Park Stadyumunda yapılacak olan antrenman nedeniyle tünel her iki yönlü olarak trafiğe kapatılmıştır. Alternatif"
+848025,Yolun Trafiğe Kapanması,2022-04-01 17:36:26,2022-04-01 22:00:00,41.038988,28.996144,"Dolmabahçe-Taksim Yönü, Vodafone Park Stadyumunda yapılan antrenman nedeniyle trafiğe kapatılmıştır. Bölgede yoğun trafik yaşanmaktadır."
+849717,Yolun Trafiğe Kapanması,2022-04-03 06:13:12,2022-04-03 15:00:00,41.018234,28.938644,Yolun Trafiğe Kapanması
+850498,Haber,2022-04-04 17:32:07,2022-04-05 05:45:00,41.024066,28.964845,Atatürk (Unkapanı) ve Yeni Galata köprüleri
+850702,Haber,2022-04-05 17:00:33,2022-04-10 17:27:00,41.024173,28.929985,Türk Polis Teşkilatının Kuruluş Yıl Dönümü Töreni Nedeniyle Kapatılacak Yollar için Tıklayınız !
+850933,Yolun Trafiğe Kapanması,2022-04-06 18:32:04,2022-04-07 04:30:00,41.024101,28.965017,Atatürk Köprüsü Bakım Onarım Çalışması!
+851394,Yolun Trafiğe Kapanması,2022-04-09 16:33:05,2022-05-08 23:59:00,41.058099,28.974936,"Bomonti -Dolmabahçe Tüneli, Bomonti Dolmabahçe istikameti Vodafone Park Stadyumun'da oynanacak futbol musabakası nedeni ile trafiğe kapatılm"
+851468,Yolun Trafiğe Kapanması,2022-04-10 02:01:42,2022-04-10 03:26:36,41.025019,28.928381,"Vatan Caddesi-Bayrampaşa Yönü, sağ şerit trafiğe kapatılmıştır. Bölgede yoğun trafik yaşanmaktadır."
+851872,Yolun Trafiğe Kapanması,2022-04-13 09:41:15,2022-04-30 15:08:00,41.025298,28.977681,"Karaköy-Tophane, yönü yapılan çalışma nedeni ile Saat:06:00-15:00 arasında geçici süreliğine trafiğe kapatılmıştır. Bölgede yoğun trafik yaş"
+851967,Haber,2022-04-13 20:36:37,2022-04-14 06:00:00,41.005566,28.997447,Avrasya Tünel'inde Planlı bakım çalışmaları
+853005,Yolun Trafiğe Kapanması,2022-04-14 10:41:49,2022-04-17 19:06:00,41.003042,28.960483,"""57. CUMHURBAŞKANLIĞI BİSİKLET TURU"""
+853039,Yolun Trafiğe Kapanması,2022-04-14 15:38:18,2022-04-17 19:06:00,41.045659,29.0342,"""57. CUMHURBAŞKANLIĞI BİSİKLET TURU"""
+853045,Yolun Trafiğe Kapanması,2022-04-14 15:45:58,2022-04-17 19:11:00,40.969856,29.063123,"""57. CUMHURBAŞKANLIĞI BİSİKLET TURU"""
+854385,Haber,2022-04-16 14:22:54,2022-04-16 23:50:00,40.98903432,29.03757358,Haber
+855590,Haber,2022-04-18 15:26:37,2022-04-19 04:30:00,41.0239,28.964578,"Atatürk Köprüsü (Unkapanı Köprüsü) ve Yeni Galata Köprüsü,"
+855740,Haber,2022-04-19 14:21:47,2022-04-19 22:49:00,40.989584,29.038276,Ülker Fenerbahçe Şükrü Saraçoğlu Stadyumunda oynanacak olan futbol müsabakası nedeniyle stadyum ve çevresinde yoğunluk yaşanmaktadır.
+855821,Haber,2022-04-19 20:45:23,2022-04-20 06:00:00,41.002586,28.964703,Avrasya Tüneli planlı bakım çalışmaları.
+859026,Haber,2022-04-22 11:35:48,2022-04-24 14:04:00,41.013609,28.95642,"""MEKTEPTEN MECLİSE PEDAL ÇOCUK BİSİKLET TURU"""
+859033,Haber,2022-04-22 13:35:51,2022-04-24 14:03:00,41.018237,28.949263,"""MEKTEPTEN MECLİSE PEDAL ÇOCUK BİSİKLET TURU"""
+860356,Yolun Trafiğe Kapanması,2022-04-25 15:43:23,2022-04-26 04:59:00,41.02507197,28.96733478,Atatürk Köprüsü(Unkapanı) Bakım onarım çalışması
+860372,Yolun Trafiğe Kapanması,2022-04-25 16:20:28,2022-04-25 23:59:00,41.058099,28.974936,Vodafone Park Stadyumu'nda Yapılacak Olan Müsabaka Nedeniyle Dolmabahçe Tüneli Her İki Yönlü Trafiğe Kapalıdır.
+860383,Haber,2022-04-25 17:24:52,2022-04-26 04:30:00,41.023982,28.964812,"Atatürk Köprüsü (Unkapanı Köprüsü), Bakım Onarım Çalışması."
+861633,Yolun Trafiğe Kapanması,2022-04-27 09:51:00,2022-04-27 22:19:00,41.01786615,29.00866093,Sahil Yolu Üsküdar-Harem yönü çift yönlü olarak trafiğe kapatılmıştır. Bölgede yoğun trafik yaşanmaktadır.
+861684,Haber,2022-04-27 15:21:40,2022-04-28 03:55:00,41.020516,28.9729,Atatürk ve Yeni Galata Köprüleri 28.04.2022 saat 02:30-03:30 arası araç ve yaya trafiğine kapatılarak deniz trafiğine açılacaktır.
+862112,Haber,2022-04-29 16:23:06,2022-04-29 22:23:00,40.989562,29.038225,Ülker Fenerbahçe Şükrü Saraçoğlu Stadyumunda oynanacak olan futbol müsabakası nedeniyle stadyum ve çevresinde yoğunluk yaşanmaktadır.
+862514,Yolun Trafiğe Kapanması,2022-05-01 01:12:54,2022-05-01 02:34:00,41.029397,28.971949,"Şişhane-Tarlabaşı Yönü, geçici olarak trafiğe kapatılmıştır."
+862521,Yolun Trafiğe Kapanması,2022-05-01 01:42:09,2022-05-01 09:00:00,41.040501,28.986418,"Tarlabaşı-Mecidiyeköy Yönü, Dolmabahçe dönüş geçici olarak trafiğe kapatılmıştır."
+862543,Yolun Trafiğe Kapanması,2022-05-01 11:36:42,2022-05-01 17:45:00,41.0376,28.98776,1 MAYIS’TA KAPATILACAK VE ALTERNATİF YOLLAR
+862549,Yolun Trafiğe Kapanması,2022-05-01 12:21:00,2022-05-01 21:45:00,41.00947,28.95365,"Ordu Caddesi,Yayalaştırma Projesi Kapsamında Her İki Yönde Trafiğe Kapalıdır.Alternatif Güzergahları Kullanınız."
+862551,Yolun Trafiğe Kapanması,2022-05-01 12:40:20,2022-05-01 17:45:00,41.032741,28.983645,1 MAYIS’TA KAPATILACAK VE ALTERNATİF YOLLAR
+867681,Haber,2022-05-08 08:04:12,2022-05-08 18:31:00,41.005566,28.950155,Yenikapı Miting Alanı’nda yapılacak etkinlik nedeniyle saat 11.00 itibarıyla program bitimine kadar geçici olarak trafiğe kapatılacak yollar
+867718,Yolun Trafiğe Kapanması,2022-05-08 14:00:43,2022-05-08 23:59:00,41.058099,28.974936,"Bomonti -Dolmabahçe Tüneli, Vodafone Park Stadyumun'da oynanacak futbol musabakası nedeni ile trafiğe kapatılmıştır."
+872554,Haber,2022-05-14 09:35:47,2022-05-15 17:00:00,41.026855,29.015109,İSTANBUL'U KOŞUYORUM ASYA ETABI ETKİNLİĞİ NEDENİYLE KAPATILACAK YOLLAR!
+872902,Haber,2022-05-16 15:10:52,2022-05-17 04:50:00,41.024006,28.964367,Atatürk Köprüsü 17.05.2022 saat 00:30-04:30 arası bakım onarım çalışması nedeniyle yaya ve araç trafiğine kapatılacaktır.
+872979,Yolun Trafiğe Kapanması,2022-05-17 09:20:48,2022-05-17 13:53:00,40.991312,29.023052,"""19 MAYIS GENÇLİK YÜRÜYÜŞÜ"" NEDENİYLE TRAFİĞE KAPATILACAK YOLLAR!"
+874260,Haber,2022-05-18 23:24:05,2022-05-19 05:00:00,41.021675,28.961964,Haber
+876477,Haber,2022-05-20 20:24:25,2022-05-21 17:30:00,41.006103,28.950178,Yenikapı'da yapılacak anma merasimi nedeniyle kapanacak yollar
+876557,Yolun Trafiğe Kapanması,2022-05-21 14:54:09,2022-05-21 23:59:00,41.058099,28.974936,Vodafone Park Stadyumu'nda Yapılacak Olan Müsabaka Nedeniyle Dolmabahçe Tüneli Her İki Yönlü Trafiğe Kapalıdır.
+878597,Yolun Trafiğe Kapanması,2022-05-22 14:08:40,2022-05-22 23:30:00,41.00949,28.953789,Ordu caddesi yayalaştırma projesi kapsamında her iki yönde trafiğe kapatılmıştır. Alternatif güzergahları kullanınız.
+878750,Haber,2022-05-23 19:57:58,2022-05-24 04:30:00,41.024071,28.964882,"Atatürk Köprüsü (Unkapanı Köprüsü), Bakım Onarım Çalışması."
+878767,Yolun Trafiğe Kapanması,2022-05-24 00:26:17,2022-05-24 04:30:00,41.024171,28.96492,Atatürk Köprüsü saat 00:30-04:30 arası bakım onarım çalışması nedeniyle yaya ve araç trafiğine kapatılmıştır.
+879421,Yolun Trafiğe Kapanması,2022-05-28 17:20:49,2022-05-29 02:00:00,41.058099,28.974936,Vodafone Park Stadyumu'nda Yapılacak Olan Konser Nedeniyle Dolmabahçe Bomonti Tüneli Her İki Yönlü Trafiğe Kapalıdır.
+879744,Haber,2022-05-30 18:16:12,2022-05-31 04:50:00,41.020452,28.973458,"Atatürk köprüsü 31 Mayıs 2022 saat 00:30-04:30, Yeni Galata Köprüsü ise 02:30-03:30 arası araç ve yaya trafiğine kapatılarak deniz trafiğine"
+879777,Yolun Trafiğe Kapanması,2022-05-31 02:30:25,2022-05-31 03:50:00,41.020103,28.973243,Yeni Galata Köprüsü 02:30-03:30 saatleri arası araç ve yaya trafiğine kapalıdır.
+880023,Yolun Trafiğe Kapanması,2022-06-01 16:25:58,2022-06-03 05:00:00,41.005957,29.000094,Avrasya Tüneli Planlı bakım çalışması sebebi ile 03.06.2022 tarihlerinde 00:01 - 05:00 saatleri arası geçici olarak trafiğe kapatılmıştır.
+885128,Yolun Trafiğe Kapanması,2022-06-02 16:46:07,2022-06-03 05:00:00,41.020192,28.973201,Yeni Galata Köprüsü 03.06.2022 saat 01.30 - 04.30!
+887576,Yolun Trafiğe Kapanması,2022-06-06 19:00:24,2022-06-07 04:30:00,41.024175,28.964995,"Atatürk(Unkapanı) köprüsü 7 Haziran 2022 saat 02:30-03:30, Yeni Galata Köprüsü ise 01:30-04:30 arası araç ve yaya trafiğine kapatılarak deni"
+891877,Haber,2022-06-09 20:34:22,2022-06-09 21:03:00,41.005775,28.999345,Avrasya Tüneli planlı bakım çalışmaları hakkında.
+891977,Haber,2022-06-10 15:45:23,2022-06-11 04:30:00,41.020451,28.973286,Yeni Galata ve Atatürk Köprüsü'nün Araç ve Yaya Trafiğine Kapanması!
+895582,Yolun Trafiğe Kapanması,2022-06-15 20:43:16,2022-06-16 04:30:00,41.023877,28.964453,Atatürk (Unkapanı) Köprüsü Bakım Onarım Çalışması!
+899297,Yolun Trafiğe Kapanması,2022-06-20 17:47:37,2022-06-21 04:29:00,41.024203,28.965167,"Atatürk(Unkapanı) köprüsü 21 Haziran 2022 saat 02:30-03:30, Yeni Galata Köprüsü ise 01:30-04:30 arası araç ve yaya trafiğine kapatılarak den"
+902531,Haber,2022-06-22 12:42:09,2022-06-23 04:30:00,41.019221,28.972729,Yolun Trafiğe Kapanması
+904799,Yolun Trafiğe Kapanması,2022-06-24 07:46:11,2022-06-24 14:59:00,41.0197783,28.94758427,Cenaze merasimi nedeniyle Fatih Camiine çıkan tüm yollar emniyet tarafından trafiğe kapatılmıştır.
+906023,Haber,2022-06-26 03:29:15,2022-06-26 11:00:00,41.03753131,28.986322,26 Haziran 2022 Pazar Günü saat 11.00 itibarıyla Beyoğlu ilçemizde geçici olarak kapanacak yollar
+906037,Yolun Trafiğe Kapanması,2022-06-26 10:47:56,2022-06-26 21:15:00,41.009604,28.954851,Ordu caddesi yayalaştırma projesi kapsamında her iki yönde trafiğe kapatılmıştır. Alternatif güzergahları kullanınız.
+907450,Diğer,2022-06-29 16:12:24,2022-06-29 16:43:00,40.9965959,29.0358434,Diğer
+907457,Haber,2022-06-29 16:25:49,2022-06-30 04:32:00,41.024298,28.965398,"Atatürk Köprüsü (Unkapanı Köprüsü), Bakım Onarım Çalışması hakkında."
+907464,Haber,2022-06-29 16:40:58,2022-06-30 04:30:00,41.024168,28.965001,"Atatürk Köprüsü (Unkapanı Köprüsü), Bakım Onarım Çalışması"
+907579,Diğer,2022-06-30 14:32:41,2022-06-30 15:04:00,40.9965959,29.0358434,Diğer
+907596,Diğer,2022-06-30 16:31:43,2022-06-30 17:03:00,40.9965959,29.0358434,Diğer
+909062,Yolun Trafiğe Kapanması,2022-07-04 15:23:25,2022-07-04 20:53:00,41.002586,28.964703,Kumkapı Alt Geçidi trafiğe kapatılmıştır. Bölgede yoğun trafik yaşanmaktadır.
+909078,Haber,2022-07-04 17:05:04,2022-07-05 05:00:00,41.024159,28.965015,"Atatürk(Unkapanı) köprüsü 5 Temmuz 2022 saat 02:30-03:30, Yeni Galata Köprüsü ise 02:30-03:30 arası araç ve yaya trafiğine kapatılarak deniz"
+909175,Diğer,2022-07-05 15:09:02,2022-07-05 15:40:00,40.9965959,29.0358434,Diğer
+909177,Diğer,2022-07-05 15:33:10,2022-07-05 16:04:00,40.9965959,29.0358434,Diğer
+912164,Haber,2022-07-14 15:02:05,2022-07-15 22:28:00,41.014319,28.954985,Fatih Saraçhane’de 15 Temmuz’da düzenlenecek anma programı kapsamında saat 13.00 itibarıyla program bitimine kadar geçici olarak trafiğe kap
+912522,Yolun Trafiğe Kapanması,2022-07-15 13:09:00,2022-07-15 20:42:00,41.015417,28.953055,"15 Temmuz anma etkinliği nedeniyle Fevzipaşa Caddesi, Akdeniz Caddesi Kesişimi Kavşaktan Saraçhane İstikameti trafiğe kapatılmıştır."
+913560,Yolun Trafiğe Kapanması,2022-07-16 22:47:29,2022-07-18 07:00:00,41.063602,28.954409,"Kağıthane Tüneli Piyalepaşa - Kağıthane Yönü, trafiğe kapatılmıştır."
+914738,Haber,2022-07-18 15:10:36,2022-07-19 04:40:00,41.02038,28.973535,Yeni Galata Köprüsü'nde periyodik bakım onarım çalışmalarından dolayı köprü 19.07.2022 Salı günü 01:30'dan 04:30'a kadar araç ve yaya trafiğ
+915398,Haber,2022-07-21 01:39:04,2022-08-11 04:30:00,41.024165,28.96476,Haber
+917634,Haber,2022-07-25 18:51:56,2022-07-26 04:19:00,41.01714861,28.97217061,Yeni Galata Köprüsü'nde periyodik bakım çalışmaları kapsamında köprü 26.07.2022 Salı günü saat 01:30'dan 04:30'a kadar araç ve yaya trafiğin
+919516,Yolun Trafiğe Kapanması,2022-07-30 14:40:20,2022-07-30 23:59:00,41.058099,28.974936,Vodafone Park Stadyumunda yapılacak olan futbol musabakası nedeni ile Dolmabahçe Tüneli her iki yönlü trafiğe kapatılmıştır.
+920437,Haber,2022-08-04 16:28:39,2022-08-04 23:56:00,40.988284,29.037836,Ülker Stadyumunda gerçekleşecek olan futbol müsabakası sebebiyle bölgede alınan önlemler kapsamında trafik yoğunlaşmaktadır.
+920731,Yolun Trafiğe Kapanması,2022-08-06 15:22:31,2022-08-06 15:59:00,41.00268557,28.95524757,"Avrasya Tüneli Avrupa -Anadolu yönü, geçici süreliğine trafiğe kapatılmıştır. Bölgede yoğun trafik yaşanmaktadır."
+920746,Yolun Trafiğe Kapanması,2022-08-06 17:33:11,2022-08-07 01:00:00,41.058099,28.974936,Vodafone Park Stadyumu'nda Yapılacak Olan Müsabaka Nedeniyle Dolmabahçe Tüneli Her İki Yönlü Trafiğe Kapalıdır.
+921737,Haber,2022-08-08 16:10:34,2022-08-09 00:17:29,40.98903432,29.03757358,Haber
+922868,Haber,2022-08-10 15:10:02,2022-09-01 04:36:00,41.02507197,28.96733478,Atatürk ve Yeni Galata Köprülerinin Deniz Trafiğine Açılması.
+923997,Yolun Trafiğe Kapanması,2022-08-13 20:21:15,2022-08-13 23:47:00,41.102052,28.998423,"TEM Seyrantepe-Maslak Yönü, sağ şerit trafiğe kapatılmıştır. Bölgede yoğun trafik yaşanmaktadır."
+927670,Yolun Trafiğe Kapanması,2022-08-21 17:19:42,2022-08-22 00:30:00,41.058099,28.974936,Vodafone Park Stadyumu'nda Yapılacak Olan Müsabaka Nedeniyle stadyum çevresi ve Bomonti Tüneli çift yönlü olarak geçici süreliğine trafiğe k
+929821,Yolun Trafiğe Kapanması,2022-08-23 05:42:04,2022-08-23 06:30:00,41.064025,28.95266,"Kağıthane Tüneli Kağıthane - Piyalepaşa Yönü, trafiğe kapatılmıştır."
+935376,Haber,2022-08-28 13:05:05,2022-08-28 13:34:00,41.018483,28.938225,Vatan Caddesi trafiğe açılmıştır.
+936915,Haber,2022-08-29 16:53:12,2022-08-30 04:52:00,41.023974,28.964882,Haber
+936920,Yolun Trafiğe Kapanması,2022-08-29 17:14:32,2022-08-30 01:00:00,41.058099,28.974936,Vodafone Park Stadyumu'nda yapılacak olan müsabaka nedeniyle stadyum çevresi ve Bomonti Tüneli çift yönlü olarak geçici süreliğine trafiğe k
+937001,Yolun Trafiğe Kapanması,2022-08-30 06:10:03,2022-08-30 14:29:00,41.01580393,28.94198379,30 Ağustos Zafer Bayramı kutlamaları nedeniyle Vatan Caddesi ve Vatan Caddesine çıkan tüm yollar tören bitimine kadar geçici olarak trafiğe
+937038,Haber,2022-08-30 13:08:26,2022-08-30 13:37:00,41.018815,28.937606,Vatan Caddesi Trafiğe açılmıştır.
+938947,Yolun Trafiğe Kapanması,2022-09-05 18:43:00,2022-09-05 23:56:00,41.102205,28.997244,"TEM Seyrantepe-Hasdal Yönü, sağ şerit trafiğe kapatılmıştır. Bölgede yoğun trafik yaşanmaktadır."
+938951,Yolun Trafiğe Kapanması,2022-09-05 18:51:38,2022-09-06 04:30:00,41.019819,28.972907,Bakım Onarım çalışmasından dolayı Yeni Galata Köprüsü 01:30 - 04:30 saatleri arasında araç ve yaya trafiğine
+941971,Yolun Trafiğe Kapanması,2022-09-12 14:20:54,2022-09-12 23:59:00,41.058099,28.974936,Vodafone Park Stadyumu'nda yapılacak olan müsabaka nedeniyle stadyum çevresi ve Dolmabahçe Tüneli çift yönlü olarak geçici süreliğine trafiğ
+941999,Haber,2022-09-12 16:17:28,2022-09-13 02:41:00,41.023968,28.964673,Haber
+946655,Haber,2022-09-18 12:14:38,2022-09-18 21:37:00,40.989601,29.038475,Ülker Stadyumunda gerçekleşecek olan futbol müsabakası sebebiyle bölgede alınan önlemler kapsamında trafik yoğunlaşmaktadır.
+946898,Haber,2022-09-19 18:50:15,2022-09-20 04:30:00,41.024119,28.964971,Atatürk (Unkapanı) Köprüsü 00:30-04:30 arası araç ve yaya trafiğine kapalıdır.
+946939,Yolun Trafiğe Kapanması,2022-09-19 23:38:00,2022-09-20 06:05:00,41.031909,28.964851,"Kasımpaşa Tüneli, Kasımpaşa - Hasköy yönü trafiğe kapatılmıştır. Alternatif güzergahları kullanınız."
+946944,Haber,2022-09-20 00:54:58,2022-09-20 03:30:00,41.020041,28.973213,Yeni Galata Köprüsü Deniz Trafiğine Açılması.
+948153,Haber,2022-09-21 16:30:01,2022-09-22 02:54:00,41.024033,28.964973,Haber
+954331,Haber,2022-09-30 15:36:45,2022-09-30 22:16:00,40.98903432,29.03757358,Haber
+956459,Yolun Trafiğe Kapanması,2022-10-02 07:49:08,2022-10-02 10:15:00,41.002703,28.966209,Sahil Yolu Yenikapı-Sirkeci arası her iki yönde trafiğe kapalıdır.
+956494,Haber,2022-10-02 13:21:40,2022-10-02 17:25:00,41.039439,28.993924,Futbol Müsabakası Nedeniyle Trafiğe Kapatılan Yollar!
+956517,Yolun Trafiğe Kapanması,2022-10-02 14:28:53,2022-10-03 01:00:00,41.058099,28.974936,Vodafone Park Stadyumu'nda yapılacak olan müsabaka nedeniyle stadyum çevresi ve Bomonti Tüneli çift yönlü olarak geçici süreliğine trafiğe k
+959062,Haber,2022-10-06 14:47:42,2022-10-06 23:59:00,40.989537,29.038271,Ülker Fenerbahçe Şükrü Saraçoğlu Stadyumunda oynanacak olan futbol müsabakası nedeniyle stadyum ve çevresinde yoğunluk yaşanmaktadır.
+960596,Haber,2022-10-09 13:24:36,2022-10-09 23:42:00,40.98903432,29.03757358,Haber
+967959,Yolun Trafiğe Kapanması,2022-10-16 14:40:34,2022-10-16 23:59:00,41.046628,28.985668,Vodafone Park Stadyumu'nda yapılacak olan müsabaka nedeniyle Bomonti Tüneli ve Stadyum çevresi geçici süreliğine trafiğe kapatılmıştır.
+968100,Haber,2022-10-17 17:17:29,2022-10-18 04:45:00,41.024249,28.965109,"Atatürk Köprüsü(Unkapanı Köprüsü), Bakım Onarım Çalışması"
+969513,Haber,2022-10-20 19:45:26,2022-10-21 05:05:00,41.005905,28.997653,Planlı bakım çalışmaları sebebiyle Avrasya Tüneli 21.10.2022 tarihlerinde 00:01 - 05:00 saatlerinde geçici olarak trafiğe kapatılacaktır.
+970697,Haber,2022-10-21 22:39:38,2022-10-22 17:00:00,41.017455,28.939581,29 Ekim Cumhuriyet Bayramı Kutlamaları kapsamında Vatan Caddesinde yapılacak Genel Prova.
+970757,Haber,2022-10-22 13:54:49,2022-10-22 23:23:00,40.98903432,29.03757358,Haber
+970968,Haber,2022-10-23 18:04:51,2022-10-23 22:30:00,41.100827,28.985796,Nef Stadyumunda yapılacak olan müsabaka sebebi ile alınan güvenlik önlemleri kapsamında bölgede yoğun trafik yaşanmaktadır.
+972006,Haber,2022-10-24 16:15:38,2022-10-24 05:43:00,41.024244,28.965263,Haber
+972011,Haber,2022-10-24 16:33:52,2022-10-25 06:02:00,41.024057,28.96492,Haber
+972587,Haber,2022-10-27 13:19:34,2022-10-27 22:48:00,40.988629,29.037526,Ülker Şükrü Saraçoğlu Fenerbahçe Stadyumunda gerçekleşecek olan futbol müsabakası sebebiyle bölgede alınan önlemler kapsamında trafik yoğunl
+972733,Haber,2022-10-28 11:46:12,2022-10-29 17:12:00,41.01901,28.937306,29 EKİM CUMHURİYET BAYRAMI KUTLAMALARI NEDENİYLE TRAFİĞE KAPATILACAK YOLLAR ve ALTERNATİF GÜZERGAHLAR!
+972820,Haber,2022-10-28 19:37:45,2022-10-29 14:00:00,40.976473,29.049313,KADIKÖY KAYMAKAMLIĞI CUMHURİYETİMİZİN KURULUŞU’NUN 99. YIL DÖNÜMÜ KUTLAMA TÖRENİ PROGRAMI
+972882,Diğer,2022-10-29 13:49:02,2022-10-29 14:17:00,41.021948,28.93256,Cumhuriyet Bayramı Kutlamaları kapsamında trafiğe kapatılan Vatan Caddesi'nde kutlamalar sona erdi. Trafik akışı normale dönmüştür.
+972924,Yolun Trafiğe Kapanması,2022-10-29 17:45:57,2022-10-29 23:30:00,40.97115195,29.06054836,29 Ekim Cumhuriyet Bayramı Kutlamaları kapsamında Bağdat Caddesi trafiğe kapatılmıştır.
+972958,Yolun Trafiğe Kapanması,2022-10-29 19:26:20,2022-10-29 23:54:00,41.027759,29.016177,"Üsküdar Meydan-Harem Yönü, çift yönde trafiğe kapatılmıştır."
+973080,Yolun Trafiğe Kapanması,2022-10-30 13:17:00,2022-10-30 23:59:00,41.058099,28.974936,Vodafone Park Stadyumu'nda yapılacak olan müsabaka nedeniyle stadyum çevresi ve Bomonti Tüneli çift yönlü olarak geçici süreliğine trafiğe k
+974071,"Etkinlik (Geçit, koşu, miting vb.)",2022-10-31 11:25:42,2022-10-31 11:55:00,40.9965959,29.0358434,"Etkinlik (Geçit, koşu, miting vb.)"
+974072,"Etkinlik (Geçit, koşu, miting vb.)",2022-10-31 11:27:25,2022-10-31 11:57:00,40.9965959,29.0358434,"Etkinlik (Geçit, koşu, miting vb.)"
+974097,Haber,2022-10-31 15:30:56,2022-11-01 05:00:00,41.024039,28.964839,Bakım Onarım çalışmalarından dolayı 01.11.2022 Salı günü Yeni Galata Köprüsü 01:30 - 04:30 arası araç ve yaya trafiğine kapatılacaktır.Atatü
+974182,Haber,2022-11-01 01:26:37,2022-11-03 04:30:00,41.020076,28.973285,Atatürk ve Yeni Galata Köprüleri Bakım - Onarım Çalışması.
+974621,Yolun Trafiğe Kapanması,2022-11-03 13:59:27,2022-11-06 17:25:00,41.046221,29.033728,HAYDİ İSTANBUL MARATONA!
+974622,Yolun Trafiğe Kapanması,2022-11-03 14:00:30,2022-11-06 17:29:00,41.00201,28.972874,HAYDİ İSTANBUL MARATONA!
+974624,Yolun Trafiğe Kapanması,2022-11-03 14:02:28,2022-11-06 17:31:00,41.029675,28.988163,HAYDİ İSTANBUL MARATONA!
+974757,Haber,2022-11-04 12:16:07,2023-11-04 12:39:00,40.999685,29.058023,KADIKÖY’DE KAVŞAK VE ASFALTLAMA ÇALIŞMASI
+974999,Haber,2022-11-05 17:57:03,2022-11-05 22:23:00,41.102112,28.998093,Haber
+975136,Haber,2022-11-06 15:07:27,2022-11-06 15:36:00,41.044249,29.035907,15 Temmuz Şehitler Köprüsü Anadolu-Avrupa geçişi trafiğe açılmıştır.
+975137,Haber,2022-11-06 15:08:55,2022-11-06 15:37:00,41.047601,29.031839,15 Temmuz Sehitler Köprüsü Avrupa-Anadolu geçişi trafiğe açılmıştır.
+975138,Haber,2022-11-06 15:10:24,2022-11-06 15:39:00,41.005708,29.004924,Avrasya Tüneli Anadolu-Avrupa geçişi trafiğe açılmıştır.
+975139,Haber,2022-11-06 15:15:29,2022-11-06 15:43:00,41.001801,28.980882,Avrasya Tüneli Avrupa-Anadolu geçişi trafiğe açılmıştır.
+975144,Haber,2022-11-06 15:28:08,2022-11-06 15:57:00,41.010302,29.010363,Harem-Sirkeci arabalı vapur seferleri çift yönlü yapılmaktadır.
+975313,Haber,2022-11-07 14:46:09,2022-11-07 22:13:00,40.989472,29.038142,Ülker Fenerbahçe Şükrü Saraçoğlu Stadyumunda gerçekleşecek olan futbol müsabakası sebebiyle bölgede alınan önlemler kapsamında trafik yoğunl
+975559,Yolun Trafiğe Kapanması,2022-11-08 23:35:47,2022-11-09 06:30:00,41.054439,28.969536,Kağıthane Tüneli Piyalepaşa - Kağıthane yönü trafiğe kapatılmıştır. Alternatif güzergahları kullanınız.
+976627,Yolun Trafiğe Kapanması,2022-11-09 16:43:39,2022-11-10 00:05:00,41.058667,28.975777,Vodafone Park Stadyumu'nda Yapılacak Olan Müsabaka Nedeniyle Dolmabahçe Tüneli Her İki Yönlü Trafiğe Kapalıdır.
+976636,Yolun Trafiğe Kapanması,2022-11-09 17:09:12,2022-11-09 23:56:00,41.038511,28.995431,"Dolmabahçe-Beşiktaş Yönü, sağ şerit trafiğe kapatılmıştır. Bölgede yoğun trafik yaşanmaktadır."
+978181,Yolun Trafiğe Kapanması,2022-11-13 14:36:24,2022-11-13 23:15:00,41.038226,28.995802,VODAFONE PARK FUTBOL MÜSABAKASI
+978193,Yolun Trafiğe Kapanması,2022-11-13 15:39:23,2022-12-29 23:59:00,41.058667,28.975777,Vodafone Park Stadyumu'nda Yapılacak Olan Müsabaka Nedeniyle Dolmabahçe Tüneli Her İki Yönlü Trafiğe Kapalıdır.
+978201,Yolun Trafiğe Kapanması,2022-11-13 17:06:35,2022-11-14 00:00:00,41.040641,28.986355,"Taksim Cumhuriyet Caddesi Alt Geçidi, Şişli - Tarlabaşı yönü trafiğe kapatıldı."
+978205,Yolun Trafiğe Kapanması,2022-11-13 17:16:55,2022-11-13 19:44:00,41.023844,28.964539,"Unkapanı(Atatürk Köprüsü)-Taksim Yönü, - trafiğe kapatılmıştır."
+978212,Yolun Trafiğe Kapanması,2022-11-13 17:33:54,2022-11-14 00:00:00,41.040501,28.986418,"Taksim Cumhuriyet Caddesi Alt Geçit Şişli yönü Maçka dönüşü, sağ şerit trafiğe kapatılmıştır."
+978215,Yolun Trafiğe Kapanması,2022-11-13 17:51:07,2022-11-14 00:00:00,41.036723,28.982061,Taksim Cumhuriyet Caddesi Alt Geçit Tarlabaşı - Şişili yönü trafiğe kapatılmıştır.
+978255,Yolun Trafiğe Kapanması,2022-11-13 19:32:48,2022-11-13 19:58:00,41.037517,28.994847,Vodafone Park Stadyum çevresindeki bazı yollar geçici süreliğine trafiğe kapatılmıştır.
+978448,Haber,2022-11-14 15:35:05,2022-11-15 05:05:00,41.020257,28.973458,Bakım Onarım çalışmalarından dolayı 15.11.2022 Salı günü Yeni Galata Köprüsü 01:30 - 04.30 arası araç ve yaya trafiğine kapatılacaktır.Atatü
+981515,Yolun Trafiğe Kapanması,2022-11-16 22:29:11,2022-11-17 05:00:00,41.064025,28.95266,"Kağıthane Tüneli, Kağıthane-Piyalepaşa istikameti Bakım Onarım çalışması nedeniyle trafiğe kapatılmıştır."
+986700,Yolun Trafiğe Kapanması,2022-11-26 05:03:41,2022-11-03 06:32:00,41.035747,28.977239,"Tarlabaşı-Taksim Yönü, geçici olarak trafiğe kapatılmıştır."
+986701,Yolun Trafiğe Kapanması,2022-11-26 05:07:31,2022-11-26 06:00:00,41.035899,28.978101,"Tarlabaşı-Taksim Yönü, geçici olarak trafiğe kapatılmıştır."
+988037,Yolun Trafiğe Kapanması,2022-11-28 15:19:43,2022-11-29 04:45:00,41.023909,28.96441,Atatürk Köprüsü Çalışma
+989148,Yolun Trafiğe Kapanması,2022-11-29 15:27:44,2022-11-29 23:59:00,41.05825,28.976382,Vodafone Park Stadyumu'nda yapılacak olan müsabaka nedeniyle stadyum çevresi ve Bomonti Tüneli çift yönlü olarak geçici süreliğine trafiğe k
+990547,Yolun Trafiğe Kapanması,2022-12-02 15:40:33,2022-12-03 00:00:00,41.058667,28.975777,Vodafone Park Stadyumu'nda Yapılacak Olan Müsabaka Nedeniyle Dolmabahçe Tüneli Her İki Yönlü Trafiğe Kapalıdır.
+990561,Yolun Trafiğe Kapanması,2022-12-02 16:28:52,2022-12-02 21:57:00,41.037802,28.99477,Vodafone Park Stadyumu'nda yapılacak olan müsabaka nedeniyle stadyum çevresi ve Bomonti Tüneli çift yönlü olarak geçici süreliğine trafiğe k
+990565,Yolun Trafiğe Kapanması,2022-12-02 16:44:14,2022-12-02 23:59:00,41.040501,28.986418,Cumhuriyet caddesi alt geçidi Tarlabaşı - Mecidiyeköy yönü Dolmabahçe dönüşü trafiğe kapatılmıştır.
+991128,Yolun Trafiğe Kapanması,2022-12-06 21:23:30,2022-12-06 23:00:00,41.102197,28.996373,Nef Stadyumunda yapılmakta olan müsabaka sebebi ile alınan güvenlik önlemleri kapsamında TEM Seyrantepe-Kağıthane sapağı geçici olarak trafi
+992518,Haber,2022-12-10 12:00:48,2022-12-10 15:27:00,41.03914625,28.99258444,Şehitleri anma etkinliği dolayısıyla Gümüşsuyu-Beşiktaş Şehitler Tepesi yönü trafiğe kapatılmıştır.Alternatif güzergahları kullanınız.
+994860,Haber,2022-12-14 12:42:45,2022-12-15 20:30:00,41.014476,28.95467,Yolun Trafiğe Kapanması!
+994898,Haber,2022-12-14 16:27:24,2022-12-15 16:55:00,41.005242,28.993413,Haber
+995586,Haber,2022-12-19 16:44:42,2022-12-20 05:59:00,41.024132,28.965124,Bakım Onarım Çalışmaları nedeniyle 20.12.2022 Salı günü Yeni Galata Köprüsü 01:30 - 04:30 ve Atatürk (Unkapanı) Köprüsü 02:30 - 03:30 arası
+995744,Yolun Trafiğe Kapanması,2022-12-20 15:16:47,2022-12-20 17:23:00,41.035062,28.993101,"Dolmabahçe-Tophane Yönü, sol şerit trafiğe kapatılmıştır. Bölgede yoğun trafik devam etmektedir."
+995909,Haber,2022-12-21 16:00:45,2022-12-22 04:30:00,41.020382,28.973374,Atatürk (Unkapanı) ve Yeni Galata Köprülerinin kapatılması.
+995936,Yolun Trafiğe Kapanması,2022-12-21 17:56:32,2022-12-21 23:59:00,41.058667,28.975777,"Bomonti -Dolmabahçe Tüneli, futbol müsabakası nedeniyle her iki yönlü olarak trafiğe kapatılmıştır."
+995959,Yolun Trafiğe Kapanması,2022-12-21 19:50:16,2022-12-21 23:59:00,41.037599,28.9953,Vodafone Park Stadyumu'nda yapılacak olan müsabaka nedeniyle stadyum çevresi ve Bomonti Tüneli çift yönlü olarak geçici süreliğine trafiğe k
+996185,Yolun Trafiğe Kapanması,2022-12-23 12:29:05,2022-12-23 16:59:33,41.076109,28.969451,"Kağıthane - Çağlayan Ayrımı, trafiğe kapatılmıştır."
+998911,Yolun Trafiğe Kapanması,2022-12-29 16:11:16,2022-12-29 23:59:00,41.058667,28.975777,Vodafone Park Stadyumu'nda Yapılacak Olan Müsabaka Nedeniyle Dolmabahçe Tüneli Her İki Yönlü Trafiğe Kapalıdır.
+998912,Yolun Trafiğe Kapanması,2022-12-29 16:12:07,2022-12-29 22:38:00,41.038262,28.995668,"Beşiktaş - Dolmabahçe Yönü, sağ şerit trafiğe kapatılmıştır. Bölgede yoğun trafik yaşanmaktadır."
+999200,Yolun Trafiğe Kapanması,2022-12-31 16:57:57,2023-01-01 08:00:00,41.038246,28.985587,Yılbaşı Tedbirleri Kapsamında Geçici Olarak Trafiğe Kapatılacak Yollar için tıklayınız.
+999209,Yolun Trafiğe Kapanması,2022-12-31 17:10:53,2023-01-01 08:00:00,41.051587,28.991304,Yılbaşı Tedbirleri Kapsamında Geçici Olarak Trafiğe Kapatılacak Yollar için tıklayınız.
+999214,Yolun Trafiğe Kapanması,2022-12-31 17:14:26,2023-01-01 08:00:00,41.046656,29.021469,Yılbaşı Tedbirleri Kapsamında Geçici Olarak Trafiğe Kapatılacak Yollar için tıklayınız.
+999217,Yolun Trafiğe Kapanması,2022-12-31 17:16:14,2023-01-01 08:00:00,40.99115,29.024125,Yılbaşı Tedbirleri Kapsamında Geçici Olarak Trafiğe Kapatılacak Yollar için tıklayınız.
+1001747,Haber,2023-01-04 16:32:11,2023-01-04 23:45:00,41.103398,28.990989,Nef Stadyumunda yapılacak olan müsabaka sebebi ile alınan güvenlik önlemleri kapsamında bölgede yoğun trafik yaşanmaktadır.
+1002056,Yolun Trafiğe Kapanması,2023-01-07 14:34:35,2023-01-07 23:59:00,41.05825,28.976382,Vodafone Park Stadyumu'nda yapılacak olan müsabaka nedeniyle stadyum çevresi ve Bomonti Tüneli çift yönlü olarak geçici süreliğine trafiğe k
+1002057,Yolun Trafiğe Kapanması,2023-01-07 14:40:39,2023-01-07 15:09:00,41.03746604,28.99504407,Vodafone Park Stadyumu'nda yapılacak olan müsabaka nedeniyle stadyum çevresi ve Bomonti Tüneli çift yönlü olarak geçici süreliğine trafiğe k
+1002144,Haber,2023-01-08 08:54:44,2023-01-08 14:20:00,41.109226,29.006588,Arena Spor Salonunda gerçekleşecek etkinlik kapsamında 8 Ocak Pazar saat 08.00'den etkinlik bitimine kadar Maslak Ayazağa Caddesi (iki yönlü
+1002287,Haber,2023-01-09 12:49:15,2023-01-10 04:30:00,41.024004,28.965017,Köprülerin Deniz Trafiğine Açılması.
+1002772,Haber,2023-01-13 16:43:26,2023-01-13 22:45:00,41.103089,28.99125,Haber
+1003425,Yolun Trafiğe Kapanması,2023-01-19 10:13:21,2023-01-19 15:40:00,41.047,28.987046,19.01.2023 Perşembe günü saat 11:00 itibariyle Halasgargazi Caddesi geçici süreliğine trafiğe kapatılmıştır. Kapatılan yollar ve alternatif
+1003489,Haber,2023-01-19 16:31:01,2023-01-19 23:57:00,40.98903432,29.03757358,Ülker Fenerbahçe Şükrü Saraçoğlu Stadyumunda gerçekleşecek olan futbol müsabakası sebebiyle bölgede alınan önlemler kapsamında trafik yoğunl
+1005856,Yolun Trafiğe Kapanması,2023-01-22 16:52:23,2023-02-03 17:17:00,41.065507,29.012283,Gayrettepe istasyonu güney yolcu erişimi düzenleme planı geçici trafik sirkülasyon projesi detaylı bilgi için tıklayınız! Çalışma nedeniyle
+1006004,Yolun Trafiğe Kapanması,2023-01-23 15:09:02,2023-01-24 04:31:00,41.024133,28.965103,Atatürk köprüsü!
+1006005,Yolun Trafiğe Kapanması,2023-01-23 15:15:58,2023-01-24 03:40:00,41.020419,28.973458,Yeni Galata ve Haliç Metro köprüleri!
+1006059,Yolun Trafiğe Kapanması,2023-01-23 22:45:15,2023-01-23 23:41:00,41.024904,28.976934,Sahil Yolu Tophane-Karaköy arası geçici süreyle trafiğe kapatılmıştır. Alternatif güzergahları tercih ediniz.
+1006387,Yolun Trafiğe Kapanması,2023-01-26 00:05:52,2023-01-26 05:02:00,41.006047,28.999057,Avrasya Tüneli bakım onarım çalışması nedeniyle her iki yönde 00:01 - 05:00 saatleri arasında geçici olarak trafiğe kapatılmıştır.
+1006570,Yolun Trafiğe Kapanması,2023-01-27 15:44:10,2023-02-26 23:00:00,41.05835,28.975226,Vodafone Park Stadyumu'nda yapılacak olan müsabaka nedeniyle stadyum çevresi ve Bomonti Tüneli çift yönlü olarak geçici süreliğine trafiğe k
+1006781,Haber,2023-01-29 13:46:30,2023-02-25 22:00:00,40.98903432,29.03757358,Ülker Fenerbahçe Şükrü Saraçoğlu Stadyumunda gerçekleşecek olan futbol müsabakası sebebiyle bölgede alınan önlemler kapsamında trafik yoğunl
+1009086,Yolun Trafiğe Kapanması,2023-02-01 15:09:12,2023-02-01 15:36:00,41.001706,28.980073,"Avrasya Tüneli Avrupa -Anadolu, sağ şerit trafiğe kapatılmıştır. Bölgede yoğun trafik yaşanmaktadır."
+1009094,Haber,2023-02-01 16:24:28,2023-02-01 23:45:00,41.103232,28.991117,Nef Stadyumunda yapılacak olan müsabaka sebebi ile alınan güvenlik önlemleri kapsamında bölgedeki bazı yollar trafiğe kapatılmıştır. Bölgede
+1009194,Yolun Trafiğe Kapanması,2023-02-02 10:59:18,2023-06-12 11:11:00,41.009637,28.956473,Yolun Trafiğe Kapanması
+1009697,Yolun Trafiğe Kapanması,2023-02-05 17:23:22,2023-02-05 22:51:00,41.102535,28.991842,Nef Stadyumunda yapılacak olan müsabaka sebebi ile alınan güvenlik önlemleri kapsamında bölgedeki bazı yollar trafiğe kapatılmıştır. Bölgede
+1010845,Haber,2023-02-06 16:32:16,2023-02-07 04:30:00,41.020054,28.973241,Bakım Onarım Çalışmaları nedeniyle 07.02.2023 Salı günü Yeni Galata Köprüsü 01:30 - 04:30 ve Atatürk (Unkapanı) Köprüsü 02:30 - 03:30 arası
+1013282,Haber,2023-02-20 11:34:50,2023-02-21 04:30:00,41.024036,28.964846,"Atatürk Köprüsü(Unkapanı Köprüsü), Bakım Onarım Çalışması"
+1015959,Yolun Trafiğe Kapanması,2023-02-26 05:21:46,2023-02-26 14:00:00,41.019928,28.973248,"Yeni Galata Köprüsü-Karaköy Yönü, tüm şeritler trafiğe kapatılmıştır."
+1015975,Yolun Trafiğe Kapanması,2023-02-26 14:23:37,2023-02-26 23:00:00,41.058667,28.975777,Vodafone Park Stadyumu'nda yapılacak olan müsabaka nedeniyle stadyum çevresi ve Bomonti Tüneli çift yönlü olarak geçici süreliğine trafiğe k
+1018616,Yolun Trafiğe Kapanması,2023-03-05 07:07:37,2023-03-05 13:08:15,41.019043,28.9726,"Yeni Galata Köprüsü-Sirkeci Yönü, sağ şerit trafiğe kapatılmıştır. Bölgede yoğun trafik yaşanmaktadır."
+1018648,Yolun Trafiğe Kapanması,2023-03-05 14:38:46,2023-03-05 23:59:00,41.040225,28.993681,Vodafone Park Stadyumu’nda yapılacak olan müsabaka nedeniyle Dolmabahçe Tüneli her iki yönlü trafiğe kapalıdır.
+1018763,Yolun Trafiğe Kapanması,2023-03-06 16:57:45,2023-03-07 03:30:00,41.024133,28.964974,Yeni Galata ve Atatürk Köprüleri(Unkapanı)
+1018956,Haber,2023-03-08 09:36:40,2023-03-09 04:30:00,41.024068,28.965017,Atatürk Köprüsü Bakım-Onarım Çalışması.
+1020712,Yolun Trafiğe Kapanması,2023-03-14 23:35:13,2023-03-15 05:02:00,41.006044,28.999493,"Avrasya Tüneli, bakım çalışması nedeniyle 00:01 - 05:00 saatleri arasında iki yönde geçici olarak hizmet veremeyecektir."
+1020951,Haber,2023-03-16 15:32:25,2023-03-16 23:59:00,40.98903432,29.03757358,Ülker Fenerbahçe Şükrü Saraçoğlu Stadyumunda gerçekleşecek olan futbol müsabakası sebebiyle bölgede alınan önlemler kapsamında trafik yoğunl
+1021200,Yolun Trafiğe Kapanması,2023-03-18 14:37:48,2023-03-18 23:05:00,41.039236,28.99465,"Bomonti Dolmabahçe Tüneli, Vodafone Park Stadyumunda oynanacak olan futbol müsabakasından dolayı her iki yönlü olarak trafiğe kapatılmıştır."
+1022958,Haber,2023-03-23 16:43:09,2023-03-23 22:12:00,40.98903432,29.03757358,Ülker Fenerbahçe Şükrü Saraçoğlu Stadyumunda gerçekleşecek olan futbol müsabakası sebebiyle bölgede alınan önlemler kapsamında trafik yoğunl
+1026297,Haber,2023-03-27 11:13:09,2023-03-28 02:48:00,41.024198,28.965618,Atatürk Köprüsü Bakım Onarım Çalışması
+1026397,Yolun Trafiğe Kapanması,2023-03-28 02:50:02,2023-03-28 03:30:00,41.020484,28.97348,Yeni Galata Köprüsü 02:30-03:30 saatleri arasında deniz trafiğine açılması.
+1027894,Yolun Trafiğe Kapanması,2023-04-01 18:17:57,2023-04-01 23:43:00,41.102905,28.991317,"TEM Seyrantepe-Hasdal Yönü, sağ şerit trafiğe kapatılmıştır. Bölgede yoğun trafik yaşanmaktadır."
+1028006,Haber,2023-04-02 19:30:44,2023-04-02 23:59:00,40.98903432,29.03757358,Ülker Fenerbahçe Şükrü Saraçoğlu Stadyumunda gerçekleşecek olan futbol müsabakası sebebiyle bölgede alınan önlemler kapsamında trafik yoğunl
+1028096,Yolun Trafiğe Kapanması,2023-04-03 15:15:34,2023-04-04 04:00:00,41.02507197,28.96733478,Atatürk Köprüsü bakım onarım çalışmalarından dolayı 4 Nisan 2023 Salı 00:30’dan 04:30’a kadar araç ve yaya trafiğine kapalıdır. Atatürk ve Y
+1028433,Yolun Trafiğe Kapanması,2023-04-05 20:16:48,2023-04-05 21:46:21,41.102056,28.992776,Nef Stadyumunda yapılacak olan müsabaka sebebi ile alınan güvenlik önlemleri kapsamında bölgedeki bazı yollar trafiğe kapatılmıştır. Bölgede
+1028467,Yolun Trafiğe Kapanması,2023-04-06 06:57:43,2023-04-12 23:59:00,41.024716,28.976797,Karaköy-Tophane(Kemeraltı Cad.) geçici süreliğine trafiğe kapatılmıştır.
+1028559,Haber,2023-04-06 16:51:45,2023-04-06 23:20:00,40.98903432,29.03757358,Haber
+1029718,Yolun Trafiğe Kapanması,2023-04-08 06:27:51,2023-04-08 10:15:00,41.037438,28.983819,"Cumhuriyer Caddesi Alt geçidi, Tarlabaşı - Harbiye Yönü, trafiğe açılmıştır."
+1029907,Yolun Trafiğe Kapanması,2023-04-09 16:04:14,2023-04-09 23:59:00,41.05825,28.976382,Vodafone Park Stadyumu’nda yapılacak olan futbol müsabakası nedeniyle Dolmabahçe Tüneli her iki yönlü trafiğe kapalıdır.
+1030320,Yolun Trafiğe Kapanması,2023-04-12 17:28:39,2023-04-12 23:59:00,41.058667,28.975777,Vodafone Park Stadyumu’nda yapılacak olan futbol müsabakası nedeniyle Bomonti Dolmabahçe Tüneli her iki yönlü trafiğe kapalıdır.
+1030324,Yolun Trafiğe Kapanması,2023-04-12 17:33:46,2023-04-12 23:58:00,41.038237,28.99565,"Beşiktaş - Dolmabahçe Yönü, sağ şerit trafiğe kapatılmıştır. Bölgede yoğun trafik yaşanmaktadır."
+1031802,Yolun Trafiğe Kapanması,2023-04-15 16:01:14,2023-04-15 23:00:00,40.987911,29.036764,Bölgede yoğun trafik yaşanmaktadır.
+1032996,Yolun Trafiğe Kapanması,2023-04-17 08:38:04,2023-04-17 23:39:00,41.020522,29.00733,Sahil Yolu Üsküdar-Harem yönü etkinlik nedeniyle çift yönlü olarak trafiğe kapatılmıştır.
+1033337,Haber,2023-04-19 14:58:56,2023-04-20 04:35:00,41.02507197,28.96733478,Atatürk Köprüsü Bakım-Onarım Çalışması.
+1033422,Yolun Trafiğe Kapanması,2023-04-20 00:44:58,2023-04-20 04:30:00,41.024227,28.965206,Atatürk köprüsü bakım onarım çalışması nedeniyle 20 Nisan 2023 saat 00:30'dan 04:30'a kadar araç ve yaya trafiğine kapatılmıştır. Aynı zaman
+1034591,Yolun Trafiğe Kapanması,2023-04-23 17:56:25,2023-04-23 23:25:00,41.10242025,28.99783984,Nef Stadyumunda yapılacak olan müsabaka sebebi ile alınan güvenlik önlemleri kapsamında bölgedeki bazı yollar trafiğe kapatılmıştır. Bölgede
+1034801,Yolun Trafiğe Kapanması,2023-04-24 16:57:11,2023-05-23 03:30:00,41.024004,28.964974,ATATÜRK ve GALATA KÖPRÜLERİNİN DENİZ TRAFİĞİNE AÇILMASI
+1035763,Yolun Trafiğe Kapanması,2023-04-30 13:43:10,2023-04-30 22:41:48,41.05825,28.976382,"Bomonti Dolmabahçe Tüneli, Vodafone Park Stadyumunda oynanacak olan futbol müsabakasından dolayı her iki yönlü olarak trafiğe kapatılmıştır."
+1035885,Yolun Trafiğe Kapanması,2023-05-01 06:51:19,2023-05-01 23:59:00,41.03753131,28.986322,Taksim meydanı trafiğe kapatılmıştır.
+1038239,Yolun Trafiğe Kapanması,2023-05-04 00:58:06,2023-05-04 05:40:00,41.02412,28.964851,"Atatürk Köprüsü (Unkapanı Köprüsü), Bakım Onarım Çalışması nedeni ile saat 00:30 - 03:30 ve Yeni Galata Köprüsü 01:30 - 04:30 arası araç ve"
+1043128,Yolun Trafiğe Kapanması,2023-05-11 20:40:16,2023-05-11 23:04:00,40.979252,29.044918,Bağdat Caddesi Şaşkın Bakkal - Ethem Efendi arası tüm şeritler trafiğe kapatılmıştır. Bölgede yoğun trafik yaşanmaktadır.
+1045977,Haber,2023-05-17 18:42:33,2023-05-18 01:30:00,41.020435,28.973458,Yeni Galata Köprüsünün bakım onarım çalışması nedeniyle araç ve yaya trafiğine kapatılması.Atatürk (Unkapanı) Köprüsünün deniz trafiğine açı
+1045978,Haber,2023-05-17 19:05:50,2023-05-18 02:30:00,41.024149,28.96506,Atatürk (Unkapanı) Köprüsünün deniz trafiğine açılacağı için araç ve yaya trafiğine kapatılması
+1047040,"Etkinlik (Geçit, koşu, miting vb.)",2023-05-18 10:50:36,2023-05-21 11:15:00,41.026329,29.014379,21 MAYIS PAZAR İSTANBUL'U KOŞUYORUM ASYA ETABI NEDENİYLE KAPATILACAK YOLLAR!
+1047097,Yolun Trafiğe Kapanması,2023-05-18 16:36:11,2023-05-18 23:03:00,40.988065,29.036764,trafiğe kapatılmıştır. Bölgede yoğun trafik yaşanmaktadır.
+1048242,Yolun Trafiğe Kapanması,2023-05-19 19:00:41,2023-05-19 22:27:00,41.021219,29.006912,Üsküdar Meydan - Harem Yönü trafiğe kapatılmıştır. Bölgede yoğun trafik yaşanmaktadır.
+1049358,Haber,2023-05-20 15:22:22,2023-05-21 05:00:00,41.023906,28.964867,Unkapanı Köprüsünde gece 02:00-04:30 saatleri arasında bakım onarım çalışması nedeniyle Unkapanı Köprüsü-Aksaray yönü trafiğe kapatılacaktır
+1049361,Haber,2023-05-20 16:04:06,2023-06-04 17:44:15,41.102485,28.993527,Türk Telekom NEF Stadyumunda gerçekleşecek olan futbol müsabakası sebebiyle bölgede alınan önlemler kapsamında trafik yoğunlaşmaktadır.
+1049694,Haber,2023-05-22 14:20:32,2023-05-23 03:30:00,41.024101,28.96506,ATATÜRK ve YENİ GALATA KÖPRÜLERİNİN DENİZ TRAFİĞİNE AÇILMASI
+1050004,Haber,2023-05-24 17:44:57,2023-05-25 03:59:37,41.024117,28.964953,Atatürk(Unkapanı) ve Yeni Galata Köprüsü bakım onarım çalışmaları
+1050592,Yolun Trafiğe Kapanması,2023-05-28 20:57:50,2023-05-29 03:00:00,41.054037,28.969704,"Kağıthane Tüneli Piyalepaşa-Kağıthane Yönü, tünel çıkışı Sütlüce yönü polis ekipleri tarafından trafiğe kapatılmıştır."
+1050697,Yolun Trafiğe Kapanması,2023-05-29 15:18:27,2023-05-29 03:30:00,41.023877,28.964839,"Atatürk(Unkapanı) ve Yeni Galata Köprüsü, Bakım Onarım Çalışması nedeniyle 30 Mayıs 2023 Salı 02:30-03:30 saatleri arasında araç ve yaya tra"
+1050764,Yolun Trafiğe Kapanması,2023-05-30 00:06:29,2023-05-30 03:35:00,41.024053,28.964951,"Atatürk(Unkapanı) ve Yeni Galata Köprüsü, Bakım Onarım Çalışması nedeniyle 02:30-03:30 saatleri arasında araç ve yaya trafiğine kapatılacakt"
+1052052,Haber,2023-06-01 06:48:30,2023-06-02 05:00:00,41.006105,28.999319,Avrasya Tüneli Bakım Onarım Çalışması
+1057318,Haber,2023-06-05 22:16:07,2023-06-06 06:00:00,41.005184,28.993375,Avrasya Tüneli
+1058316,Yolun Trafiğe Kapanması,2023-06-06 01:19:50,2023-06-06 04:48:00,41.023947,28.964781,"Atatürk(Unkapanı) Köprüsü, Bakım Onarım Çalışması nedeniyle araç ve yaya trafiğine kapalıdır. Alternatif güzergahları kullanınız."
+1059520,Yolun Trafiğe Kapanması,2023-06-07 15:27:01,2023-06-07 23:59:00,41.05825,28.976382,"Bomonti Dolmabahçe Tüneli, Vodafone Park Stadyumunda oynanacak olan futbol müsabakasından dolayı her iki yönlü olarak trafiğe kapatılmıştır."
+1059523,Yolun Trafiğe Kapanması,2023-06-07 15:39:43,2023-06-07 23:30:00,41.037113,28.994429,Dolmabahçe Vodafone Park
+1063080,"Etkinlik (Geçit, koşu, miting vb.)",2023-06-11 10:04:26,2023-06-11 12:08:00,40.972375,29.050784,Bağdat Caddesi Kızıltoprak - Sahil Yolu Maltepe arası tüm şeritler çift yönlü trafiğe kapatılmıştır. Trafik akışı alternatif güzergahlardan
+1066188,Yolun Trafiğe Kapanması,2023-06-18 15:10:01,2023-06-18 18:36:00,41.03753131,28.986322,Taksim Sıraselviler Caddesi geçici süreliğine trafiğe kapatılmıştır.
+1066337,Yolun Trafiğe Kapanması,2023-06-19 15:09:16,2023-06-20 04:30:00,41.024898,28.966836,Atatürk Köprüsü bakım onarım çalışmasından dolayı 20 Haziran 2023 Salı 00:30’dan 04:30’a kadar araç ve yaya trafiğine kapalıdır; Atatürk ve
+1067658,Haber,2023-06-21 15:49:36,2023-06-22 04:30:00,41.024025,28.964856,"Atatürk(Unkapanı) Köprüsü, Bakım Onarım Çalışması nedeniyle 00:30-04:30 saatleri arasında araç ve yaya trafiğine kapatılacaktır. Alternatif"
+1071854,Haber,2023-06-26 17:55:03,2023-06-27 05:22:00,41.023879,28.964652,Haber
+1076031,Haber,2023-07-03 16:37:16,2023-07-04 04:03:00,41.023992,28.964737,Haber
+1076098,Yolun Trafiğe Kapanması,2023-07-04 02:32:06,2023-07-04 03:30:00,41.024117,28.964974,"Atatürk(Unkapanı) Köprüsü, Deniz Trafiğine Açılması,"
+1076099,Yolun Trafiğe Kapanması,2023-07-04 02:43:56,2023-07-04 03:30:00,41.019804,28.973072,Yeni Galata Köprüsü deniz trafiğine açılması.
+1077949,Haber,2023-07-10 15:33:53,2023-07-10 03:35:00,41.023952,28.964855,Haber
+1085693,Haber,2023-07-17 12:33:35,2023-07-18 05:07:00,41.024101,28.965146,ATATÜRK ve GALATA KÖPRÜLERİNDE BAKIM ONAIM ÇALIŞMASI
+1090181,Yolun Trafiğe Kapanması,2023-07-26 17:33:41,2023-07-26 23:23:00,40.98903432,29.03757358,Ülker Fenerbahçe Şükrü Saraçoğlu Stadyumunda gerçekleşecek olan futbol müsabakası sebebiyle bölgede alınan önlemler kapsamında trafik yoğunl
+1090335,Yolun Trafiğe Kapanması,2023-07-27 16:36:47,2023-07-27 23:59:00,41.03746604,28.99504407,Beşiktaş Stadyumunda gerçekleşecek olan futbol müsabakası sebebiyle Stadyum çevresindeki yollar trafiğe kapatılmıştır. Bölgede yoğun trafik
+1090336,Yolun Trafiğe Kapanması,2023-07-27 16:41:35,2023-07-28 00:32:43,41.058667,28.975777,Beşiktaş Stadyumunda yapılacak olan müsabaka nedeniyle stadyum çevresi ve Bomonti Tüneli çift yönlü olarak geçici süreliğine trafiğe kapatıl
+1092755,Yolun Trafiğe Kapanması,2023-08-01 02:27:44,2023-08-01 04:30:00,41.020395,28.973586,"Yeni Galata Köprüsü, Bakım Onarım Çalışması nedeniyle 02:30-03:30 saatleri arasında araç ve yaya trafiğine kapatılacaktır. Alternatif güzerg"
+1093894,Haber,2023-08-02 18:39:06,2023-08-02 23:59:00,41.102186,28.997239,Ali Sami Yen Spor Kompleksi RAMS Park'da gerçekleşen futbol müsabakası sebebiyle bölgede alınan önlemler kapsamında trafik yoğunlaşmaktadır.
+1099288,Haber,2023-08-07 14:34:51,2023-08-08 05:15:00,41.025067,28.96693,ATATÜRK ve GALATA KÖPRÜLERİNDE BAKIM ONARIM ÇALIŞMASI
+1103319,Yolun Trafiğe Kapanması,2023-08-10 18:05:19,2023-08-10 23:33:00,40.988872,29.037343,Ülker Fenerbahçe Şükrü Saraçoğlu Stadyumunda gerçekleşecek olan futbol müsabakası sebebiyle bölgede alınan önlemler kapsamında trafik yoğunl
+1105446,Haber,2023-08-12 13:31:21,2023-09-01 13:53:00,41.01742,28.974453,YENİ GALATA KÖPRÜSÜ DERZ DEĞİŞİMİ VE ASFALT YENİLEME ÇALIŞMASI
+1106485,Yolun Trafiğe Kapanması,2023-08-13 17:10:18,2023-08-14 07:38:00,40.988033,29.037343,Ülker Fenerbahçe Şükrü Saraçoğlu Stadyumunda gerçekleşecek olan futbol müsabakası sebebiyle bölgede alınan önlemler kapsamında trafik yoğunl
+1107629,Yolun Trafiğe Kapanması,2023-08-14 18:09:02,2023-08-15 04:30:00,41.023939,28.964674,"Atatürk(Unkapanı) Köprüsü, Bakım Onarım Çalışması"
+1108638,Haber,2023-08-15 17:26:09,2023-08-15 21:15:00,41.10242025,28.99783984,Ali Sami Yen Spor Kompleksi RAMS Park'da gerçekleşen futbol müsabakası sebebiyle bölgede alınan önlemler kapsamında trafik yoğunlaşmaktadır.
+1112679,Yolun Trafiğe Kapanması,2023-08-17 16:47:54,2023-08-17 23:21:00,41.038615,28.993746,Beşiktaş Stadyumunda yapılacak olan müsabaka nedeniyle stadyum çevresi ve Bomonti Tüneli çift yönlü olarak geçici süreliğine trafiğe kapatıl
+1112681,Yolun Trafiğe Kapanması,2023-08-17 16:55:07,2023-08-17 23:59:00,41.05825,28.976382,Beşiktaş Stadyumu'nda yapılacak olan müsabaka nedeniyle stadyum çevresi ve Bomonti Tüneli çift yönlü olarak geçici süreliğine trafiğe kapatı
+1115754,Haber,2023-08-19 19:16:13,2023-08-19 23:44:00,41.101968,28.992175,Seyrantepe RAMS PARK Stadyumunda gerçekleşecek olan futbol müsabakası sebebiyle stat çevresi trafiğe kapatılmıştır.
+1116735,Yolun Trafiğe Kapanması,2023-08-20 17:54:21,2023-08-31 16:19:32,41.05825,28.976382,Vodafone Park Stadyumu'nda yapılacak olan müsabaka nedeniyle stadyum çevresi ve Dolmabahçe Tüneli çift yönlü olarak geçici süreliğine trafiğ
+1119994,Yolun Trafiğe Kapanması,2023-08-24 00:06:48,2023-08-24 02:00:00,41.005798,28.99842,"Avrasya Tüneli, Acil Durum Eylem planı kapsamında yapılan tatbikat nedeni ile her iki yönde tüm şeritler trafiğe kapatılmıştır."
+1120941,Yolun Trafiğe Kapanması,2023-08-24 15:17:35,2023-08-24 23:45:00,40.987778,29.037507,Ülker Fenerbahçe Şükrü Saraçoğlu Stadyumunda gerçekleşecek olan futbol müsabakası sebebiyle bölgede alınan önlemler kapsamında trafik yoğunl
+1121916,Yolun Trafiğe Kapanması,2023-08-25 00:19:02,2023-08-25 05:15:00,41.005906,28.998713,"Avrasya Tüneli, bakım çalışması nedeniyle 00:01 - 05:00 saatleri arasında iki yönde geçici olarak hizmet veremeyecektir."
+1122064,Haber,2023-08-26 12:46:54,2023-08-27 15:08:00,41.022757,28.931402,30 AĞUSTOS ZAFER BAYRAMI PROVALARI
+1122410,Haber,2023-08-29 15:00:30,2023-08-30 15:27:00,41.018872,28.937624,30 Ağustos Zafer Bayramı kutlamaları nedeniyle trafiğe kapatılan Vatan Caddesi trafiğe açılmıştır.
+1122448,Haber,2023-08-29 18:20:13,2023-08-30 00:40:00,41.102113,28.997228,Haber
+1122650,Yolun Trafiğe Kapanması,2023-08-31 16:07:07,2023-08-31 23:59:00,41.058099,28.974936,Vodafone Park Stadyumu'nda yapılacak olan müsabaka nedeniyle stadyum çevresi ve Dolmabahçe Tüneli çift yönlü olarak geçici süreliğine trafiğ
+1123934,Yolun Trafiğe Kapanması,2023-09-03 15:39:36,2023-09-03 23:59:00,41.058667,28.975777,"Bomonti Dolmabahçe Tüneli, Beşiktaş Stadyumun'da oynanacak olan futbol müsabakası nedeniyle her iki yönlü trafiğe kapatılmıştır."
+1126255,Yolun Trafiğe Kapanması,2023-09-06 15:19:07,2023-09-08 04:45:00,41.024101,28.96506,Atatürk köprüsü(Unkapanı) bakım onarım çalışması
+1133863,Yolun Trafiğe Kapanması,2023-09-15 11:51:53,2023-09-15 12:15:00,41.002586,28.964703,"Avrasya Tüneli Avrupa -Anadolu yönü, trafiğe açılmıştır."
+1134025,Yolun Trafiğe Kapanması,2023-09-16 19:05:04,2023-09-16 23:33:00,41.10187,28.991145,Seyrantepe Ramspark Stadyumunda oynanacak spor müsabakası nedeniyle stat çevresi trafiğe kapalıdır.
+1134096,Haber,2023-09-17 14:27:06,2023-09-17 22:00:00,40.98903432,29.03757358,Ülker Fenerbahçe Şükrü Saraçoğlu Stadyumunda gerçekleşen futbol müsabakası sebebiyle bölgede alınan önlemler kapsamında trafik yoğunlaşmakta
+1134107,Yolun Trafiğe Kapanması,2023-09-17 16:43:53,2023-09-17 17:40:00,41.014794,28.953971,"Akdeniz Cad-Saraçhane yönü, trafiğe kapatılmıştır. Bölgede yoğun trafik yaşanmaktadır."
+1134225,Haber,2023-09-18 18:21:24,2023-09-19 04:30:00,41.020593,28.973687,Bakım Onarım Çalışmaları nedeniyle 19.09.2023 Salı günü Yeni Galata Köprüsü 01:30 - 04:30 ve Atatürk (Unkapanı) Köprüsü 02:30 - 03:30 arası
+1135458,Haber,2023-09-20 14:56:30,2023-09-21 04:45:00,41.024054,28.964899,21 Eylül Perşembe günü 00:30-04:30 saatleri arasında Atatürk köprüsü(Unkapanı) bakım onarım çalışması nedeniyle araç ve yaya trafiğine kapat
+1136435,Yolun Trafiğe Kapanması,2023-09-20 18:00:03,2023-09-20 23:28:00,41.10242,28.995351,TEM Seyrantepe RAMS PARK Stadyumunda gerçekleşecek olan futbol müsabakası sebebiyle stat çevresi trafiğe kapatılmıştır.
+1137512,Yolun Trafiğe Kapanması,2023-09-21 14:59:51,2023-09-21 23:25:00,40.98903432,29.03757358,"Kadıköy -Bağdat Caddesi Yönü, - trafiğe kapatılmıştır. Bölgede yoğun trafik devam etmektedir."
+1138762,Yolun Trafiğe Kapanması,2023-09-24 12:56:44,2023-09-24 23:59:00,41.058099,28.974936,Beşiktaş Park Stadyumu'nda yapılacak olan müsabaka nedeniyle stadyum çevresi ve Dolmabahçe Tüneli çift yönlü olarak geçici süreliğine trafiğ
+1141105,Yolun Trafiğe Kapanması,2023-09-28 16:31:28,2023-09-28 23:00:00,40.988484,29.037745,"Kadıköy -Bağdat Caddesi Yönü, sağ şerit trafiğe kapatılmıştır. Bölgede yoğun trafik yaşanmaktadır."
+1141833,Haber,2023-09-29 18:18:24,2023-09-30 04:30:00,41.024886,28.966793,30 Eylül cumartesi günü 01:30-04:30 saatleri arasında Atatürk köprüsü(Unkapanı) Taksim yönü bakım onarım çalışması nedeniyle araç ve yaya tr
+1143745,Haber,2023-09-30 11:20:01,2023-09-01 12:44:00,41.003403,28.959446,BİSİKLET TURU
+1143746,Haber,2023-09-30 11:22:54,2023-10-01 12:51:00,41.00336,28.959309,BİSİKLET TURU
+1143747,Haber,2023-09-30 11:24:20,2023-10-01 12:53:00,41.053136,29.02626,BİSİKLET TURU
+1143748,Haber,2023-09-30 11:26:24,2023-10-01 12:54:00,40.964614,29.072924,BİSİKLET TURU
+1143749,Haber,2023-09-30 11:28:31,2023-10-01 12:57:00,41.000897,29.057964,BİSİKLET TURU
+1143852,Yolun Trafiğe Kapanması,2023-10-01 10:03:04,2023-10-01 14:30:00,41.041096,28.993295,Bomonti tüneli Bomonti - Dolmabahçe yönü çıkışı Beşiktaşa giden yol Uluslararası İstanbul Bisiklet Turu nedeniyle polisler tarafından trafiğ
+1143853,Yolun Trafiğe Kapanması,2023-10-01 10:26:08,2023-10-01 10:51:00,41.046602,29.033122,D100 15 Temmuz Şehitler Köprüsü Avrupa-Anadolu Yönünde “TOUR OF ISTANBUL Bisiklet Koşusu nedeniyle trafiğe kapalıdır.
+1143867,Yolun Trafiğe Kapanması,2023-10-01 12:02:28,2023-10-01 19:31:00,40.98903432,29.03757358,Ülker Fenerbahçe Şükrü Saraçoğlu Stadyumunda gerçekleşecek olan futbol müsabakası sebebiyle bölgede alınan önlemler kapsamında trafik yoğunl
+1144003,Haber,2023-10-02 14:41:44,2023-10-03 04:45:00,41.02507197,28.96733478,03 Ekim Salı günü 00:30-04:30 saatleri arasında Atatürk köprüsü(Unkapanı) bakım onarım çalışması nedeniyle araç ve yaya trafiğine kapalıdır.
+1145043,Haber,2023-10-05 13:36:07,2023-10-05 23:03:00,41.038081,28.995688,Beşiktaş Park Stadyumu'nda oynanacak futbol müsabakası nedeniyle stadyum çevresinde 14:30 itibariyle kontrollü geçiş sağlanmaktadır.
+1145046,Yolun Trafiğe Kapanması,2023-10-05 14:43:29,2023-10-08 23:12:00,41.043111,28.988097,Beşiktaş Park Stadyumu'nda yapılacak olan müsabaka nedeniyle stadyum çevresi ve Dolmabahçe Tüneli çift yönlü olarak geçici süreliğine trafiğ
+1148016,Haber,2023-10-06 14:41:11,2023-10-08 10:50:00,41.003236,28.957265,İstanbul'u Koşuyorum Avrupa Etabı Yenikapı Colour Run Koşusu nedeniyle 8 Ekim 07:30 - 10:50 saatleri arasında Yenikapı - Sarayburnu arası çi
+1148031,Haber,2023-10-06 17:02:32,2023-10-15 17:08:00,41.046298,29.020556,Beşiktaş Belediyesi Bosphorun 10 K koşusu 15 Ekim 2023 Pazar Günü 08:00-10:00 saat aralığında Yapılacaktır. Detaylı bilgi için tıklayınız.
+1150179,Yolun Trafiğe Kapanması,2023-10-08 12:26:49,2023-10-08 23:56:00,41.038008,28.994508,Beşiktaş Park Stadyumu'nda yapılacak olan müsabaka nedeniyle stadyum çevresi ve Dolmabahçe Tüneli çift yönlü olarak geçici süreliğine trafiğ
+1150180,Yolun Trafiğe Kapanması,2023-10-08 12:33:07,2023-10-08 21:00:00,41.058667,28.975777,Beşiktaş Park Stadyumu'nda yapılacak olan müsabaka nedeniyle stadyum çevresi ve Dolmabahçe Tüneli çift yönlü olarak geçici süreliğine trafiğ
+1150364,Haber,2023-10-09 22:26:45,2023-10-10 04:30:00,41.019974,28.973158,Bakım Onarım Çalışmaları nedeniyle 10.10.2023 Salı günü Yeni Galata Köprüsü 01:30 - 04:30 ve Atatürk (Unkapanı) Köprüsü 02:30 - 03:30 arası
+1151526,Haber,2023-10-11 13:15:59,2023-10-12 04:48:00,41.02507197,28.96733478,ATATÜRK KÖPRÜSÜ BAKIM ONARIM ÇALIŞMASI
+1151709,"Etkinlik (Geçit, koşu, miting vb.)",2023-10-12 16:29:59,2023-10-15 16:53:00,41.009648,28.971255,58.Cumhurbaşkanlığı Türkiye Bisiklet Turu İstanbul Etabı (15 Ekim 2023 Pazar) güzergah bilgisi için tıklayınız.
+1152610,"Etkinlik (Geçit, koşu, miting vb.)",2023-10-12 16:45:59,2023-10-15 17:11:00,41.044819,29.035075,Pazar günü yapılacak 58.Cumhurbaşkanlığı Türkiye Bisiklet Turu nedeniyle 15 Temmuz Şehitler Köprüsü ve diğer kapanacak yollar için TIKLAYINI
+1152611,"Etkinlik (Geçit, koşu, miting vb.)",2023-10-12 16:47:21,2023-10-15 17:10:00,41.005371,28.996396,Pazar günü yapılacak 58.Cumhurbaşkanlığı Türkiye Bisiklet Turu nedeniyle Avrasya Tüneli trafiğe kapalıdır. Detaylı için TIKLAYINIZ.
+1152722,Yolun Trafiğe Kapanması,2023-10-13 11:40:05,2023-10-15 17:01:00,41.04191,29.006635,Kuruçeşme Cemil Topuzlu Parkı’nda 15.10.2023 Pazar günü saat 08.00’da başlamıştır. Koşunun detayları için tıklayınız.
+1155206,Yolun Trafiğe Kapanması,2023-10-17 23:02:52,2023-10-18 03:31:00,41.079003,29.012609,"Büyükdere Caddesi Levent-Maslak Yönü, sağ şerit trafiğe kapatılmıştır. Bölgede yoğun trafik yaşanmaktadır."
+1156327,Yolun Trafiğe Kapanması,2023-10-19 00:12:52,2023-10-19 05:51:00,41.0059,28.998911,Avrasya Tüneli çift yönlü olarak trafiğe kapatılmıştır. Bölgede yoğun trafik yaşanmaktadır.
+1158780,Haber,2023-10-21 16:42:48,2023-10-21 21:11:00,41.10212,28.997435,Ali Sami Yen Spor Kompleksi RAMS Park'da gerçekleşen futbol müsabakası sebebiyle bölgede alınan önlemler kapsamında trafik yoğunlaşmaktadır.
+1158863,Yolun Trafiğe Kapanması,2023-10-22 15:43:39,2023-10-22 21:12:00,40.98903432,29.03757358,Ülker Fenerbahçe Şükrü Saraçoğlu Stadyumunda gerçekleşecek olan futbol müsabakası sebebiyle bölgede alınan önlemler kapsamında trafik yoğunl
+1158970,Haber,2023-10-23 09:37:51,2023-10-24 12:04:00,41.02476434,28.9294275,VATAN CADDESİ VE BAĞLANTI YOLLARI CUMHURİYET BAYRAMI GENEL PROVASI
+1159025,Haber,2023-10-23 17:26:16,2023-10-24 04:30:00,41.02507197,28.96733478,ATATÜRK KÖPRÜSÜ BAKIM ÇALIŞMASI
+1159049,Yolun Trafiğe Kapanması,2023-10-23 23:29:29,2023-10-24 05:55:00,41.011525,29.061422,"Emaar altgeçidi, Bakım onarım çalışması nedeni ile trafiğe kapatılmıştır. Alternatif güzergahları kullanınız."
+1159057,Yolun Trafiğe Kapanması,2023-10-24 06:12:47,2023-10-24 20:40:00,41.020549,28.934857,Vatan Caddesi ve bağlantı yolları Cumhuriyet Bayramı genel provası nedeniyle trafiğe kapatılmıştır. Bölgede yoğun trafik yaşanmaktadır.
+1159117,Haber,2023-10-24 13:59:16,2023-10-24 14:59:00,41.02476434,28.9294275,Vatan Caddesi trafiğe açılmıştır.
+1159153,Haber,2023-10-24 16:53:48,2023-10-24 23:25:00,41.102197,28.996156,Ali Sami Yen Spor Kompleksi RAMS Park Stadyumunda gerçekleşen futbol müsabakası nedeniyle bölgede alınan önlemler kapsamında trafik yoğunlaş
+1159339,Haber,2023-10-25 15:27:08,2023-10-26 04:30:00,41.023968,28.964777,Bakım Onarım Çalışmaları nedeniyle 26.10.2023 Perşembe günü Atatürk (Unkapanı) Köprüsü 00:30 - 04:30 arası araç ve yaya trafiğine kapatılaca
+1159359,"Etkinlik (Geçit, koşu, miting vb.)",2023-10-25 17:15:25,2023-10-29 17:41:00,41.018006,28.938508,Pazar günü kutlanacak 29 Ekim Cumhuriyet Bayramı!
+1159405,Yolun Trafiğe Kapanması,2023-10-25 20:44:28,2023-10-25 22:59:00,41.031067,28.93587,"Edirnekapı-Rami Yönü, tüm şeritler trafiğe kapatılmıştır. Bölgede yoğun trafik yaşanmaktadır."
+1160456,Haber,2023-10-26 12:43:48,2023-10-26 23:30:00,40.98903432,29.03757358,Ülker Fenerbahçe Şükrü Saraçoğlu Stadyumunda gerçekleşecek olan futbol müsabakası sebebiyle bölgede alınan önlemler kapsamında trafik yoğunl
+1160489,Haber,2023-10-26 15:41:46,2023-10-29 23:59:00,41.046927,29.032987,29 EKİM PROGRAMLARI NEDENİYLE KÖPRÜLERDE GEÇİŞ DÜZENLEMESİ YAPILDI (Kapatılacak Yollar)
+1161725,Yolun Trafiğe Kapanması,2023-10-29 09:11:17,2023-10-29 22:00:00,40.97709609,29.0480899,Bağdat Caddesi Fener Yolu trafiğe kapalıdır.
+1161726,"Etkinlik (Geçit, koşu, miting vb.)",2023-10-29 09:25:30,2023-10-29 16:30:00,41.01633919,28.9856936,"Koşu nedeniyle, Unkapanı - Küçük Ayasofya arası trafiğe kapalıdır."
+1161798,Yolun Trafiğe Kapanması,2023-10-29 19:51:06,2023-10-29 20:17:00,41.034856,28.993076,"Sahil Yolu Fındıklı-Dolmabahçe Yönü, sağ şerit trafiğe kapatılmıştır. Bölgede yoğun trafik yaşanmaktadır."
+1161921,Yolun Trafiğe Kapanması,2023-10-30 16:02:06,2023-10-30 23:59:00,41.058099,28.974936,Beşiktaş Park Stadyumu'nda yapılacak olan müsabaka nedeniyle stadyum çevresi ve Dolmabahçe Tüneli çift yönlü olarak geçici süreliğine trafiğ
+1161922,Yolun Trafiğe Kapanması,2023-10-30 16:04:55,2023-10-30 23:32:00,41.039505,28.994443,Beşiktaş Tüpraş Stadyumunda yapılacak müsabaka nedeni ile stadyum çevresi trafiğe kapatılmıştır.
+1162009,Haber,2023-10-31 09:39:41,2023-11-05 15:00:00,41.045446,29.034491,İstanbul'da 5 Kasım Pazar günü yapılacak olan 45. İstanbul Maratonu nedeniyle trafiğe kapatılacak yollar için tıklayınız.
+1162154,Yolun Trafiğe Kapanması,2023-11-01 13:20:47,2023-11-02 03:25:00,41.024108,28.964955,Atatürk ve Yeni Galata Köprüleri bakım onarım çalışmalarından dolayı 02 Kasım 2023 Perşembe 02:30 - 03:30 saatleri arasında araç ve yaya tra
+1163349,Haber,2023-11-03 13:35:53,2023-11-03 23:00:00,41.10339,28.990201,RAMS Park Stadyumunda gerçekleşecek olan futbol müsabakası nedeniyle bölgede alınan önlemler kapsamında stadyum çevresindeki bazı yollar tra
+1164339,"Etkinlik (Geçit, koşu, miting vb.)",2023-11-03 15:27:45,2023-11-05 15:55:00,41.002524,28.98455,İstanbul'da 5 Kasım Pazar günü yapılacak olan 45. İstanbul Maratonu nedeniyle trafiğe kapatılacak yollar için tıklayınız.
+1167386,Haber,2023-11-04 14:19:27,2023-11-04 22:48:00,40.98903432,29.03757358,Ülker Fenerbahçe Şükrü Saraçoğlu Stadyumunda gerçekleşecek olan futbol müsabakası sebebiyle bölgede alınan önlemler kapsamında trafik yoğunl
+1167460,Yolun Trafiğe Kapanması,2023-11-05 07:09:38,2023-11-05 16:37:00,41.005889,28.997877,Avrasya Tüneli Avrupa-Anadolu yönü İstanbul Maratonu nedeniyle geçici süre trafiğe kapatılmıştır.
+1167463,Yolun Trafiğe Kapanması,2023-11-05 07:16:19,2023-11-05 16:44:00,41.05769855,29.01806351,15 Temmuz Şehitler Köprüsü çift yönlü 45. İstanbul Maratonu nedeniyle geçici süre trafiğe kapatılmıştır.
+1167498,Haber,2023-11-05 15:07:14,2023-11-05 15:36:00,41.045401,29.034543,15 Temmuz Şehitler Köprüsü trafiğe açılmıştır.
+1167499,Haber,2023-11-05 15:09:30,2023-11-05 15:45:00,41.005597,28.997671,İstanbul Maratonu nedeniyle geçici süre trafiğe kapatılan tüm güzergahlar trafiğe açılmıştır.
+1171674,Haber,2023-11-06 14:07:30,2023-12-14 04:10:00,41.024063,28.964938,ATATÜRK KÖPRÜSÜ BAKIM ONARIM ÇALIŞMASI
+1171675,Haber,2023-11-06 14:19:08,2023-11-07 05:46:00,41.023909,28.964625,Haber
+1173869,Haber,2023-11-08 15:15:43,2023-11-09 03:30:00,41.021546,28.968873,"Yeni Galata ve Atatürk(Unkapanı) Köprüleri, Bakım Onarım Çalışması nedeniyle 02:30-03:30 saatleri arasında araç ve yaya trafiğine kapatılaca"
+1175868,Haber,2023-11-09 15:12:33,2023-11-09 23:30:00,41.03746604,28.99504407,Beşiktaş Tüpraş Stadyumunda yapılacak müsabaka nedeni ile stadyum çevresi trafiğe kapatılmıştır.
+1175869,Yolun Trafiğe Kapanması,2023-11-09 15:29:39,2023-11-09 23:59:00,41.058667,28.975777,Beşiktaş Tüpraş Stadyumu'nda yapılacak olan müsabaka nedeniyle stadyum çevresi ve Dolmabahçe Tüneli çift yönlü olarak geçici süreliğine traf
+1178125,Yolun Trafiğe Kapanması,2023-11-12 11:49:14,2023-11-12 23:59:00,41.058667,28.975777,Beşiktaş Tüpraş Stadyumu'nda yapılacak olan müsabaka nedeniyle stadyum çevresi ve Dolmabahçe Tüneli çift yönlü olarak geçici süreliğine traf
+1179208,Yolun Trafiğe Kapanması,2023-11-13 15:32:10,2023-11-14 04:40:00,41.023812,28.96441,Yeni Galata ve Atatürk(Unkapanı) Köprüleri bakım onarım çalışması
+1186864,Haber,2023-11-26 14:15:33,2023-11-26 22:00:00,40.98903432,29.03757358,Ülker Fenerbahçe Şükrü Saraçoğlu Stadyumunda gerçekleşecek olan futbol müsabakası sebebiyle bölgede alınan önlemler kapsamında trafik yoğunl
+1187010,Haber,2023-11-27 16:18:01,2023-11-28 04:30:00,41.02161,28.968273,Bakım Onarım Çalışmaları nedeniyle 28.11.2023 Salı günü Atatürk (Unkapanı) Köprüsü 00:30 - 04:30 ve Yeni Galata Köprüsü 02:30 - 03:30 arası
+1187278,Yolun Trafiğe Kapanması,2023-11-29 12:51:46,2023-11-29 15:00:00,41.069475,28.98216,"Çağlayan Alt Geçidi, Şişli - Piyalepaşa Yönü, sol şerit olumsuz hava şartlarından dolayı trafiğe kapatılmıştır."
+1187279,Yolun Trafiğe Kapanması,2023-11-29 13:00:31,2023-11-29 15:00:00,41.069475,28.982252,"Çağlayan Alt Geçidi, Şişli - Piyalepaşa Yönü, tüm şeritler olumsuz hava şartlarından dolayı trafiğe kapatılmıştır."
+1188481,Yolun Trafiğe Kapanması,2023-11-30 15:37:41,2023-11-30 23:59:00,41.05825,28.976382,Beşiktaş Tüpraş Stadyumu'nda yapılacak olan müsabaka nedeniyle stadyum çevresi ve Dolmabahçe Tüneli çift yönlü olarak geçici süreliğine traf
+1190897,Haber,2023-12-04 14:57:05,2023-12-05 03:30:00,41.023712,28.964314,Yeni Galata ve Atatürk(Unkapanı) Köprüleri bakım onarım çalışması
+1194240,Haber,2023-12-08 18:37:58,2023-12-08 23:59:00,41.10242025,28.99783984,RAMS Park Stadyumunda gerçekleşen futbol müsabakası nedeniyle bölgede alınan önlemler kapsamında stadyum çevresindeki bazı yollar trafiğe ka
+1195302,Yolun Trafiğe Kapanması,2023-12-09 13:52:34,2023-12-09 23:59:00,41.05825,28.976382,Beşiktaş Tüpraş Stadyumu’nda yapılacak olan futbol müsabakası nedeniyle stadyum çevresi ve Dolmabahçe Tüneli çift yönlü olarak geçici süreli
+1195373,Yolun Trafiğe Kapanması,2023-12-10 10:34:02,2023-12-10 13:01:00,41.040501,28.986418,"Cumhuriyet Caddesi alt geçidi, Tarlabaşı - Mecidiyeköy Yönü, Dolmabahçe dönüş Şehitleri anma töreni nedeniyle trafiğe kapatılmıştır."
+1195552,Yolun Trafiğe Kapanması,2023-12-11 17:10:17,2023-12-12 04:35:00,41.024036,28.964932,Atatürk(Unkapanı) ve Yeni Galata Köprüleri bakım onarım çalışması
+1197697,Haber,2023-12-13 18:26:01,2023-12-14 04:30:00,41.024047,28.964866,ATATÜRK KÖPRÜSÜ BAKIM ONARIM ÇALIŞMASI
+1199786,Haber,2023-12-14 19:11:18,2023-12-14 23:40:00,40.98903432,29.03757358,Ülker Fenerbahçe Şükrü Saraçoğlu Stadyumunda gerçekleşen futbol müsabakası sebebiyle bölgede alınan önlemler kapsamında trafik yoğunlaşmakta
+1199818,Yolun Trafiğe Kapanması,2023-12-14 23:10:33,2023-12-15 05:00:00,41.006116,28.999411,Avrasya Tüneli bakım-onarım çalışması
+1202101,Haber,2023-12-18 15:45:47,2023-12-19 16:12:00,41.024433,28.965736,Yeni Galata ve Atatürk Köprüleri 19.12.2023 Salı günü UKOME kararı gereği 02:30-03:30 saatleri arasında araç ve yaya trafiğine kapatılarak d
+1202464,Haber,2023-12-20 18:35:23,2023-12-20 23:00:00,41.102178,28.995844,Ali Sami Yen Spor Kompleksi RAMS Park Stadyumunda gerçekleşen futbol müsabakası nedeniyle bölgede alınan önlemler kapsamında trafik yoğunlaş
+1203550,Yolun Trafiğe Kapanması,2023-12-21 16:09:03,2023-12-21 23:38:00,41.037976,28.994626,Beşiktaş Tüpraş Stadyumu'nda yapılacak olan müsabaka nedeniyle stadyum çevresi ve Dolmabahçe Tüneli çift yönlü olarak geçici süreliğine traf
+1203551,Yolun Trafiğe Kapanması,2023-12-21 16:09:10,2023-12-21 23:59:00,41.05825,28.976382,Beşiktaş Tüpraş Stadyumu’nda yapılacak olan futbol müsabakası nedeniyle stadyum çevresi ve Dolmabahçe Tüneli çift yönlü olarak geçici süreli
+1203599,Yolun Trafiğe Kapanması,2023-12-21 21:02:44,2024-01-21 23:35:00,41.058237,28.961591,Kağıthane Tüneli Piyalepaşa yönü yenileme çalışması
+1204837,Yolun Trafiğe Kapanması,2023-12-24 14:42:57,2023-12-24 23:12:00,40.988419,29.037531,Ülker Fenerbahçe Şükrü Saraçoğlu Stadyumunda
+1204945,Haber,2023-12-25 15:15:09,2023-12-26 04:00:00,41.023781,28.964341,Bakım Onarım Çalışmaları nedeniyle 26.12.2023 Salı günü Atatürk (Unkapanı) Köprüsü 00:30 - 04:30 ve Yeni Galata Köprüsü 02:30 - 03:30 arası
+1210397,"Etkinlik (Geçit, koşu, miting vb.)",2023-12-31 17:15:34,2024-01-01 17:17:00,41.01714861,28.97217061,İstanbul'da 1 Ocak Pazartesi Günü Yapılacak Yürüyüş Nedeniyle Araç Trafiğine Kapatılacak Yollar!
+1213593,Yolun Trafiğe Kapanması,2024-01-02 23:24:47,2024-01-03 02:00:00,41.042064,28.992917,"Dolmabahçe Tüneli Dolmabahçe-Bomonti Yönü, trafik kazası(hasarlı) nedeniyle trafiğe kapalıdır. Bölgede yoğun trafik yaşanmaktadır."
+1214618,Yolun Trafiğe Kapanması,2024-01-03 15:16:00,2024-01-04 04:40:00,41.024004,28.964974,04 Ocak Perşembe günü 00:30-04:30 saatleri arasında Atatürk ve Yeni Galata köprüsü bakım onarım çalışması!
+1219807,Haber,2024-01-07 18:42:30,2024-01-07 23:11:00,41.102028,28.992277,Ali Sami Yen Spor Kompleksi RAMS Park Stadyumunda gerçekleşen futbol müsabakası nedeniyle bölgede alınan önlemler kapsamında trafik yoğunlaş
+1223093,Haber,2024-01-10 18:48:06,2024-01-10 23:23:30,40.98903432,29.03757358,Ülker Fenerbahçe Şükrü Saraçoğlu Stadyumunda gerçekleşen futbol müsabakası sebebiyle bölgede alınan önlemler kapsamında trafik yoğunlaşmakta
+1227287,Yolun Trafiğe Kapanması,2024-01-13 18:05:48,2024-01-13 21:00:00,41.03746604,28.99504407,Beşiktaş Tüpraş Stadyumu'nda yapılacak olan müsabaka nedeniyle Dolmabahçe-Maçka çıkışı (Kadırgalar Caddesi) geçici süreliğine trafiğe kapatı
+1227503,Yolun Trafiğe Kapanması,2024-01-15 15:16:29,2024-01-16 04:44:00,41.023971,28.965017,16 Ocak Salı günü 00:30-04:30 saatleri arasında Atatürk köprüsü(Unkapanı)
+1227552,Yolun Trafiğe Kapanması,2024-01-16 00:26:30,2024-01-16 05:54:00,41.069451,29.019084,Zorlu Alt Geçidi bakım onarım çalışması nedeni ile trafiğe kapatılmıştır.
+1228762,Haber,2024-01-17 17:19:13,2024-01-17 23:48:00,40.98903432,29.03757358,Ülker Fenerbahçe Şükrü Saraçoğlu Stadyumunda gerçekleşecen futbol müsabakası sebebiyle bölgede alınan önlemler kapsamında trafik yoğunlaşmak
+1229168,Yolun Trafiğe Kapanması,2024-01-21 09:11:52,2024-01-21 11:38:00,41.040501,28.986418,"Taksim Alt Geçidi, Tarlabaşı-Mecidiyeköy istikameti Dolmabahçe dönüşünde meydana gelen kaza nedeni ile Dolmabahçe dönüşü geçici süreliğine t"
+1229183,Haber,2024-01-21 13:28:25,2024-01-21 18:57:00,40.98903432,29.03757358,Fenerbahçe Şükrü Saraçoğlu Stadyumunda gerçekleşen futbol müsabakası sebebiyle bölgede alınan önlemler kapsamında trafik yoğunlaşmaktadır.
+1231686,Haber,2024-01-25 19:10:26,2024-01-25 23:39:00,41.102206,28.996225,Ali Sami Yen Spor Kompleksi RAMS Park Stadyumunda gerçekleşen futbol müsabakası nedeniyle bölgede alınan önlemler kapsamında trafik yoğunlaş
+1233131,Yolun Trafiğe Kapanması,2024-01-29 11:43:13,2024-01-29 14:10:00,41.079306,28.97462,Cendere Caddesi-Kağıthane Ayazağa yönü geçici süreliğine trafiğe kapatılmıştır. Bölgede yoğun trafik yaşanmaktadır. Alternatif güzergahları
+1233202,Haber,2024-01-29 18:38:01,2024-01-29 23:07:00,41.102137,28.996928,Ali Sami Yen Spor Kompleksi RAMS Park Stadyumunda gerçekleşen futbol müsabakası nedeniyle bölgede alınan önlemler kapsamında trafik yoğunlaş
+1233220,Haber,2024-01-29 22:42:12,2024-01-30 03:30:00,41.01863,28.972358,Bakım-Onarım Çalışması
+1234396,Yolun Trafiğe Kapanması,2024-01-31 01:19:45,2024-01-31 06:45:00,41.069601,29.018966,"Zorlu Alt Geçidi Etiler - Levazım yönü, Bakım-Onarım çalışması neden ile trafiğe kapatılmıştır. Alternatif güzergahları kullanınız."
+1234397,Yolun Trafiğe Kapanması,2024-01-31 07:06:47,2024-01-31 12:34:00,41.046266,29.020544,Beşiktaş-Ortaköy Yönü Çırağan Caddesi trafiğe açılmıştır.
+1235686,Yolun Trafiğe Kapanması,2024-02-02 14:20:01,2024-02-03 04:45:00,41.024172,28.96501,03 Şubat Cumartesi günü 00:30-04:30 saatleri arasında Atatürk köprüsü(Unkapanı) bakım onarım çalışması nedeni ile araç ve yaya trafiğine kap
+1236253,Haber,2024-02-07 15:13:54,2024-02-09 05:31:00,41.005769,28.99909,Avrasya Tüneli kapama Haberi (8.02.2024 ve 9.02.2024 tarihlerinde 00:30 - 05:30 saatleri arasında işletme kalite standartları kapsamında ger
+1236330,Yolun Trafiğe Kapanması,2024-02-08 01:31:16,2024-02-08 05:38:00,41.005726,28.998068,"Avrasya Tüneli Anadolu - Avrupa, sağ şerit trafiğe kapatılmıştır. Bölgede yoğun trafik yaşanmaktadır."
+1236682,Yolun Trafiğe Kapanması,2024-02-10 16:56:11,2024-02-10 22:23:00,41.102436,28.996295,Rams Park Stadyumunda gerçekleşen futbol müsabakası nedeniyle bölgede alınan önlemler kapsamında stat çevresinde trafik yoğunlaşmaktadır.
+1237091,Yolun Trafiğe Kapanması,2024-02-13 23:58:29,2024-02-14 05:30:00,41.05825,28.976382,"Bomonti -Dolmabahçe Tüneli, Bomonti - Dolmabahçe yönü Bakım onarım çalışması nedeni ile trafiğe kapatılmıştır. Bölgede yoğun trafik devam et"
+1237134,Yolun Trafiğe Kapanması,2024-02-14 13:03:37,2024-02-15 04:45:00,41.02507197,28.96733478,Atatürk ve Yeni Galata köprüsü bakım onarım çalışması
+1237345,Haber,2024-02-15 17:41:59,2024-02-15 23:56:13,41.102162,28.996112,Ali Sami Yen Spor Kompleksi RAMS Park Stadyumunda gerçekleşen futbol müsabakası nedeniyle bölgede alınan önlemler kapsamında trafik yoğunlaş
+1237618,Yolun Trafiğe Kapanması,2024-02-18 00:00:46,2024-02-18 05:40:00,41.042137,28.992949,"Bomonti -Dolmabahçe Tüneli, Dolmabahçe - Bomonti yönü Bakım onarım çalışması nedeni ile trafiğe kapatılmıştır. Bölgede yoğun trafik devam et"
+1237619,Yolun Trafiğe Kapanması,2024-02-18 00:06:05,2024-02-26 05:50:00,41.054468,28.969538,"Çamlıca Tüneli Libadiye - Çamlıca yönü, bakım - onarım çalışması nedeni ile trafiğe kapatılmıştır. Alternatif güzergahları kullanınız."
+1237785,Yolun Trafiğe Kapanması,2024-02-19 17:58:40,2024-02-19 00:00:00,41.05825,28.976382,"Bomonti Tünel-Dolmabahçe Yönü, trafiğe kapatılmıştır."
+1237786,Yolun Trafiğe Kapanması,2024-02-19 18:03:44,2024-02-19 00:00:00,41.05825,28.976382,"Dolmabahçe Tünel - Dolmabahçe Yönü, trafiğe kapatılmıştır."
+1237787,Yolun Trafiğe Kapanması,2024-02-19 18:08:35,2024-02-19 00:00:00,41.05825,28.976382,"Dolmabahçe Tünel - Dolmabahçe Yönü, sağ şerit trafiğe kapatılmıştır."
+1237788,Yolun Trafiğe Kapanması,2024-02-19 18:10:56,2024-02-19 00:00:00,41.05825,28.976382,"Bomonti Tünel-Dolmabahçe Yönü, sağ şerit trafiğe kapatılmıştır. Bölgede yoğun trafik yaşanmaktadır."
+1237976,Yolun Trafiğe Kapanması,2024-02-21 01:12:17,2024-02-21 06:00:00,41.03947,28.954872,"Kasımpaşa Tüneli Hasköy - Kasımpaşa Yönü, Bakım - Onarım çalışması."
+1238109,Yolun Trafiğe Kapanması,2024-02-21 23:25:19,2024-02-22 05:55:00,41.038588,28.962354,"Kasımpaşa Tüneli Hasköy-Kasımpaşa yönü, Bakım-Onarım çalışması nedeni ile trafiğe kapatılmıştır. Alternatif güzergahları kullanınız."
+1238112,Yolun Trafiğe Kapanması,2024-02-21 23:55:18,2024-02-22 04:30:00,41.023974,28.964711,Galata Köprüsünde bakım onarım çalısmalarından dolayı köprü 22.02.2024 perşembe 01:30'dan 04:30'a kadar araç ve yaya trafiğine kapatılacaktı
+1239386,Haber,2024-02-24 17:25:14,2024-02-24 22:25:34,40.989158,29.037639,Ülker Fenerbahçe Şükrü Saraçoğlu Stadyumunda gerçekleşecek futbol müsabakası sebebiyle bölgede alınan önlemler kapsamında trafik yoğunlaşmak
+1240055,Yolun Trafiğe Kapanması,2024-02-29 23:33:59,2024-03-01 05:50:00,41.03947,28.954872,"Kasımpaşa Tüneli Hasköy -Kasımpaşa yönü, Bakım-Onarım çalışması nedeni ile trafiğe kapatılmıştır. Alternatif güzergahları kullanınız."
+1240110,Yolun Trafiğe Kapanması,2024-03-01 13:06:24,2024-03-02 04:30:00,41.024528,28.965749,Atatürk köprüsü bakım onarım çalışması
+1240191,Yolun Trafiğe Kapanması,2024-03-01 23:13:05,2024-03-02 05:50:00,41.03947,28.954872,"Kasımpaşa Hasköy Tüneli, Bakım onarım çalışması nedeni ile trafiğe kapalıdır. Alternatif güzergahları kullanınız."
+1241304,Yolun Trafiğe Kapanması,2024-03-03 14:13:00,2024-03-03 23:59:00,41.040356,28.994917,Beşiktaş Tüpraş Stadyumu’nda yapılacak olan futbol müsabakası nedeniyle stadyum çevresi ve Dolmabahçe Tüneli çift yönlü trafiğe kapatılmıştı
+1241344,Yolun Trafiğe Kapanması,2024-03-03 21:38:26,2024-03-03 23:30:00,41.05825,28.976382,"Beşiktaş Tüpraş Stadyumu’nda yapılacak olan futbol müsabakası nedeniyle stadyum çevresi ve Dolmabahçe Tüneli, Bomonti-Dolmabahçe yönü trafiğ"
+1241437,Yolun Trafiğe Kapanması,2024-03-04 14:26:30,2024-03-05 04:00:00,41.02507197,28.96733478,ATATÜRK KÖPRÜSÜ ÇALIŞMA
+1241490,Yolun Trafiğe Kapanması,2024-03-04 23:08:23,2024-03-05 05:50:00,41.03947,28.954872,"Kasımpaşa Hasköy Tüneli, Bakım onarım çalışması nedeni ile trafiğe kapalıdır. Alternatif güzergahları kullanınız."
+1241688,Yolun Trafiğe Kapanması,2024-03-06 11:20:52,2024-03-07 03:44:00,41.024004,28.96506,ATATÜRK KÖPRÜSÜ ÇALIŞMA
+1242024,Yolun Trafiğe Kapanması,2024-03-08 16:05:35,2024-03-08 21:34:00,41.03753131,28.986322,Taksim meydanı trafiğe kapatılmıştır.
+1242056,Haber,2024-03-08 18:40:31,2024-03-08 23:07:00,41.102133,28.993226,Ali Sami Yen Spor Kompleksi RAMS Park Stadyumunda gerçekleşen futbol müsabakası nedeniyle bölgede alınan önlemler kapsamında trafik yoğunlaş
+1242108,Yolun Trafiğe Kapanması,2024-03-08 22:52:40,2024-03-09 05:59:00,41.03947,28.954872,Kasımpaşa Hasköy Tüneli Bakım onarım çalışması nedeni ile trafiğe kapalıdır. Alternatif güzergahları kullanınız.
+1242221,Yolun Trafiğe Kapanması,2024-03-09 22:54:31,2024-03-10 06:30:00,41.031946,28.96409,"Kasımpaşa Tüneli, yapılacak olan Bakım-Onarım Çalışması nedeni ile çift yönlü tüm şeritler trafiğe kapalıdır."
+1242272,Haber,2024-03-10 15:41:51,2024-03-10 23:00:00,40.987973,29.037531,Ülker Fenerbahçe Şükrü Saraçoğlu Stadyumunda gerçekleşen futbol müsabakası sebebiyle bölgede alınan önlemler kapsamında trafik yoğunlaşmakta
+1242466,Yolun Trafiğe Kapanması,2024-03-12 00:38:35,2024-03-12 04:06:00,41.022686,28.962232,"Atatürk (Unkapanı) Köprüsü, bakım-onarım çalışması nedeniyle araç ve yaya trafiğine kapalıdır."
+1242597,Yolun Trafiğe Kapanması,2024-03-12 23:09:52,2024-03-13 06:00:00,41.03947,28.954872,"Kasımpaşa Tüneli Hasköy - Kasımpaşa yönü, Bakım onarım çalışması nedeni ile trafiğe kapatılmıştır. Alternatif güzergahları kullanınız."
+1243091,Yolun Trafiğe Kapanması,2024-03-16 23:07:37,2024-03-17 05:59:00,41.03947,28.954872,"Kasımpaşa tüneli, bakım-onarım çalışması nedeni ile trafiğe kapatılmıştır. Alternatif güzergahları kullanınız."
+1243105,Yolun Trafiğe Kapanması,2024-03-17 00:23:04,2024-03-17 06:00:00,41.042516,28.99139,"Dolmabahçe Tüneli Dolmabahçe - Bomonti yönü, bakım onarım çalışması nedeni ile trafiğe kapatılmıştır. Alternatif güzergahları kullanınız."
+1243235,Haber,2024-03-18 16:56:27,2024-03-19 04:30:00,41.024215,28.965158,ATATÜRK KÖPRÜSÜ BAKIM ÇALIŞMASI
+1243555,Yolun Trafiğe Kapanması,2024-03-20 23:58:22,2024-03-21 06:00:00,41.05825,28.976382,"Bomonti -Dolmabahçe Tüneli Bomonti - Dolmabahçe yönü, Bakım onarım çalışması nedeni ile trafiğe kapatılmıştır. Alternatif güzergahları kulla"
+1245134,Yolun Trafiğe Kapanması,2024-03-26 03:20:48,2024-03-26 04:48:00,41.044259,28.990756,"Harbiye alt geçidi Taşkışla - Nişantaşı yönü, bakım-onarım çalışması nedeni ile trafiğe kapatılmıştır. Alternatif güzergahları kullanınız."
+1249120,Haber,2024-04-02 21:59:00,2024-04-02 23:14:00,41.10242025,28.99783984,RAMS Park Stadyumunda gerçekleşen futbol müsabakası nedeniyle bölgede alınan önlemler kapsamında stadyum çevresindeki bazı yollar trafiğe ka
+1249212,Haber,2024-04-03 15:49:05,2024-04-04 04:35:00,41.023818,28.964361,Bakım Onarım Çalışmaları nedeniyle 04.04.2024 Perşembe günü Atatürk (Unkapanı) Köprüsü 00:30 - 04:30 arası araç ve yaya trafiğine kapatılaca
+1249225,Haber,2024-04-03 17:05:31,2024-04-03 23:34:00,40.98903432,29.03757358,Ülker Fenerbahçe Şükrü Saraçoğlu Stadyumunda gerçekleşen futbol müsabakası sebebiyle bölgede alınan önlemler kapsamında trafik yoğunlaşmakta
+1249379,Haber,2024-04-04 13:37:28,2024-04-05 03:45:00,41.024062,28.964842,ATATÜRK KÖPRÜSÜ ÇALIŞMA
+1250983,Haber,2024-04-12 16:08:56,2024-04-15 05:10:00,41.063467,29.015443,BAYRAM TRAFİĞİ DÖNÜŞ TEDBİRLERİ
+1251228,Haber,2024-04-13 17:30:09,2024-04-13 21:00:00,41.052349,28.981493,Beşiktaş Tüpraş Stadyumu’nda oynanan futbol müsabakası nedeniyle Dolmabahçe Tüneli ve Stadyum Çevresinde kontrollü geçiş sağlanmaktadır.
+1251923,Haber,2024-04-17 15:07:45,2024-04-18 03:30:00,41.024196,28.965167,Yeni Galata ve Atatürk Köprüleri 18.04.2024 Perşembe günü UKOME kararı gereği 02:30-03:30 saatleri arasında araç ve yaya trafiğine kapatılmı
+1252127,Haber,2024-04-18 18:18:44,2024-05-12 15:46:15,40.98903432,29.03757358,Ülker Fenerbahçe Şükrü Saraçoğlu Stadyumunda gerçekleşen futbol müsabakası sebebiyle bölgede alınan önlemler kapsamında trafik yoğunlaşmakta
+1252720,Yolun Trafiğe Kapanması,2024-04-23 10:18:48,2024-04-23 18:00:00,41.026275,28.939702,Edirnekapı - Saraçhane arası geçici süreliğine trafiğe kapatılmıştır. Bölgede yoğun trafik yaşanmaktadır.
+1252932,Haber,2024-04-24 15:19:09,2024-04-25 04:30:00,41.024149,28.965057,ATATÜRK KÖPRÜSÜ ÇALIŞMA
+1253097,Haber,2024-04-25 14:51:48,2024-04-28 17:16:00,41.002554,28.980603,İstanbul Yarı Maratonu Nedeniyle Trafiğe Kapatılacak Yollar!
+1253167,Yolun Trafiğe Kapanması,2024-04-25 23:10:35,2024-04-26 06:00:00,41.038949,28.959902,"Kasımpaşa Hasköy Tüneli, Hasköy - Kasımpaşa Yönü, Bakım-Onarım Çalışması nedeni ile trafiğe kapalıdır. Alternatif güzergahları kullanınız."
+1253170,Yolun Trafiğe Kapanması,2024-04-25 23:27:07,2024-04-26 06:00:00,41.038251,28.961563,"Kasımpaşa Hasköy Tüneli, Kasımpaşa - Hasköy Yönü, Çalışma nedeniyle trafiğe kapatılmıştır. Alternatif güzergahları tercih ediniz."
+1253206,Haber,2024-04-26 09:42:47,2024-04-26 10:06:00,41.044527,29.03523,28 NİSAN 2024 PAZAR GÜNÜ DÜZENLENECEK OLAN TÜRKİYE İŞ BANKASI 19. İSTANBUL YARI MARATONU İÇİN TRAFİĞE KAPATILACAK YOLLAR
+1253282,Haber,2024-04-26 18:43:45,2024-04-28 23:50:00,41.043372,29.036412,28 Nisan 2024 Pazar Günü yapılacak 59. Cumhurbaşkanlığı Türkiye Bisiklet Turu nedeniyle trafiğe kapatılacak yollar için tıklayınız
+1253412,Haber,2024-04-27 15:08:10,2024-04-27 22:29:08,40.98903432,29.03757358,Ülker Fenerbahçe Şükrü Saraçoğlu Stadyumunda gerçekleşecek futbol müsabakası sebebiyle bölgede alınan önlemler kapsamında trafik yoğunlaşmak
+1254727,Haber,2024-04-29 15:05:35,2024-04-30 06:00:00,41.059157,28.959457,"Kağıthane Tüneli, Kağıthane - Piyalepaşa Yönü, Bakım-Onarım Çalışması nedeni ile 00:00 - 05:00 saatleri arasında tüm şeritler trafiğe kapalı"
+1254729,Haber,2024-04-29 15:09:31,2024-04-30 03:30:00,41.021222,28.967672,Atatürk(Unkapanı) ve Yeni Galata Köprüleri bakım onarım çalışması
+1255782,Haber,2024-04-30 14:06:24,2024-05-01 17:32:00,41.037208,28.986365,1 Mayıs Emek ve Dayanışma Günü
+1255783,Haber,2024-04-30 14:18:26,2024-05-01 19:55:29,41.056743,28.986876,1 Mayıs Emek ve Dayanışma Günü
+1255784,Haber,2024-04-30 14:21:02,2024-05-01 23:05:00,41.034439,28.974264,1 Mayıs Emek ve Dayanışma Günü
+1257169,Yolun Trafiğe Kapanması,2024-05-03 13:49:38,2024-05-03 14:59:00,41.03874881,28.94457703,"Sahil Yolu Balat-Eminönü Yönü, trafiğe açılmıştır."
+1257198,Haber,2024-05-03 16:34:01,2024-05-03 22:01:00,41.039172,28.996016,Beşiktaş Tüpraş Stadyumunda saat 20:00'da gerçekleşecek olan spor müsakabası Sebebiyle Emniyet tarafından alınan önlemler kapsamında bölgede
+1257297,Yolun Trafiğe Kapanması,2024-05-03 23:29:01,2024-05-04 06:00:00,41.05825,28.976382,"Dolmabahçe Tüneli, Bomonti - Dolmabahçe yönü, Bakım onarım çalışması nedeni ile trafiğe kapatılmıştır. Alternatif güzergahları kullanınız."
+1258467,Haber,2024-05-05 16:41:38,2024-05-05 22:10:41,41.102075,28.992614,RAMS Park Stadyumunda gerçekleşen futbol müsabakası nedeniyle bölgede alınan önlemler kapsamında stadyum çevresindeki bazı yollar trafiğe ka
+1258601,Haber,2024-05-06 14:11:53,2024-05-07 04:45:00,41.023939,28.964631,ATATÜRK KÖPRÜSÜ BAKIM ONARIM ÇALIŞMASI
+1258660,Yolun Trafiğe Kapanması,2024-05-06 22:05:38,2024-05-07 06:00:00,41.058667,28.975777,"Dolmabahçe Tüneli, Bomonti - Dolmabahçe yönü, Bakım-Onarım Çalışması."
+1258787,Haber,2024-05-07 18:46:44,2024-05-07 19:30:00,41.058335,28.975175,Beşiktaş Tüpraş Stadyumu’nda oynanacak futbol müsabakası nedeniyle Dolmabahçe Tüneli ve Stadyum Çevresinde kontrollü geçiş sağlanmaktadır.
+1258818,Yolun Trafiğe Kapanması,2024-05-07 23:34:20,2024-05-08 06:00:00,41.03947,28.954872,"Kasımpaşa Tüneli, Hasköy - Kasımpaşa yönü, Trafik Şube Müdürlüğü Ekipleri tarafından yapılacak olan yol çizgi çalışması nedeni ile trafiğe k"
+1259199,"Etkinlik (Geçit, koşu, miting vb.)",2024-05-10 16:19:53,2024-05-12 12:00:00,41.02525,29.008892,12 Mayıs Pazar günü gerçekleştirilecek koşu nedeniyle Üsküdar'da 07.15 -11.30 saatleri arasında bazı yollar trafiğe kapatılacak.
+1260455,Haber,2024-05-12 15:19:56,2024-05-12 22:10:00,40.988257,29.037874,Ülker Fenerbahçe Şükrü Saraçoğlu Stadyumunda gerçekleşek futbol müsabakası sebebiyle bölgede alınan önlemler kapsamında trafik yoğunlaşmakta
+1260636,Haber,2024-05-13 13:50:49,2024-05-14 05:12:00,41.023399,28.963514,Atatürk(Unkapanı) ve Yeni Galata Köprüleri bakım onarım çalışması
+1260914,Haber,2024-05-15 13:01:04,2024-05-16 04:32:00,41.023873,28.964475,ATATÜRK KÖPRÜSÜ BAKIM ONARIM ÇALIŞMASI
+1260994,Yolun Trafiğe Kapanması,2024-05-15 23:37:28,2024-05-16 06:00:00,41.05481,28.968506,"Kağıthane Tüneli, Piyalepaşa - Kağıthane yönü, Bakım çalışması nedeniyle trafiğe kapatılmıştır. Alternatif güzergahları kullanınız."
+1261109,Yolun Trafiğe Kapanması,2024-05-16 23:41:34,2024-05-17 03:00:00,41.107777,29.012725,"Ayazağa Alt Geçidi, Ayazağa - Maslak yönü, Bakım çalışması nedeniyle trafiğe kapatılmıştır."
+1262242,"Etkinlik (Geçit, koşu, miting vb.)",2024-05-18 10:20:46,2024-05-18 18:00:00,41.014647,28.954434,"Etkinlik (Geçit, koşu, miting vb.)"
+1262514,Haber,2024-05-20 15:56:57,2024-05-21 04:30:00,41.023172,28.963133,ATATÜRK KÖPRÜSÜ BAKIM-ONARIM ÇALIŞMASI
+1262752,Haber,2024-05-22 11:09:10,2024-05-23 03:30:00,41.023937,28.964593,Atatürk(Unkapanı) ve Yeni Galata Köprüleri bakım onarım çalışması
+1263905,Yolun Trafiğe Kapanması,2024-05-23 23:01:08,2024-05-25 06:00:00,41.106135,29.013824,"Ayazağa Alt Geçidi, Beşiktaş - Maslak yönü, sol şerit trafiğe kapatılmıştır."
+1264256,Yolun Trafiğe Kapanması,2024-05-26 06:42:30,2024-05-26 14:30:00,40.974896,29.053257,"Kızıltoprak-Caddebostan Yönü, sağ şerit trafiğe kapatılmıştır. Bölgede yoğun trafik yaşanmaktadır."
+1264301,Haber,2024-05-26 15:57:08,2024-07-18 22:26:00,40.988706,29.037501,Ülker Fenerbahçe Şükrü Saraçoğlu Stadyumunda gerçekleşen futbol müsabakası sebebiyle bölgede alınan önlemler kapsamında trafik yoğunlaşmakta
+1264326,Yolun Trafiğe Kapanması,2024-05-26 20:15:50,2024-05-26 20:44:00,41.00482,29.015605,"Avrasya Tüneli Anadolu - Avrupa, trafiğe açılmıştır. Bölgede yoğun trafik devam etmektedir."
+1264441,Haber,2024-05-27 16:43:16,2024-05-28 04:30:00,41.023375,28.963391,Atatürk(Unkapanı) ve Yeni Galata Köprüleri Bakım-Onarım Çalışması
+1264485,Yolun Trafiğe Kapanması,2024-05-27 21:48:46,2024-05-27 23:59:00,41.073437,29.015857,"Büyükdere Caddesi Levent-Gültepe Yönü, tüm şeritler trafiğe kapatılmıştır. Bölgede yoğun trafik yaşanmaktadır."
+1264490,Yolun Trafiğe Kapanması,2024-05-28 00:05:02,2024-05-28 05:33:00,41.042334,28.991318,"Dolmabahçe Tüneli, Dolmabahçe - Bomonti yönü, Bakım Çalışması nedeniyle trafiğe kapatılmıştır. Alternatif güzergahları tercih ediniz."
+1264491,Yolun Trafiğe Kapanması,2024-05-28 00:25:09,2024-05-28 05:53:00,41.038752,28.993561,"Dolmabahçe Tüneli, Bomonti - Dolmabahçe yönü, Dolmabahçe inişi (Gazhane Cad.) Bakım Çalışması nedeniyle trafiğe kapatılmıştır."
+1264492,Yolun Trafiğe Kapanması,2024-05-28 00:25:34,2024-05-28 06:00:00,41.063165,28.954808,"Kağıthane Tüneli, Kağıthane - Piyalepaşa yönü, Bakım Çalışması nedeniyle trafiğe kapatılmıştır. Alternatif güzergahları tercih ediniz."
+1264494,Yolun Trafiğe Kapanması,2024-05-28 00:46:06,2024-05-28 05:30:00,41.004427,28.992045,Avrasya Tüneli çift yönlü olarak trafiğe kapatılmıştır.
+1268836,Yolun Trafiğe Kapanması,2024-05-31 23:57:40,2024-06-01 06:00:00,41.06328,28.954679,"Kağıthane Tüneli, Kağıthane - Piyalepaşa yönü, Bakım onarım çalışması nedeni ile trafiğe kapatılmıştır. Alternatif güzergahları kullanınız."
+1269820,Yolun Trafiğe Kapanması,2024-06-01 00:21:30,2024-06-01 06:00:00,41.05825,28.976382,"Dolmabahçe Tüneli, Bomonti - Dolmabahçe yönü, Bakım onarım çalışması nedeni ile trafiğe kapatılmıştır. Alternatif güzergahları kullanınız."
+1271134,Haber,2024-06-03 14:57:52,2024-06-04 03:37:00,41.02507197,28.96733478,ATATÜRK KÖPRÜSÜ
+1271478,Yolun Trafiğe Kapanması,2024-06-04 23:58:35,2024-06-05 06:25:00,41.054392,28.96949,"Kağıthane Tüneli, Piyalepaşa - Kağıthane yönü, Bakım çalışması nedeniyle trafiğe kapatılmıştır. Alternatif güzergahları tercih ediniz."
+1274725,Yolun Trafiğe Kapanması,2024-06-09 00:15:19,2024-06-09 06:00:00,41.05825,28.976382,"Dolmabahçe Tüneli, Bomonti - Dolmabahçe yönü, Bakım onarım çalışması nedeni ile trafiğe kapatılmıştır. Alternatif güzergahları kullanınız."
+1274863,Haber,2024-06-10 07:50:38,2024-06-11 04:30:00,41.025068,28.966991,Atatürk(Unkapanı) ve Yeni Galata Köprüleri Bakım-Onarım Çalışması
+1278307,Haber,2024-06-13 14:49:46,2024-06-14 03:30:00,41.024133,28.964974,Atatürk(Unkapanı) ve Yeni Galata Köprüleri bakım onarım çalışması
+1278432,Yolun Trafiğe Kapanması,2024-06-13 23:14:50,2024-06-14 06:00:00,41.064939,29.012351,"Balmumcu Alt Geçidi, Zincirlikuyu - Beşiktaş yönü, Bakım Çalışması nedeni ile tüm şeritler trafiğe kapatılmıştır."
+1278433,Yolun Trafiğe Kapanması,2024-06-13 23:16:08,2024-06-14 06:00:00,41.069601,29.018966,"Levazım Alt Geçidi, Etiler - Levazım yönü, Bakım Çalışması nedeni ile trafiğe kapatılmıştır."
+1282256,Diğer,2024-06-23 22:48:51,2024-06-24 00:02:46,41.034827,28.931567,"D100 Edirnekapı -Topkapı Yönü, sağ şerit araç arızası nedeni ile 1 şerit trafiğe kapalı. Bölgedeki trafik yoğunlaşmaktadır."
+1282367,Haber,2024-06-24 14:47:28,2024-06-25 03:45:00,41.024133,28.96506,Atatürk(Unkapanı) ve Yeni Galata Köprüleri bakım onarım çalışması
+1282476,Yolun Trafiğe Kapanması,2024-06-24 23:43:35,2024-06-25 06:11:00,41.067147,29.018546,"Levazım Alt Geçidi, Etiler - Levazım yönü, tüm şeritler bakım çalışması nedeniyle trafiğe kapatılmıştır."
+1283630,Haber,2024-07-01 14:09:42,2024-07-02 04:30:00,41.024004,28.96476,Atatürk(Unkapanı) Köprüsü Bakım-Onarım Çalışması
+1283632,Haber,2024-07-01 14:15:55,2024-07-02 03:30:00,41.020322,28.973329,Yeni Galata Köprüsü Bakım-Onarım Çalışması
+1283787,Haber,2024-07-02 15:40:11,2024-07-10 23:58:00,41.043736,28.941978,"İBB, Haliç Köprüsü Metrobüs yolunda asfalt yenileme çalışması yapacak."
+1284332,Haber,2024-07-06 01:08:01,2024-07-06 10:34:00,41.03739832,28.93633422,Haber
+1284603,Haber,2024-07-08 10:40:24,2024-07-09 04:30:00,41.023957,28.964856,ATATÜRK KÖPRÜSÜ ÇALIŞMA
+1284904,Haber,2024-07-10 12:32:25,2024-07-11 05:00:00,41.024006,28.964925,ATATÜRK KÖPRÜSÜ ÇALIŞMASI
+1285622,Haber,2024-07-15 15:10:43,2024-07-16 04:30:00,41.024825,28.966541,Atatürk(Unkapanı) ve Yeni Galata Köprüleri Bakım-Onarım Çalışması Saat 01:30-04:30 saatleri arasında Yeni Galata ve 02:30-03:30 saatleri ara
+1285934,Yolun Trafiğe Kapanması,2024-07-17 16:01:03,2024-07-18 04:40:00,41.023971,28.964889,Atatürk Köprüsünde yapılacak bakım onarım çalışması
+1286165,Haber,2024-07-18 18:19:03,2024-07-18 23:47:00,40.988836,29.03738,Ülker Fenerbahçe Şükrü Saraçoğlu Stadyumunda gerçekleşen futbol müsabakası sebebiyle bölgede alınan önlemler kapsamında trafik yoğunlaşmakta
+1286201,Yolun Trafiğe Kapanması,2024-07-18 23:44:30,2024-07-19 06:13:00,41.069601,29.018966,"Levazım Alt Geçidi, Etiler - Levazım yönü, sağ şerit trafiğe kapatılmıştır. Alternatif güzergahları kullanınız."
+1286336,Yolun Trafiğe Kapanması,2024-07-19 23:36:15,2024-07-20 06:04:00,41.069601,29.018966,"Levazım Alt Geçidi, Etiler - Levazım yönü trafiğe kapatılmıştır. Alternatif güzergahları kullanınız."
+1286613,Haber,2024-07-22 09:46:35,2024-07-23 03:45:00,41.02414,28.964948,Atatürk(Unkapanı) ve Yeni Galata Köprüleri Bakım-Onarım Çalışması
+1286715,Yolun Trafiğe Kapanması,2024-07-22 23:30:20,2024-07-22 06:00:00,41.069601,29.018966,"Levazım Alt Geçidi, Etiler - Levazım yönü, Bakım - Onarım çalışması nedeni ile trafiğe kapatılmıştır."
+1286719,Yolun Trafiğe Kapanması,2024-07-22 23:54:32,2024-07-23 06:00:00,41.069601,29.018966,"Levazım Alt Geçidi, Etiler - Levazım yönü, trafiğe kapatılmıştır."
+1291532,Haber,2024-07-29 22:45:51,2024-07-30 03:40:00,41.024309,28.965416,Atatürk(Unkapanı) Köprüsü ve Yeni Galata Köprüleri 30 Temmuz 2024 Salı günü saat 02.30 ile 03.30 saatleri arasında deniz trafiğine açılacakt
+1291634,Haber,2024-07-30 17:58:30,2024-07-30 23:23:00,40.988426,29.037665,Kadıköy Ülker Fenerbahçe Şükrü Saracoğlu Stadyumu'nda
+1291735,Haber,2024-07-31 14:37:14,2024-08-01 04:00:00,41.024165,28.965146,ATATÜRK ve GALATA KÖPRÜLERİNDEKİ BAKIM ONARIM ÇALIŞMASI
+1291796,Yolun Trafiğe Kapanması,2024-07-31 21:30:17,2024-07-31 23:23:49,41.013819,28.955985,Saraçhane Vezneciler-Edirnekapı Yönü miting nedeniyle Tüm Şeritler Çift Yönlü trafiğe kapatılmıştır. Bölgede yoğun trafik yaşanmaktadır.
+1295796,Yolun Trafiğe Kapanması,2024-08-01 23:37:34,2024-08-02 05:00:00,41.069601,29.018966,"Levazım Alt Geçidi, Etiler - Levazım yönü, Bakım çalışması nedeniyle trafiğe kapatılmıştır. Alternatif güzergahları kullanınız."
+1296091,Yolun Trafiğe Kapanması,2024-08-03 23:51:07,2024-08-04 05:40:00,41.06923,28.982568,"Çağlayan Alt Geçidi, Şişli - Piyalepaşa yönü, Bakım - Onarım çalışması nedeni ile trafiğe kapatılmıştır. Alternatif güzergahları kullanınız."
+1299521,Yolun Trafiğe Kapanması,2024-08-15 16:03:14,2024-08-16 06:00:00,41.042571,28.941251,D100 Haliç (Yan Köprü) - Mecidiyeköy yönü Asfalt yenileme Bakım Onarım çalışması
+1300123,Yolun Trafiğe Kapanması,2024-08-19 22:19:06,2024-08-20 04:31:00,41.02507197,28.96733478,Atatürk Köprüsü bakım onarım çalışması nedeniyle 20 Ağustos 2024 Salı 00.30’dan 04.30’a kadar araç ve yaya trafiğine kapatılmıştır.
+1300504,Yolun Trafiğe Kapanması,2024-08-23 00:36:07,2024-08-23 05:33:00,41.005642,29.003254,Avrasya Tüneli 00:30 - 05:30 saatleri arasında işletme kalite standartları kapsamında gerçekleştirilecek çalışmalar nedeniyle her iki yönde
+1300680,Haber,2024-08-24 15:49:01,2024-08-31 16:17:00,41.01580393,28.94198379,30 Ağustos Zafer Bayramı Provaları Nedeniyle Kapanacak Yollar ve Alternatif Güzergahlar
+1300791,Yolun Trafiğe Kapanması,2024-08-25 18:50:34,2024-08-25 20:28:00,41.019704,28.947489,"Fatih Fevzipaşa Caddesi - Edirnekapı Yönü, trafiğe açılmıştır. Bölgede yoğun trafik devam etmektedir."
+1300905,Yolun Trafiğe Kapanması,2024-08-26 19:13:44,2024-08-27 05:00:00,41.024505,28.966037,Atatürk(Unkapanı) ve Yeni Galata Köprüsü bakım onarım çalışması nedeniyle 00.30’dan 04.30’a kadar araç ve yaya trafiğine kapatılmıştır.
+1300925,Yolun Trafiğe Kapanması,2024-08-26 23:58:45,2024-08-27 06:00:00,41.058565,28.976006,"Dolmabahçe Tüneli, Bomonti - Dolmabahçe yönü, tüm şeritler trafiğe kapatılmıştır. Alternatif güzergahları tercih ediniz."
+1301294,Haber,2024-08-29 19:41:02,2024-08-29 07:00:00,41.02476434,28.9294275,30 AĞUSTOS ZAFER BAYRAMI KUTLAMALARI NEDENİYLE KAPATILACAK YOLLAR İÇİN TIKLAYINIZ!
+1301295,Haber,2024-08-29 19:43:49,2024-08-30 07:12:00,41.01580393,28.94198379,30 Ağustos Zafer Bayramı Kutlamaları nedeniyle kapatılacak yollar için TIKLAYINIZ!
+1301364,Yolun Trafiğe Kapanması,2024-08-30 03:36:31,2024-08-30 05:02:00,41.032635,28.963624,"Kasımpaşa Tüneli, Kasımpaşa - Hasköy yönü, bakım onarım çalışması nedeni ile trafiğe kapatılmıştır. Alternatif güzergahları kullanınız."
+1301452,Yolun Trafiğe Kapanması,2024-08-30 19:58:35,2024-08-30 23:59:00,40.988953,29.037321,Fenerbahçe Ülker Stadyumu'nda Futbol Müsabakası
+1302945,Haber,2024-09-11 14:30:28,2024-09-15 16:00:00,41.00155,28.948857,TOUR OF ISTANBUL BİSİKLET TURU
+1303145,Yolun Trafiğe Kapanması,2024-09-12 23:37:37,2024-09-14 08:01:00,41.017032,28.951905,"Fatih, Büyük Karaman Caddesi trafiğe kapalıdır."
+1303479,Yolun Trafiğe Kapanması,2024-09-15 15:14:11,2024-09-15 17:30:00,41.014114,28.955435,"Saraçhane-Vezneciler , etkinlik nedeniyle iki yönlü olarak geçici süreliğine trafiğe kapatılmıştır."
+1303626,Haber,2024-09-16 19:19:33,2024-09-17 03:30:00,41.021027,28.968487,Atatürk(Unkapanı) ve Yeni Galata Köprüsü bakım onarım çalışması
+1303741,Haber,2024-09-17 16:56:00,2024-09-17 23:46:00,41.101838,28.992368,Ali Sami Yen Spor Kompleksi RAMS Park Stadyumunda gerçekleşen futbol müsabakası nedeniyle bölgede alınan önlemler kapsamında trafik yoğunlaş
+1304333,Yolun Trafiğe Kapanması,2024-09-22 08:14:34,2024-09-22 18:38:00,41.014142,29.011236,Avrupa Haraketlilik Haftası
+1304493,Haber,2024-09-23 15:25:21,2024-09-24 04:30:00,41.024291,28.965355,Atatürk(Unkapanı) ve Yeni Galata Köprüsü 00:30-04:30 saatleri arasında Bakım Onarım çalışması nedeniyle araç ve yaya trafiğine kapatılacaktı
+1304741,Haber,2024-09-25 16:52:45,2024-09-26 04:30:00,41.01714861,28.97217061,"Yeni Galata Köprüsü bakım onarım çalışması nedeniyle, 26.09.2024 tarihinde 01.30 - 04.30 saatleri arasında araç ve yaya trafiğine kapatılaca"
+1304771,Haber,2024-09-25 19:12:43,2024-09-25 23:30:00,41.10242025,28.99783984,Ali Sami Yen Spor Kompleksi RAMS Park Stadyumunda gerçekleşen futbol müsabakası nedeniyle bölgede alınan önlemler kapsamında trafik yoğunlaş
+1306418,Haber,2024-09-30 14:42:42,2024-10-01 04:45:00,41.02507197,28.96733478,Atatürk(Unkapanı) ve Yeni Galata Köprüleri bakım onarım çalışması
+1306422,Haber,2024-09-30 15:46:13,2024-10-06 16:10:00,41.001451,28.951394,6 Ekim Pazar sabahı koşulacak İSTANBUL’U KOŞUYORUM – AVRUPA ETABI 2024 hakkında detaylı bilgi için TIKLAYINIZ !
+1306425,"Etkinlik (Geçit, koşu, miting vb.)",2024-09-30 15:52:52,2024-10-06 16:17:00,41.0022117,28.97332982,6 Ekim Pazar sabahı koşulacak İSTANBUL’U KOŞUYORUM – AVRUPA ETABI 2024 hakkında detaylı bilgi için TIKLAYINIZ !
+1306643,Haber,2024-10-02 16:43:04,2024-10-03 04:30:00,41.02395,28.964748,"Atatürk (Unkapanı) Köprüsü 00:30-04:30 Bakım Onarım çalışması nedeniyle, Yeni Galata Köprüsü 02:30-03:30 ve Haliç Metro köprüleri ise 02:30-"
+1306788,Haber,2024-10-03 17:43:44,2024-10-03 23:12:00,41.03746604,28.99504407,Beşiktaş Tüpraş Stadyumu’nda oynanacak futbol müsabakası nedeniyle Dolmabahçe Tüneli ve Stadyum Çevresinde kontrollü geçiş sağlanmaktadır.
+1306789,Yolun Trafiğe Kapanması,2024-10-03 17:54:18,2024-10-03 23:30:00,41.05825,28.976382,"Beşiktaş Tüpraş Stadyumu’nda yapılacak olan futbol müsabakası nedeniyle stadyum çevresi ve Dolmabahçe Tüneli, Bomonti-Dolmabahçe yönü trafiğ"
+1306819,Yolun Trafiğe Kapanması,2024-10-03 20:47:18,2024-10-03 23:59:00,41.042064,28.992917,"Beşiktaş Tüpraş Stadyumu’nda yapılacak olan futbol müsabakası nedeniyle stadyum çevresi ve Dolmabahçe Tüneli, Dolmabahçe-Bomonti yönü trafiğ"
+1306910,Yolun Trafiğe Kapanması,2024-10-04 16:38:12,2024-10-04 19:00:00,41.03150192,28.93551353,"Edirnekapı-Fatih Yönü, trafiğe kapalıdır. Bölgede yoğun trafik yaşanmaktadır."
+1306916,Yolun Trafiğe Kapanması,2024-10-04 17:37:10,2024-10-04 20:00:00,41.03150192,28.93551353,10.Yıl Caddesi-Fatih dönüşleri trafiğe kapatılmıştır. Alternatif güzergahları kullanabilirsiniz.
+1307039,Yolun Trafiğe Kapanması,2024-10-05 17:05:19,2024-10-05 18:31:00,41.040697,28.993279,"Bomonti -Dolmabahçe Tüneli, Dolmabahçe inişi geçici süreliğine trafiğe kapatılmıştır. Bölgede yoğun trafik yaşanmaktadır."
+1307133,"Etkinlik (Geçit, koşu, miting vb.)",2024-10-06 10:03:39,2024-10-06 15:28:00,41.028545,28.954068,Yeşilay Tarihi Yarımada Bisiklet Turu etkinliği nedeniyle trafiğe kapatılacak yollar için tıklayınız.
+1307147,Yolun Trafiğe Kapanması,2024-10-06 13:54:14,2024-10-06 18:00:00,41.0163264,28.95110855,Fatih Fevzipaşa Caddesi - Saraçhane Yönü geçici olarak trafiğe kapatılmıştır.
+1307288,Haber,2024-10-07 14:15:04,2024-10-08 04:00:00,41.024849,28.966648,Atatürk(Unkapanı) ve Yeni Galata Köprüleri bakım onarım çalışması
+1308076,Haber,2024-10-12 12:35:39,2024-10-13 15:59:00,41.009906,28.987371,Haber
+1308172,"Etkinlik (Geçit, koşu, miting vb.)",2024-10-13 09:03:37,2024-10-13 11:30:00,41.042326,29.0079,BOSPHORUN 10K KOŞUSU
+1308395,Haber,2024-10-14 15:53:21,2024-10-15 04:30:00,41.024004,28.964878,"Atatürk (Unkapanı) Köprüsü 00:30-04:30 Bakım Onarım çalışması nedeniyle, Yeni Galata Köprüsü ve Haliç Metro köprüleri ise 02:30-03:30 saatle"
+1309087,Haber,2024-10-19 21:56:22,2024-10-20 22:14:00,41.019034,28.936965,"Vatan Caddesi ve bağlantı yolları, Cumhuriyet Bayramı genel provası nedeniyle 20.10.2024 tarihinde 06:00'dan itibaren trafiğe kapatılacaktır"
+1309221,Yolun Trafiğe Kapanması,2024-10-21 03:54:33,2024-10-21 05:21:00,41.031946,28.96409,"Kasımpaşa Tüneli, Kasımpaşa - Hasköy yönü, intihar girişimi nedeni ile trafiğe kapatılmıştır."
+1309222,Yolun Trafiğe Kapanması,2024-10-21 03:57:57,2024-10-21 05:26:00,41.039393,28.953761,"Kasımpaşa Tüneli, Kasımpaşa - Hasköy yönü, trafiğe kapatılmıştır."
+1309538,Haber,2024-10-23 15:23:46,2024-10-23 20:00:00,41.10242025,28.99783984,Ali Sami Yen Spor Kompleksi RAMS Park Stadyumunda gerçekleşen futbol müsabakası nedeniyle bölgede alınan önlemler kapsamında trafik yoğunlaş
+1309739,Haber,2024-10-24 17:00:49,2024-10-24 23:59:00,40.98903432,29.03757358,Ülker Fenerbahçe Şükrü Saraçoğlu Stadyumunda gerçekleşen futbol müsabakası sebebiyle bölgede alınan önlemler kapsamında trafik yoğunlaşmakta
+1313098,Yolun Trafiğe Kapanması,2024-10-28 12:03:58,2024-10-28 13:32:00,41.05374,28.987355,Harbiye-Şişli Halasgargazi Caddesi yönü geçici süreliğine trafiğe kapatılmıştır.
+1313113,Yolun Trafiğe Kapanması,2024-10-28 14:49:33,2024-10-28 16:30:00,41.041889,28.992523,"Dolmabahçe Tüneli, Bomonti - Dolmabahçe yönü, Taksim, Maçka, Nişantaşı dönüş yolu trafiğe kapatılmıştır. Bölgede yoğun trafik yaşanmaktadır."
+1313127,Haber,2024-10-28 15:51:44,2024-10-29 15:56:00,41.026622,28.926428,29 Ekim Cumhuriyet Bayramı kutlamaları nedeniyle Vatan Caddesi etkinlik bitimine kadar trafiğe kapatılmıştır. Alternatif güzergahlar için TI
+1313132,Haber,2024-10-28 16:44:41,2024-10-28 23:17:00,41.102125,28.997212,Ali Sami Yen Spor Kompleksi RAMS Park Stadyumunda gerçekleşecek futbol müsabakası nedeniyle bölgede alınan önlemler kapsamında trafik yoğunl
+1313219,Yolun Trafiğe Kapanması,2024-10-29 12:19:35,2024-10-29 22:45:00,40.977203,29.047846,"Bağdat Caddesi - Kadıköy Yönü, trafiğe açılmıştır. Bölgede yoğun trafik devam etmektedir."
+1313225,Haber,2024-10-29 13:50:50,2024-10-29 14:16:00,41.01580393,28.94198379,Vatan Caddesi ve Vatan Caddesine çıkan tüm yollar trafiğe açılmıştır.
+1313251,Haber,2024-10-29 16:44:54,2024-10-29 22:59:00,40.97709609,29.0480899,"Cumhuriyet Bayramı yürüyüşü nedeniyle, Bağdat Caddesi, Suadiye ve Göztepe-Feneryolu güzergahı 22.00'a kadar trafiğe kapalı olacaktır."
+1313342,Haber,2024-10-30 10:31:34,2024-11-03 17:00:00,41.04399,29.03595,46.İstanbul Maratonu nedeniyle kapatılan yollar ve alternatif güzergahlar için tıklayınız.
+1313467,Yolun Trafiğe Kapanması,2024-10-31 02:13:08,2024-10-31 07:40:00,41.03902,28.953546,"Kasımpaşa Tüneli, Hasköy - Kasımpaşa yönü, Tüm şeritler trafiğe kapatılmıştır."
+1313558,Haber,2024-10-31 17:46:18,2024-11-01 04:30:00,41.024101,28.964953,Atatürk Köprüsü bakım onarım çalışması
+1313579,Haber,2024-10-31 19:11:58,2024-11-01 04:30:00,41.02507197,28.96733478,01 Kasım Cuma günü 00:30-04:30 saatleri arasında Atatürk(Unkapanı) Köprüsü bakım onarım çalışması nedeniyle araç ve yaya trafiğine kapatılac
+1313795,Yolun Trafiğe Kapanması,2024-11-02 15:48:26,2024-11-02 20:00:00,41.040894,28.993177,"Dolmabahçe Tüneli, Bomonti - Dolmabahçe yönü, Dolmabahçe inişi geçici süreliğine trafiğe kapatılmıştır."
+1313933,Haber,2024-11-03 14:53:04,2024-11-03 15:21:00,41.046598,29.033256,46. İstanbul Maratonu nedeniyle 15 Temmuz Şehitler Köprüsü çift yönlü trafiğe açılmıştır.
+1314057,Haber,2024-11-04 13:52:51,2024-11-05 04:50:00,41.024067,28.964913,ATATÜRK KÖPRÜSÜ ÇALIŞMA
+1314383,Haber,2024-11-06 14:21:18,2024-11-06 22:45:00,41.039947,28.992906,Beşiktaş TÜPRAŞ Stadyumu'nda gerçekleşen Beşiktaş-Malmö futbol müsabakası güvenlik tedbirleri nedeniyle bazı yollar trafiğe kapatılmıştır.
+1314560,Haber,2024-11-07 16:29:44,2024-11-07 23:58:00,41.102145,28.996821,Ali Sami Yen Spor Kompleksi RAMS Park Stadyumunda gerçekleşecek futbol müsabakası nedeniyle bölgede alınan önlemler kapsamında trafik yoğunl
+1314811,Yolun Trafiğe Kapanması,2024-11-09 13:38:35,2024-11-09 15:08:51,41.041889,28.992523,"Dolmabahçe Tüneli, Bomonti - Dolmabahçe yönü, Dolmabahçe inişi geçici süreliğine trafiğe kapatılmıştır."
+1314823,Yolun Trafiğe Kapanması,2024-11-09 14:34:47,2024-11-09 19:02:00,41.05825,28.976382,"Beşiktaş Tüpraş Stadyumu’nda yapılacak olan futbol müsabakası nedeniyle stadyum çevresi ve Dolmabahçe Tüneli, Bomonti-Dolmabahçe yönü trafiğ"
+1314968,Haber,2024-11-10 13:56:47,2024-11-10 19:26:00,41.10242025,28.99783984,Ali Sami Yen Spor Kompleksi RAMS Park Stadyumunda gerçekleşecek futbol müsabakası nedeniyle bölgede alınan önlemler kapsamında trafik yoğunl
+1314986,Haber,2024-11-10 15:29:10,2024-11-10 19:57:00,41.10251,28.99792,Ali Sami Yen Spor Kompleksi RAMS Park Stadyumunda gerçekleşecek futbol müsabakası nedeniyle bölgede alınan önlemler kapsamında trafik yoğunl
+1314996,Haber,2024-11-10 18:00:56,2024-11-10 10:15:00,40.989318,29.037177,Ülker Fenerbahçe Şükrü Saraçoğlu Stadyumunda gerçekleşen futbol müsabakası sebebiyle bölgede alınan önlemler kapsamında trafik yoğunlaşmakta
+1314997,Haber,2024-11-10 18:02:15,2024-11-10 22:15:00,40.98952,29.037016,Ülker Fenerbahçe Şükrü Saraçoğlu Stadyumunda gerçekleşen futbol müsabakası sebebiyle bölgede alınan önlemler kapsamında trafik yoğunlaşmakta
+1315133,Haber,2024-11-11 15:10:53,2024-11-12 03:30:00,41.01714861,28.97217061,Atatürk(Unkapanı) ve Yeni Galata Köprüsü bakım onarım çalışması
+1316323,Yolun Trafiğe Kapanması,2024-11-13 07:34:29,2024-11-13 12:03:00,41.05825,28.976382,"Dolmabahçe Tüneli, Bomonti - Dolmabahçe yönü geçici süreliğine trafiğe kapatılmıştır. Bölgede yoğun trafik yaşanmaktadır."
+1316392,Haber,2024-11-13 16:29:15,2024-11-14 04:30:00,41.024133,28.964851,Atatürk Köprüsü Bakım çalışmalarından dolayı saat 00.30’dan 04.30’a kadar araç ve yaya trafiğine kapatılacaktır. Atatürk Köprüsünü kullanaca
+1318734,Haber,2024-11-15 18:45:50,2024-11-15 23:59:00,40.98903432,29.03757358,Ülker Stadyumu Fenerbahçe Şükrü Saraçoğlu Spor Kompleksinde gerçekleşecek futbol müsabakası sebebiyle bölgede alınan önlemler kapsamında tra
+1319073,Haber,2024-11-18 14:02:12,2024-11-21 04:45:00,41.02507197,28.96733478,ATATÜRK KÖPRÜSÜ'NÜN DENİZ TRAFİĞİNE AÇILMASI!
+1319076,Yolun Trafiğe Kapanması,2024-11-18 14:41:56,2024-11-18 15:38:40,41.031923,28.93458,"Edirnekapı-Ayvansaray dönüşü, geçici süreliğine trafiğe kapatılmıştır. Bölgede yoğun trafik devam etmektedir."
+1320074,Haber,2024-11-25 15:08:07,2024-11-26 04:51:00,41.022582,28.974908,KÖPRÜLERDE BAKIM ÇALIŞMASI
+1320430,Haber,2024-11-27 15:12:56,2024-11-28 04:30:00,41.024198,28.9652,Atatürk Köprüsünde yapılacak bakım onarım çalışması
+1321045,Haber,2024-12-01 17:32:39,2024-12-01 22:44:45,41.10242025,28.99783984,Galatasaray Rams Park Stadyumu'nda gerçekleşen spor müsabakası nedeniyle bölgede alınan önlemler kapsamında yoğun trafik yaşanmaktadır.
+1321220,Haber,2024-12-02 16:01:13,2024-12-02 23:29:00,40.989401,29.036962,Fenerbahçe Ülker Stadyumu'nda gerçekleşecek olan spor müsabakası sebebiyle bölgede alınan önlemler kapsamında trafik yoğunlaşmaktadır.
+1321255,Haber,2024-12-02 18:57:15,2024-12-03 03:00:00,41.024311,28.965575,"Atatürk (Unkapanı) Köprüsü 02:30-03:30 Bakım Onarım çalışması nedeniyle, Yeni Galata Köprüsü ve Haliç Metro köprüleri ise 02:30-03:30 saatle"
+1321999,Yolun Trafiğe Kapanması,2024-12-07 14:15:24,2024-12-07 23:40:00,41.039682,28.995769,Beşiktaş TÜPRAŞ Stadında bu akşam saat 19.00'da başlayacak futbol müsabakası nedeniyle stadyum çevresindeki bazı yollar geçici süreliğine ka
+1322096,Yolun Trafiğe Kapanması,2024-12-08 14:23:24,2024-12-08 22:10:00,41.017196,28.943443,"Vatan Caddesi-Aksaray Yönü, sağ şerit trafiğe kapatılmıştır. Bölgede yoğun trafik yaşanmaktadır."
+1322344,Yolun Trafiğe Kapanması,2024-12-10 11:26:24,2024-12-10 11:55:00,41.040501,28.986418,"Cumhuriyet Caddesi Alt Geçidi, Tarlabaşı - Mecidiyeköy yönü, Dolmabahçe dönüşü trafiğe kapatılmıştır. Bölgede yoğun trafik yaşanmaktadır."
+1322345,Yolun Trafiğe Kapanması,2024-12-10 11:39:28,2024-12-10 13:05:00,41.038936,28.993185,Dolmabahçe Şehitler Tepesi geçici süreliğine trafiğe kapatılmıştır.
+1324016,Haber,2024-12-15 15:50:56,2024-12-15 22:30:00,40.989492,29.038078,Ülker Stadyumu Fenerbahçe Şükrü Saraçoğlu Spor Kompleksinde gerçekleşen futbol müsabakası sebebiyle bölgede alınan önlemler kapsamında trafi
+1324026,Yolun Trafiğe Kapanması,2024-12-15 16:38:46,2024-12-15 22:35:57,40.989507,29.038107,Ülker Stadyumu Fenerbahçe Şükrü Saraçoğlu Spor Kompleksinde gerçekleşen futbol müsabakası sebebiyle bölgede alınan önlemler kapsamında trafi
+1324127,Haber,2024-12-16 12:59:01,2024-12-17 03:30:00,41.021416,28.967972,Atatürk(Unkapanı) ve Yeni Galata Köprüleri bakım onarım çalışması nedeniyle 17.12.2024 tarihinde 02.30 - 03.30 saatleri arasında araç ve yay
+1324138,Haber,2024-12-16 15:19:05,2024-12-16 23:48:00,41.101948,28.991465,Ali Sami Yen Spor Kompleksi RAMS Park Stadyumunda gerçekleşecek futbol müsabakası nedeniyle bölgede alınan önlemler kapsamında trafik yoğunl
+1324843,Yolun Trafiğe Kapanması,2024-12-21 17:24:18,2024-12-21 18:53:00,41.058068031,28.974934458,"Beşiktaş Tüpraş Stadyumu’nda yapılacak olan futbol müsabakası nedeniyle stadyum çevresi ve Dolmabahçe Tüneli, Dolmabahçe-Bomonti yönü trafiğ"
+1325045,Haber,2024-12-23 12:52:17,2024-12-24 03:30:00,41.024068,28.964889,Atatürk(Unkapanı) ve Yeni Galata Köprüleri bakım onarım çalışması nedeniyle 24.12.2024 tarihinde 02.30 - 03.30 saatleri arasında araç ve yay
+1326150,Haber,2024-12-31 15:41:31,2024-01-02 07:00:00,41.02507197,28.96733478,İstanbul'da Yılbaşı Tedbirleri Kapsamında ve 01.01.2025 Çarşamba Yapılacak Etkinlik Nedeniyle Trafiğine Kapatılacak Yollar ve Alternatif Güz
+1326151,Haber,2024-12-31 15:42:51,2024-01-02 07:15:00,41.02507197,28.96733478,İstanbul'da Yılbaşı Tedbirleri Kapsamında ve 01.01.2025 Çarşamba Yapılacak Etkinlik Nedeniyle Trafiğine Kapatılacak Yollar ve Alternatif Güz
+1326153,Haber,2024-12-31 15:46:43,2025-01-02 07:15:00,41.055795,28.986929,İstanbul'da Yılbaşı Tedbirleri Kapsamında ve 01.01.2025 Çarşamba Yapılacak Etkinlik Nedeniyle Trafiğine Kapatılacak Yollar ve Alternatif Güz
+1326178,Haber,2024-12-31 16:39:09,2025-01-02 07:15:00,40.98888,29.037316,İstanbul'da Yılbaşı Tedbirleri Kapsamında ve 01.01.2025 Çarşamba Yapılacak Etkinlik Nedeniyle Trafiğine Kapatılacak Yollar ve Alternatif Güz
+1326179,Haber,2024-12-31 16:50:45,2025-01-02 07:15:00,41.01580393,28.94198379,İstanbul'da Yılbaşı Tedbirleri Kapsamında ve 01.01.2025 Çarşamba Yapılacak Etkinlik Nedeniyle Trafiğine Kapatılacak Yollar ve Alternatif Güz
+1326609,Haber,2025-01-04 15:11:59,2025-01-04 21:41:00,41.102073,28.99269,Ali Sami Yen Spor Kompleksi RAMS Park Stadyumunda gerçekleşecek futbol müsabakası nedeniyle bölgede alınan önlemler kapsamında trafik yoğunl
+1326693,Haber,2025-01-05 14:21:52,2025-01-05 23:00:00,40.988998,29.037241,Ülker Fenerbahçe Şükrü Saraçoğlu Stadyumunda gerçekleşecek futbol müsabakası sebebiyle bölgede alınan önlemler kapsamında trafik yoğunlaşmak
+1326828,Haber,2025-01-06 15:19:24,2025-01-07 04:40:00,41.025089,28.967185,Atatürk (Unkapanı) ve Yeni Galata Köprüleri Bakım-Onarım Çalışması
+1327111,Haber,2025-01-08 18:23:41,2025-01-08 23:52:00,41.102131,28.996798,Ali Sami Yen Spor Kompleksi RAMS Park Stadyumunda gerçekleşecek futbol müsabakası nedeniyle bölgede alınan önlemler kapsamında trafik yoğunl
+1327476,Haber,2025-01-11 16:10:46,2025-01-11 23:15:00,41.03914625,28.99258444,Beşiktaş Tüpraş Stadyumu'nda gerçekleşen spor müsabakası nedeniyle bölgede alınan önlemler kapsamında Dolmabahçe Gazhane Caddesi geçici olar
+1327664,Haber,2025-01-13 14:42:40,2025-01-14 03:45:00,41.024239,28.965264,ATATÜRK KÖPRÜSÜ'NÜN DENİZ TRAFİĞİNE AÇILMASI!
+1328015,Yolun Trafiğe Kapanması,2025-01-16 14:18:16,2025-01-16 16:59:50,41.074574,29.018194,Büyükdere Caddesi Levent-Etiler katılımı geçici süreliğine trafiğe kapatılmıştır.
+1328153,Haber,2025-01-17 15:00:25,2025-08-31 15:23:00,41.032175,28.964128,Beyoğlu’nda yol ve çevre düzenlemesi çalışmalarına başlandı. Detaylar için linki tıklayınız.
+1328288,Haber,2025-01-18 16:33:54,2025-01-18 23:00:00,41.038803,28.993641,Beşiktaş Tüpraş Stadyumu'nda gerçekleşen spor müsabakası nedeniyle bölgede alınan önlemler kapsamında Dolmabahçe Gazhane Caddesi geçici olar
+1328392,"Etkinlik (Geçit, koşu, miting vb.)",2025-01-19 13:51:58,2025-01-19 16:59:00,41.053129,28.987364,Halaskargazi Cad. Osmanbey-Taksim arası her iki yönde trafiğe kapalıdır.
+1328525,Haber,2025-01-20 14:56:10,2025-01-21 03:43:00,41.02507197,28.96733478,ATATÜRK KÖPRÜSÜ'NÜN DENİZ TRAFİĞİNE AÇILMASI !
+1328668,Haber,2025-01-21 15:07:05,2025-01-21 22:00:00,41.102097,28.992872,Ali Sami Yen Spor Kompleksi RAMS Park Stadyumunda gerçekleşen futbol müsabakası nedeniyle bölgede alınan önlemler kapsamında trafik yoğunlaş
+1328788,Haber,2025-01-22 15:43:21,2025-01-22 22:09:00,41.037861,28.99487,Beşiktaş Tüpraş Stadyumu'nda gerçekleşecek olan spor müsabakası nedeniyle bölgede alınan önlemler kapsamında stadyum çevresindeki bazı yolla
+1328934,Haber,2025-01-23 15:56:28,2025-01-23 23:59:00,40.988642,29.03767,Ülker Fenerbahçe Şükrü Saraçoğlu Stadyumunda gerçekleşen futbol müsabakası sebebiyle bölgede alınan önlemler kapsamında trafik yoğunlaşmakta
+1329223,Haber,2025-01-25 15:15:05,2025-01-25 21:43:00,41.1017,28.991225,Ali Sami Yen Spor Kompleksi RAMS Park Stadyumunda gerçekleşen futbol müsabakası nedeniyle bölgede alınan önlemler kapsamında trafik yoğunlaş
+1329333,Haber,2025-01-26 15:19:26,2025-01-26 23:48:00,40.989174,29.037142,Fenerbahçe Ülker Stadyumu'nda gerçekleşen futbol müsabakası nedeniyle bölgede alınan önlemler kapsamında trafik yoğunlaşmaktadır.

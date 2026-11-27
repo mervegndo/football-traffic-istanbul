@@ -55,6 +55,8 @@ STEPS = [
      "ml_class_*.csv, ML_SINIFLANDIRMA.md"),
     ("Ayar araması", ["src/ml_tune.py"], "10-20 dk", "ml_tune_*.csv, ML_AYAR_ARAMASI.md"),
     ("Araç sayısı modeli", ["src/model_vehicles.py"], "1-3 dk", "model_vehicles_*.csv, ARAC_SAYISI_RAPORU.md"),
+    ("Konser eki", ["src/model_concerts.py"], "10-30 dk", "konser_*.csv, KONSER_RAPORU.md"),
+    ("Yol kapama eki (İBB UYM)", ["src/model_closures.py"], "1-3 dk", "kapama_*.csv, KAPAMA_RAPORU.md"),
     ("Etkileşimli pano", ["src/make_dashboard.py"], "<1 dk", "reports/dashboard/index.html"),
     ("Otomatik testler", ["-m", "unittest", "discover", "-s", "tests"], "<1 dk", "hepsi OK olmalı"),
 ]
