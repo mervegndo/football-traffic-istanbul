@@ -63,9 +63,13 @@ Proje kökünde, `.venv` açıkken:
 | 18 | `python src/ml_tune.py` (hızlı deneme: `--n-configs 4`) | Merve | `ml_tune_*.csv`, `reports/ML_AYAR_ARAMASI.md` (iç içe zaman sıralı ayar araması) |
 | 19 | `python src/model_vehicles.py` | Merve | `model_vehicles_*.csv`, `reports/ARAC_SAYISI_RAPORU.md` (H1 modeli, sonuç: araç sayısı) |
 | 20 | `python src/make_dashboard.py` | Merve | `reports/dashboard/index.html` (etkileşimli sonuç gezgini; tarayıcıda açılır) |
-| 21 | `python -m unittest discover -s tests -v` | ikisi | otomatik kontroller (42 test) |
+| 21 | `python -m unittest discover -s tests -v` | ikisi | otomatik kontroller (45 test) |
 
-Beklenen kontrol çıktıları: 6. adımın sonunda **"295 maç, H1 ana örneklem (overlap=0): 283 maç"**, 8. adımın sonunda
+**Hepsini tek komutla:** `python src/run_all.py` hücrelerden başlayarak (1, 2 ve 4-9 ile 12 ve 14-21. adımlar) zinciri sırayla çalıştırır; bir adım hata verirse durur ve `--from N` ile kaldığı yerden devam eder (`--list` adımları gösterir). Maç listesi, takvim, etkinlik ve seyirci verisi hücrelere bağlı olmadığı için bu komut onları yeniden toplamaz.
+
+> **Düzeltme (27.11.2026):** Beşiktaş stadyumunun boylamı yanlış girilmişti (29,0073 yerine 28,99417; nokta ~1,1 km doğuda, verisi olmayan `sxk9kn` hücresine düşüyordu). Koordinat 5 dosyada düzeltildi, `tests/test_stadiums.py` bunu kontrol ediyor ve bütün zincir yeniden çalıştırıldı. Önce/sonra karşılaştırması: `python src/compare_runs.py --old <eski data/processed yedeği>` → [reports/DUZELTME_KARSILASTIRMA.md](reports/DUZELTME_KARSILASTIRMA.md). Aşağıdaki beklenen sayılar düzeltme ÖNCESİNE aittir; yeni çalıştırmada değişir.
+
+Beklenen kontrol çıktıları (düzeltme öncesi): 6. adımın sonunda **"295 maç, H1 ana örneklem (overlap=0): 283 maç"**, 8. adımın sonunda
 **"q < 0.05 olan keşifsel test: 15 / 24"**, 12. adımın sonunda **"Model tablosu: 80,286 satır, 276 maç, 14,161 FE grubu"** ve maç sonrası etkisi **-9.2455**; 13. adımın sonunda **"214 seyircili maçta sayı var, ... 0 skor uyuşmazlığı"**, 14. adımda permütasyon p değerleri **0.0005**.
 
 ## Hangi tabloyu ne için kullanırım?

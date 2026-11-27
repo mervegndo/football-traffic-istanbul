@@ -51,10 +51,10 @@ WINDOWS = mh.WINDOWS
 STADIUMS = mh.STADIUMS
 FIGURES = ROOT / "reports" / "figures"
 
-# Stadyum koordinatları (collect_ibb.py ile aynı kaynak: Wikipedia, Google Maps'te kontrol edildi)
+# Stadyum koordinatları (collect_ibb.py ile aynı olmalı; tests/test_stadiums.py kontrol eder)
 STADIUM_XY = {
     "FB": (40.98778, 29.03694),
-    "BJK": (41.0391, 29.0073),
+    "BJK": (41.03917, 28.99417),   # 27.11.2026 düzeltildi (bkz. collect_ibb.py)
     "GS": (41.10278, 28.99056),
     "IBFK": (41.12278, 28.80861),
     "KAS": (41.03278, 28.97250),

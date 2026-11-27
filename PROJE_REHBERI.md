@@ -55,7 +55,7 @@ Koordinatlar İngilizce Wikipedia'dan alındı. Beşiktaş'ınki alınamadı, es
 | stadium_id | Stadyum | Ev sahibi (TFF'deki ad) | lat | lon | geohash6 | Not |
 |---|---|---|---|---|---|---|
 | `FB` | Ülker (Şükrü Saracoğlu) | Fenerbahçe | 40.98778 | 29.03694 | `sxk9hv` | |
-| `BJK` | Tüpraş Stadyumu | Beşiktaş | 41.0391 | 29.0073 | `sxk9kn` | Bu hücre İBB verisinde **yok** → sadece halka 1–2 kullanılır |
+| `BJK` | Tüpraş Stadyumu | Beşiktaş | 41.03917 | 28.99417 | `sxk97y` | 27.11.2026'da düzeltildi: eski değer (41.0391, 29.0073) ~1,1 km doğudaki, verisi olmayan `sxk9kn` hücresine düşüyordu. Stadyum `sxk97y`/`sxk97z` sınırında; ikisi de halka 0-1'de |
 | `GS` | RAMS Park | Galatasaray | 41.10278 | 28.99056 | `sxk9gd` | Otoyol (TEM) ağırlıklı olabilir |
 | `IBFK` | Başakşehir Fatih Terim | Başakşehir | 41.12278 | 28.80861 | `sxk3zw` | Otoyol ağırlıklı olabilir |
 | `KAS` | Recep Tayyip Erdoğan | Kasımpaşa | 41.03278 | 28.97250 | `sxk97m` | |
