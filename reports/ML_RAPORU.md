@@ -4,15 +4,15 @@ Bu dosya `python src/ml_predict.py` ile otomatik üretilir. Sade anlatım: [docs
 
 ## 1. Kısa özet
 
-- Maç takvimini bilen LightGBM, maç saatlerinde (-3..+3) hız tahmin hatasını (MAE) 3,67 km/s'den 2,35 km/s'ye indiriyor (%36,0 azalma). Maç sonrası saatlerde (+2..+3) azalma %39,4 (5,78 → 3,50 km/s).
-- Maç başına eşleştirilmiş karşılaştırma: 176 test maçının %83'ünde hata azaldı; ortalama kazanç 1,32 km/s [bootstrap %95 GA 1,08; 1,59], Wilcoxon p <0,0001.
-- Tüm saatlerde fark küçük (MAE 1,654 → 1,607), çünkü maç saatleri verinin %1,5'i. Yani maç bilgisi genel tahmini bozmadan, tam ihtiyaç olan saatlerde düzeltiyor.
-- LightGBM tarihsel ortalamaya göre bütün saatlerde çok daha iyi (MAE 2,39 → 1,61 km/s). Tüm saatlerde R² her modelde 0,97'nin üstünde, çünkü stadyumlar arası hız farkı çok büyük (Başakşehir otoyolu ~85 km/s, Kadıköy ~30 km/s); bu yüzden karşılaştırmada MAE'ye bakıyoruz.
+- Maç takvimini bilen LightGBM, maç saatlerinde (-3..+3) hız tahmin hatasını (MAE) 3,61 km/s'den 2,35 km/s'ye indiriyor (%35,0 azalma). Maç sonrası saatlerde (+2..+3) azalma %41,4 (5,91 → 3,46 km/s).
+- Maç başına eşleştirilmiş karşılaştırma: 176 test maçının %76'ünde hata azaldı; ortalama kazanç 1,26 km/s [bootstrap %95 GA 1,01; 1,53], Wilcoxon p <0,0001.
+- Tüm saatlerde fark küçük (MAE 1,536 → 1,511), çünkü maç saatleri verinin %1,5'i. Yani maç bilgisi genel tahmini bozmadan, tam ihtiyaç olan saatlerde düzeltiyor.
+- LightGBM tarihsel ortalamaya göre bütün saatlerde çok daha iyi (MAE 2,26 → 1,51 km/s). Tüm saatlerde R² her modelde 0,97'nin üstünde, çünkü stadyumlar arası hız farkı çok büyük (Başakşehir otoyolu ~85 km/s, Kadıköy ~30 km/s); bu yüzden karşılaştırmada MAE'ye bakıyoruz.
 - SHAP (modelin iç açıklaması) maç özelliklerinin katkısını saat saat gösteriyor. Şekli, regresyondaki olay çalışmasıyla aynı: en büyük düşüş maç sonrasında (+2). İki bağımsız yöntem aynı sonuca varıyor.
 
 ## 2. Kurulum
 
-- Birim: stadyum × saat. 5 stadyum. 2020-08 .. 2025-01 (187.654 saat; hücre kapsamı ≥ %80). Hedef: halka 0-1 ortalama hız (km/s).
+- Birim: stadyum × saat. 5 stadyum. 2020-08 .. 2025-01 (187.703 saat; hücre kapsamı ≥ %80). Hedef: halka 0-1 ortalama hız (km/s).
 - Yıllara göre ileri doğrulama (rolling origin): Kat 1 eğitim 2020-08..2022, test 2023; Kat 2 eğitim 2020-08..2023, test 2024-01..2025-01. Test verisi eğitimde hiç görülmüyor; erken durdurma eğitimin son %10'unda.
 - Temel özellikler (iki LightGBM'de ortak): Stadyum, Saat, Hafta günü, Ay, Hafta sonu, Zaman eğilimi, Resmi tatil, Arife, Okul tatili, Ramazan, İftar saati, İftardan önceki saat, Sokağa çıkma kısıtı, Sıcaklık, Yağış, Rüzgâr, Kar, 24 saat önceki hız, 1 hafta önceki hız, Son 4 hafta medyanı.
 - Maç özellikleri (yalnızca 'LightGBM + maç bilgisi'): Maç var mı, Başlamaya göre saat, Derbi, Seyirci var mı, Başlama saati, Stadyumda başka etkinlik.
@@ -25,10 +25,10 @@ Bu dosya `python src/ml_predict.py` ile otomatik üretilir. Sade anlatım: [docs
 
 | Model | Tüm saatler | Maçsız saatler | Maç penceresi (-3..+3) | Maç sonrası (+2..+3) |
 |---|---|---|---|---|
-| B0 tarihsel ortalama | MAE 2,39 / RMSE 3,32 | MAE 2,35 / RMSE 3,25 | MAE 4,67 / RMSE 6,35 | MAE 6,51 / RMSE 8,60 |
-| B1 geçen hafta aynı saat | MAE 2,24 / RMSE 3,40 | MAE 2,22 / RMSE 3,36 | MAE 4,00 / RMSE 5,86 | MAE 5,84 / RMSE 8,17 |
-| LightGBM, maç bilgisi yok | MAE 1,65 / RMSE 2,48 | MAE 1,62 / RMSE 2,40 | MAE 3,67 / RMSE 5,59 | MAE 5,78 / RMSE 8,29 |
-| LightGBM + maç bilgisi | MAE 1,61 / RMSE 2,39 | MAE 1,60 / RMSE 2,37 | MAE 2,35 / RMSE 3,46 | MAE 3,50 / RMSE 4,95 |
+| B0 tarihsel ortalama | MAE 2,26 / RMSE 3,22 | MAE 2,22 / RMSE 3,14 | MAE 4,68 / RMSE 6,36 | MAE 6,73 / RMSE 8,71 |
+| B1 geçen hafta aynı saat | MAE 2,10 / RMSE 3,27 | MAE 2,08 / RMSE 3,22 | MAE 3,97 / RMSE 5,85 | MAE 5,93 / RMSE 8,21 |
+| LightGBM, maç bilgisi yok | MAE 1,54 / RMSE 2,36 | MAE 1,50 / RMSE 2,27 | MAE 3,61 / RMSE 5,57 | MAE 5,91 / RMSE 8,41 |
+| LightGBM + maç bilgisi | MAE 1,51 / RMSE 2,28 | MAE 1,50 / RMSE 2,25 | MAE 2,35 / RMSE 3,50 | MAE 3,46 / RMSE 4,93 |
 
 ![MAE](figures/ml_mae.png)
 
@@ -36,10 +36,10 @@ Bu dosya `python src/ml_predict.py` ile otomatik üretilir. Sade anlatım: [docs
 
 | Kat | Alt küme | Maç bilgisi yok MAE | + maç bilgisi MAE | Azalma |
 |---|---|---|---|---|
-| Kat 1 (test 2023) | Maç penceresi (-3..+3) | 3,95 | 2,67 | %32,5 |
-| Kat 1 (test 2023) | Maç sonrası (+2..+3) | 6,09 | 4,24 | %30,4 |
-| Kat 2 (test 2024-01..2025-01) | Maç penceresi (-3..+3) | 3,41 | 2,06 | %39,6 |
-| Kat 2 (test 2024-01..2025-01) | Maç sonrası (+2..+3) | 5,50 | 2,83 | %48,5 |
+| Kat 1 (test 2023) | Maç penceresi (-3..+3) | 3,84 | 2,74 | %28,7 |
+| Kat 1 (test 2023) | Maç sonrası (+2..+3) | 6,25 | 4,33 | %30,6 |
+| Kat 2 (test 2024-01..2025-01) | Maç penceresi (-3..+3) | 3,41 | 1,99 | %41,6 |
+| Kat 2 (test 2024-01..2025-01) | Maç sonrası (+2..+3) | 5,60 | 2,68 | %52,2 |
 
 İki yılda da iyileşme var: sonuç tek bir yıla bağlı değil.
 
@@ -47,12 +47,12 @@ Bu dosya `python src/ml_predict.py` ile otomatik üretilir. Sade anlatım: [docs
 
 | Grup | Maç | MAE yok | MAE + maç | Kazanç (km/s) [%95 GA] | Hata azalan maç | Wilcoxon p |
 |---|---|---|---|---|---|---|
-| Tümü | 176 | 3,66 | 2,34 | 1,32 [1,08; 1,59] | %83 | <0,0001 |
-| Kadıköy (FB) | 34 | 4,46 | 2,30 | 2,16 [1,96; 2,36] | %100 | <0,0001 |
-| Beşiktaş (BJK) | 34 | 2,14 | 1,81 | 0,33 [0,18; 0,48] | %82 | <0,0001 |
-| Seyrantepe (GS) | 40 | 8,07 | 4,54 | 3,53 [2,98; 4,10] | %98 | <0,0001 |
-| Başakşehir (IBFK) | 32 | 1,67 | 1,62 | 0,06 [-0,01; 0,12] | %69 | 0,0693 |
-| Kasımpaşa (KAS) | 36 | 1,23 | 1,10 | 0,13 [-0,09; 0,34] | %64 | 0,1102 |
+| Tümü | 176 | 3,61 | 2,35 | 1,26 [1,01; 1,53] | %76 | <0,0001 |
+| Kadıköy (FB) | 34 | 4,30 | 2,25 | 2,05 [1,78; 2,33] | %100 | <0,0001 |
+| Beşiktaş (BJK) | 34 | 2,07 | 1,64 | 0,43 [0,30; 0,57] | %88 | <0,0001 |
+| Seyrantepe (GS) | 40 | 8,06 | 4,59 | 3,48 [2,92; 4,06] | %95 | <0,0001 |
+| Başakşehir (IBFK) | 32 | 1,64 | 1,65 | -0,01 [-0,08; 0,06] | %41 | 0,5037 |
+| Kasımpaşa (KAS) | 36 | 1,21 | 1,24 | -0,03 [-0,21; 0,15] | %53 | 0,5155 |
 
 ![Maç başına kazanç](figures/ml_per_match_gain.png)
 
@@ -70,7 +70,7 @@ SHAP her tahmini 'ortalama tahmin + her özelliğin katkısı' olarak böler (Li
 
 | rel_hour | -6 | -5 | -4 | -3 | -2 | -1 | 0 | 1 | 2 | 3 | 4 | 5 | 6 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Katkı (km/s) | -0,62 | -0,62 | -0,99 | -1,10 | -1,19 | -1,29 | -1,04 | -1,16 | -2,20 | -1,63 | -0,71 | -0,31 | -0,18 |
+| Katkı (km/s) | -0,60 | -0,65 | -1,00 | -1,16 | -1,23 | -1,32 | -1,16 | -1,26 | -2,55 | -1,99 | -0,81 | -0,43 | -0,22 |
 
 ![SHAP ve olay çalışması](figures/ml_shap_vs_event_study.png)
 
@@ -92,4 +92,4 @@ SHAP her tahmini 'ortalama tahmin + her özelliğin katkısı' olarak böler (Li
 .\.venv\Scripts\python.exe src/ml_predict.py
 ```
 
-Sürümler: {"python": "3.13.18", "lightgbm": "4.7.0", "pandas": "3.1.1", "numpy": "2.5.4"}. Ağaç sayıları: {"Kat 1 (test 2023)|MLB": 770, "Kat 1 (test 2023)|MLM": 744, "Kat 2 (test 2024-01..2025-01)|MLB": 507, "Kat 2 (test 2024-01..2025-01)|MLM": 515}.
+Sürümler: {"python": "3.13.14", "lightgbm": "4.7.0", "pandas": "3.1.1", "numpy": "2.5.4"}. Ağaç sayıları: {"Kat 1 (test 2023)|MLB": 719, "Kat 1 (test 2023)|MLM": 708, "Kat 2 (test 2024-01..2025-01)|MLB": 652, "Kat 2 (test 2024-01..2025-01)|MLM": 1000}.
