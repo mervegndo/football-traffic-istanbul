@@ -67,7 +67,7 @@ LABELS = {"pre": "Maç öncesi (-3..-1)", "during": "Maç sırası (0..+1)", "po
 KEY = ["match_id", "geohash", "rel_hour"]   # sabit etki grubu: maç x hücre x göreli saat
 MIN_CONTROLS = 3                             # Faz 1 ile aynı: baseline için en az 3 kontrol değeri
 STADIUMS = ("FB", "BJK", "GS", "IBFK", "KAS")
-SHARED = {"BJK": {"KAS"}, "KAS": {"BJK"}}    # 6 ortak hücre: birinde olan etkinlik ötekini de etkiler
+SHARED = {"BJK": {"KAS"}, "KAS": {"BJK"}}    # ortak hücreler (halka 0-2'de 12; BJK düzeltmesinden önce 8): birinde olan etkinlik ötekini de etkiler
 REPORTS = ROOT / "reports"
 FIGURES = REPORTS / "figures"
 

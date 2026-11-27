@@ -56,8 +56,16 @@ Emre'nin repo kopyası **OneDrive içindeki "FoDS Project" klasöründe**. Senkr
 | Konu | Karar | Neden |
 |---|---|---|
 | Saat dilimi | İBB `DATE_TIME` = yerel saat (61 ayın hepsinde kontrol edildi) | Hiçbir ayda 3 saatlik kayma yok. Maç akşamı düşüşleri başlama saatine hizalı. |
-| BJK–KAS ortak hücreleri | İki stadyumda da kullanılır. Aynı gün iç saha oynanan 8 tarih (16 maç) `overlap_same_day=1`, H1 ana analizinden çıkarılır, sağlamlıkta dahil edilir. | BJK'nın kendi hücresi yok, ortak hücreler BJK panelinin %30'u. Emre: aynı gün iki maçın etkisi karışabilir. |
+| BJK–KAS ortak hücreleri | İki stadyumda da kullanılır. Aynı gün iç saha oynanan 8 tarih (16 maç) `overlap_same_day=1`, H1 ana analizinden çıkarılır, sağlamlıkta dahil edilir. | BJK'nın kendi hücresi yok, ortak hücreler BJK panelinin %30'u. Emre: aynı gün iki maçın etkisi karışabilir. **27.11 notu:** "kendi hücresi yok" yanlış BJK koordinatından geliyordu; düzeltilmiş koordinatla merkez hücre `sxk97y` ve halka 0-2'de 12 ortak hücre var. Karar aynı kaldı. |
 | Sabit hücre paneli | Saatlerin ≥%80'inde verisi olan hücreler. Payda tüm İBB dönemi (44.592 saat). | Gelip giden hücreler halka ortalamasını yapay olarak oynatıyor. Panel %72–88 eşik aralığında aynı. Etki sonuçlarının eşiğe duyarsızlığı ayrıca test edilmeden iddia edilmez (Emre). |
 | Raporlama | H1 için halka bazında hücre sayıları raporlanır. Maç-kontrol karşılaştırmasında aynı hücrelerin kullanıldığı belirtilir. | Emre'nin önerisi |
 
 *Hâlâ öneri durumunda olanlar (rehber bölüm 4–5):* pencere kapsamı formülü, `curfews.csv` şeması, kontrol gününde kısıtlama durumunun maç günüyle aynı olması.
+
+---
+
+## 27.11: final ekleri
+| Konu | Karar | Neden |
+|---|---|---|
+| Stadyum koordinatları | BJK (41.03917, 28.99417), Wikidata Q14914703 ve OpenStreetMap stadyum alanı. Diğer 4 stadyum da Wikidata ve OSM stadyum alanının merkeziyle karşılaştırıldı: 8-77 m fark, merkez hücre aynı (Kadıköy iki hücrenin sınırında; merkez hücre OSM alanının merkezini içeren hücre, BJK ile aynı kural). Bütün zincir yeniden çalıştırıldı. | Eski BJK boylamı ~1,1 km doğudaydı (`sxk9kn`, içinde yol yok). |
+| Konserler ve yol kapamaları | Ana model (M1) değişmez. İkisi sağlamlık katmanı olarak raporlanır (konser akşamına veya maç dışı bir kapamaya denk gelen kontrol günleri ve maçlar çıkarılır). Konserin kendi etkisi ve maç günü yol kapamaları keşifsel. | Kaynaklar eksik (setlist.fm hayran arşivi, UYM her kapamayı kaydetmiyor). Ana tanımı sonradan değiştirmek analiz esnekliği olur. |
