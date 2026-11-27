@@ -50,9 +50,13 @@ from geo_utils import encode, ring_cells  # noqa: E402
 # ---------------------------------------------------------------------------
 # Yapılandırma (PROJE_REHBERI.md bölüm 3 ile aynı olmalı)
 # ---------------------------------------------------------------------------
-STADIUMS = {  # stadium_id: (lat, lon)  -- Google Maps'te doğrulanacak
+STADIUMS = {  # stadium_id: (lat, lon). Wikipedia/Wikidata, OpenStreetMap ile kontrol edildi (27.11.2026)
     "FB": (40.98778, 29.03694),
-    "BJK": (41.0391, 29.0073),
+    # 27.11.2026 düzeltme: eski değer (41.0391, 29.0073) stadyumun ~1,1 km doğusuna, Dolmabahçe Sarayı ile
+    # Beşiktaş iskelesi arasına (içinde yol olmayan sxk9kn hücresine) düşüyordu. Doğru konum Wikidata Q14914703
+    # (Beşiktaş Stadium). OpenStreetMap'teki stadyum alanının ağırlık merkezi (41.03942, 28.99449) de aynı yerde.
+    # Stadyum alanı sxk97y ile sxk97z hücrelerinin sınırına oturuyor; merkez sxk97y'de, ikisi de halka 0-1'de.
+    "BJK": (41.03917, 28.99417),
     "GS": (41.10278, 28.99056),
     "IBFK": (41.12278, 28.80861),
     "KAS": (41.03278, 28.97250),
@@ -313,6 +317,8 @@ def cmd_run(args):
                 f.write(f"{pd.Timestamp.now():%Y-%m-%d %H:%M} {ym} {e}\n")
     print("\nBitti." + (f" Hata veren aylar: {', '.join(failed)} (ayrıntı: data/interim/ibb/errors.log)" if failed
                         else " Hata yok."))
+    if failed:
+        sys.exit(1)  # run_all.py eksik aylarla sonraki adımlara geçmesin diye
 
 
 def backed_up(name: str) -> bool:

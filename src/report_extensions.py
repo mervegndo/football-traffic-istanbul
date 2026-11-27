@@ -21,7 +21,7 @@ from report_model_h1 import (BLUE, GRID, INK, INK2, ORANGE, ST_NAME, STADIUMS, W
 
 REPORTS = ROOT / "reports"
 AQUA = "#1baf7a"
-STADIUM_XY = {"FB": (40.98778, 29.03694), "BJK": (41.0391, 29.0073), "GS": (41.10278, 28.99056),
+STADIUM_XY = {"FB": (40.98778, 29.03694), "BJK": (41.03917, 28.99417), "GS": (41.10278, 28.99056),
               "IBFK": (41.12278, 28.80861), "KAS": (41.03278, 28.97250)}
 GROUP = {"home_win": "Ev sahibi kazandı", "draw": "Berabere", "home_loss": "Ev sahibi kaybetti"}
 

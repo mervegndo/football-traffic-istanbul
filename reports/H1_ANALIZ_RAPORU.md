@@ -6,12 +6,12 @@ H1 örneklemi `ring_group == 'r01'` ve `eligible_h1 == 1`: her pencerede 283 ma�
 
 | Ölçü | Pencere | n | Medyan | %95 bootstrap GA | Ham p | Holm p (3 test) |
 |---|---|---|---|---|---|---|
-| diff_kmh | Maç öncesi | 283 | -0.79 | [-1.17, -0.63] | 5.824e-12 | 1.165e-11 |
-| diff_kmh | Maç sırası | 283 | -0.69 | [-1.06, -0.38] | 2.043e-08 | 2.043e-08 |
-| diff_kmh | Maç sonrası | 283 | -1.67 | [-2.20, -1.22] | 1.215e-22 | 3.644e-22 |
-| diff_pct | Maç öncesi | 283 | -2.83 | [-3.44, -1.59] | 1.876e-12 | 3.753e-12 |
-| diff_pct | Maç sırası | 283 | -2.01 | [-2.95, -0.97] | 6.494e-09 | 6.494e-09 |
-| diff_pct | Maç sonrası | 283 | -5.04 | [-7.12, -3.33] | 5.937e-25 | 1.781e-24 |
+| diff_kmh | Maç öncesi | 283 | -0.89 | [-1.25, -0.70] | 1.106e-13 | 2.211e-13 |
+| diff_kmh | Maç sırası | 283 | -0.83 | [-1.17, -0.56] | 2.76e-11 | 2.76e-11 |
+| diff_kmh | Maç sonrası | 283 | -2.08 | [-2.58, -1.50] | 6.062e-26 | 1.819e-25 |
+| diff_pct | Maç öncesi | 283 | -3.01 | [-4.11, -1.44] | 2.204e-14 | 4.408e-14 |
+| diff_pct | Maç sırası | 283 | -2.33 | [-3.25, -1.21] | 3.924e-12 | 3.924e-12 |
+| diff_pct | Maç sonrası | 283 | -6.58 | [-10.38, -4.21] | 2.677e-28 | 8.03e-28 |
 
 Ana km/sa ailesinde Holm sonrası p<0,05 olan pencere sayısı: 3/3. Bu gözlemsel karşılaştırma tek başına nedensellik kanıtı değildir.
 
@@ -29,28 +29,28 @@ Wilcoxon fark dağılımının sıfır çevresindeki simetrisini sınar; keyfi d
 
 ## Kalite ve duyarlılık
 
-283 × 3 pencere satırının 12 tanesinde eşleşmiş r01 hücre-saat kapsamı %80'in altında; en düşük oran %40.0. Ana örneklem rehberdeki tüm-panel pencere kuralına sadık kalır. `paired_support80` duyarlılığı bu satırları çıkarır. `include_overlap`, geçerli ortak gün maçlarını geri alır. Bunlar `h1_sensitivity.csv` içinde ayrı adlandırılmıştır.
+283 × 3 pencere satırının 11 tanesinde eşleşmiş r01 hücre-saat kapsamı %80'in altında; en düşük oran %50.0. Ana örneklem rehberdeki tüm-panel pencere kuralına sadık kalır. `paired_support80` duyarlılığı bu satırları çıkarır. `include_overlap`, geçerli ortak gün maçlarını geri alır. Bunlar `h1_sensitivity.csv` içinde ayrı adlandırılmıştır.
 
 | Sağlamlık örneklemi | Pencere | n | Medyan km/sa | %95 GA | Holm p (3 test) |
 |---|---|---|---|---|---|
-| paired_support80 | Maç öncesi | 283 | -0.79 | [-1.17, -0.62] | 1.165e-11 |
-| paired_support80 | Maç sırası | 282 | -0.69 | [-1.06, -0.36] | 2.619e-08 |
-| paired_support80 | Maç sonrası | 272 | -1.54 | [-2.00, -1.16] | 5.977e-20 |
-| include_overlap | Maç öncesi | 295 | -0.83 | [-1.17, -0.67] | 2.996e-12 |
-| include_overlap | Maç sırası | 295 | -0.72 | [-1.08, -0.38] | 7.447e-09 |
-| include_overlap | Maç sonrası | 295 | -1.61 | [-2.10, -1.21] | 4.59e-23 |
+| paired_support80 | Maç öncesi | 283 | -0.89 | [-1.24, -0.69] | 2.211e-13 |
+| paired_support80 | Maç sırası | 282 | -0.83 | [-1.17, -0.53] | 3.726e-11 |
+| paired_support80 | Maç sonrası | 273 | -1.83 | [-2.39, -1.38] | 1.909e-23 |
+| include_overlap | Maç öncesi | 295 | -0.89 | [-1.23, -0.70] | 7.923e-14 |
+| include_overlap | Maç sırası | 295 | -0.83 | [-1.17, -0.56] | 8.384e-12 |
+| include_overlap | Maç sonrası | 295 | -2.06 | [-2.58, -1.50] | 8.198e-27 |
 
 Aynı maç gününü paylaşan maçlar birlikte yeniden örneklendiğinde elde edilen km/sa aralıkları:
 
 | Pencere | Benzersiz maç tarihi | Tarih kümesi bootstrap %95 GA |
 |---|---|---|
-| Maç öncesi | 241 | [-1.17, -0.62] |
-| Maç sırası | 241 | [-1.07, -0.36] |
-| Maç sonrası | 241 | [-2.13, -1.28] |
+| Maç öncesi | 241 | [-1.25, -0.69] |
+| Maç sırası | 241 | [-1.17, -0.53] |
+| Maç sonrası | 241 | [-2.54, -1.50] |
 
 | Stadyum | n (her pencere) | pre medyan km/sa | during | post |
 |---|---|---|---|---|
-| BJK | 55 | -0.47 | -0.20 | -2.00 |
+| BJK | 55 | -0.61 | -0.71 | -2.67 |
 | FB | 56 | -3.41 | -1.21 | -5.42 |
 | GS | 58 | -2.46 | -4.55 | -12.08 |
 | IBFK | 58 | 0.14 | 0.12 | 0.67 |
@@ -76,12 +76,12 @@ Farkın iki yönde de sıfırdan ayrılması uyarı olduğundan placebo Wilcoxon
 
 | Sahte olay | Pencere | n | Medyan km/sa | %95 GA | Holm p (6 test) |
 |---|---|---|---|---|---|
-| placebo_minus24 | Maç öncesi | 139 | -0.26 | [-0.53, -0.04] | 0.4565 |
-| placebo_minus24 | Maç sırası | 139 | -0.21 | [-0.50, 0.30] | 0.9211 |
-| placebo_minus24 | Maç sonrası | 139 | -0.11 | [-0.56, 0.11] | 0.4659 |
-| placebo_plus24 | Maç öncesi | 148 | -0.09 | [-0.40, 0.11] | 0.4659 |
-| placebo_plus24 | Maç sırası | 148 | -0.12 | [-0.57, 0.00] | 0.1299 |
-| placebo_plus24 | Maç sonrası | 148 | -0.08 | [-0.48, 0.20] | 0.9211 |
+| placebo_minus24 | Maç öncesi | 139 | -0.26 | [-0.50, -0.06] | 0.333 |
+| placebo_minus24 | Maç sırası | 139 | -0.22 | [-0.50, 0.25] | 0.5957 |
+| placebo_minus24 | Maç sonrası | 139 | -0.08 | [-0.42, 0.17] | 0.333 |
+| placebo_plus24 | Maç öncesi | 148 | -0.21 | [-0.47, 0.04] | 0.1301 |
+| placebo_plus24 | Maç sırası | 148 | -0.18 | [-0.53, 0.00] | 0.05012 |
+| placebo_plus24 | Maç sonrası | 148 | 0.00 | [-0.29, 0.17] | 0.5957 |
 
 Placebo km/sa ailesinde Holm sonrası p<0,05 olan karşılaştırma: 0/6. Anlamlılık bulunmaması sıfır etki veya yöntemin doğruluğunun kanıtı değildir; örneklem ve aralıklarla birlikte okunmalıdır. Anlamlı bir placebo sonucu varsa ana etkinin yorumu sınırlandırılır; sonuç saklanmaz.
 

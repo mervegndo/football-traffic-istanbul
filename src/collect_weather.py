@@ -16,7 +16,7 @@ URL = "https://archive-api.open-meteo.com/v1/archive"
 HOURLY = ("temperature_2m", "precipitation", "rain", "snowfall", "wind_speed_10m", "weather_code")
 STADIUMS = {
     "FB": (40.98778, 29.03694),
-    "BJK": (41.0391, 29.0073),
+    "BJK": (41.03917, 28.99417),   # 27.11.2026 düzeltildi (bkz. collect_ibb.py)
     "GS": (41.10278, 28.99056),
     "IBFK": (41.12278, 28.80861),
     "KAS": (41.03278, 28.97250),
