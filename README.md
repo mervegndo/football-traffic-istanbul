@@ -10,6 +10,8 @@ Galatasaray, Başakşehir, Kasımpaşa), Ağustos 2020 – Ocak 2025, 425 iç sa
 - İBB verisinin kapsamı ve kalitesi: [docs/IBB_KAPSAM_OZETI.md](docs/IBB_KAPSAM_OZETI.md)
 - H1 ve placebo sonuçları (Faz 1): [reports/H1_ANALIZ_RAPORU.md](reports/H1_ANALIZ_RAPORU.md)
 - H1 regresyon modeli (final): [reports/MODEL_H1_RAPORU.md](reports/MODEL_H1_RAPORU.md), sade anlatım [docs/KOD_ACIKLAMA_model_h1.md](docs/KOD_ACIKLAMA_model_h1.md)
+- Ek analizler: [reports/EXTENSIONS_RAPORU.md](reports/EXTENSIONS_RAPORU.md), araç sayısı [reports/ARAC_SAYISI_RAPORU.md](reports/ARAC_SAYISI_RAPORU.md)
+- Makine öğrenmesi: [ML_RAPORU.md](reports/ML_RAPORU.md) (LightGBM + SHAP), [ML_KARSILASTIRMA.md](reports/ML_KARSILASTIRMA.md) (Ridge / Random Forest / LightGBM), [ML_SINIFLANDIRMA.md](reports/ML_SINIFLANDIRMA.md) (anormal yavaşlama, hata analizi), [ML_AYAR_ARAMASI.md](reports/ML_AYAR_ARAMASI.md) (ayar araması)
 - Literatür (APA): [docs/LITERATUR.md](docs/LITERATUR.md)
 
 ⚠️ Repo'yu OneDrive/Google Drive ile senkronize olan bir klasöre koymayın.
@@ -56,8 +58,12 @@ Proje kökünde, `.venv` açıkken:
 | 13 | `python src/collect_attendance.py` | Merve | `attendance.csv` (Wikipedia seyirci sayıları, `data/external/` anlık görüntüsünden) |
 | 14 | `python src/model_extensions.py` (hızlı deneme: `--perms 200`) | Merve | `ext_*.csv`, `reports/EXTENSIONS_RAPORU.md` (mesafe, seyirci doz-etki, maç sonucu/derbi, permütasyon testi) |
 | 15 | `python src/ml_predict.py` | Merve | `ml_*.csv`, `reports/ML_RAPORU.md` (LightGBM: maç bilgisiyle / maç bilgisi olmadan tahmin, SHAP) |
-| 16 | `python src/make_dashboard.py` | Merve | `reports/dashboard/index.html` (etkileşimli sonuç gezgini; tarayıcıda açılır) |
-| 17 | `python -m unittest discover -s tests -v` | ikisi | otomatik kontroller (30 test) |
+| 16 | `python src/ml_compare.py` (hızlı deneme: `--rf-trees 50`) | Merve | `ml_compare_*.csv`, `reports/ML_KARSILASTIRMA.md` (Ridge, Random Forest ve LightGBM karşılaştırması) |
+| 17 | `python src/ml_classify.py` | Merve | `ml_class_*.csv`, `ml_error_*.csv`, `reports/ML_SINIFLANDIRMA.md` (anormal yavaşlama sınıflandırması, karmaşıklık matrisi, kalibrasyon, hata analizi) |
+| 18 | `python src/ml_tune.py` (hızlı deneme: `--n-configs 4`) | Merve | `ml_tune_*.csv`, `reports/ML_AYAR_ARAMASI.md` (iç içe zaman sıralı ayar araması) |
+| 19 | `python src/model_vehicles.py` | Merve | `model_vehicles_*.csv`, `reports/ARAC_SAYISI_RAPORU.md` (H1 modeli, sonuç: araç sayısı) |
+| 20 | `python src/make_dashboard.py` | Merve | `reports/dashboard/index.html` (etkileşimli sonuç gezgini; tarayıcıda açılır) |
+| 21 | `python -m unittest discover -s tests -v` | ikisi | otomatik kontroller (42 test) |
 
 Beklenen kontrol çıktıları: 6. adımın sonunda **"295 maç, H1 ana örneklem (overlap=0): 283 maç"**, 8. adımın sonunda
 **"q < 0.05 olan keşifsel test: 15 / 24"**, 12. adımın sonunda **"Model tablosu: 80,286 satır, 276 maç, 14,161 FE grubu"** ve maç sonrası etkisi **-9.2455**; 13. adımın sonunda **"214 seyircili maçta sayı var, ... 0 skor uyuşmazlığı"**, 14. adımda permütasyon p değerleri **0.0005**.
