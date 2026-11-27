@@ -13,6 +13,7 @@ Galatasaray, Başakşehir, Kasımpaşa), Ağustos 2020 – Ocak 2025, 425 iç sa
 - Ek analizler: [reports/EXTENSIONS_RAPORU.md](reports/EXTENSIONS_RAPORU.md), araç sayısı [reports/ARAC_SAYISI_RAPORU.md](reports/ARAC_SAYISI_RAPORU.md)
 - Makine öğrenmesi: [ML_RAPORU.md](reports/ML_RAPORU.md) (LightGBM + SHAP), [ML_KARSILASTIRMA.md](reports/ML_KARSILASTIRMA.md) (Ridge / Random Forest / LightGBM), [ML_SINIFLANDIRMA.md](reports/ML_SINIFLANDIRMA.md) (anormal yavaşlama, hata analizi), [ML_AYAR_ARAMASI.md](reports/ML_AYAR_ARAMASI.md) (ayar araması)
 - Konser ve yol kapama ekleri: [KONSER_RAPORU.md](reports/KONSER_RAPORU.md) (stadyum çevresindeki konserler), [KAPAMA_RAPORU.md](reports/KAPAMA_RAPORU.md) (İBB UYM yol kapama duyuruları)
+- Raylı sistem eki: [RAYLI_RAPORU.md](reports/RAYLI_RAPORU.md) (maç günü stadyuma yakın metro, Marmaray, tramvay istasyonlarında yolcu artışı)
 - Literatür (APA): [docs/LITERATUR.md](docs/LITERATUR.md)
 
 ⚠️ Repo'yu OneDrive/Google Drive ile senkronize olan bir klasöre koymayın.
@@ -65,15 +66,16 @@ Proje kökünde, `.venv` açıkken:
 | 19 | `python src/model_vehicles.py` | Merve | `model_vehicles_*.csv`, `reports/ARAC_SAYISI_RAPORU.md` (H1 modeli, sonuç: araç sayısı) |
 | 20 | `python src/model_concerts.py` (hızlı deneme: `--skip-ml`) | Merve | `konser_*.csv`, `reports/KONSER_RAPORU.md` (stadyumların yakınındaki konserler: konserin kendi etkisi, H1 sonucunun konserlere karşı sağlamlığı, LightGBM + konser bilgisi, aynı akşam maç + konser vaka incelemesi; konser listesi `data/external/concerts_setlistfm_2021_2025.csv` anlık görüntüsünden) |
 | 21 | `python src/model_closures.py` (duyuruları yeniden indirmek isterseniz önce `python src/collect_uym.py`) | Merve | `kapama_*.csv`, `reports/KAPAMA_RAPORU.md` (İBB UYM yol kapama duyuruları: maç günü kapamaları ve zamanlaması, events.csv'de olmayan futbol günleri, H1 sonucunun maç dışı kapamalara karşı sağlamlığı; duyurular `data/external/uym_duyurular_2020_2025.csv` anlık görüntüsünden) |
-| 22 | `python src/make_dashboard.py` | Merve | `reports/dashboard/index.html` (etkileşimli sonuç gezgini; tarayıcıda açılır) |
-| 23 | `python -m unittest discover -s tests -v` | ikisi | otomatik kontroller (64 test) |
+| 22 | `python src/model_rail.py` (istasyon verisini yeniden indirmek isterseniz önce `python src/collect_rail.py`) | Merve | `rail_*.csv`, `reports/RAYLI_RAPORU.md` (İBB istasyon bazlı günlük yolcu verisi: maç günü stadyuma yakın istasyonlara giren yolcu, maçtan önceki ve sonraki günlerle olay çalışması, seyircinin ne kadarının raylı sistemle döndüğü; veri `data/external/rail_istasyon_gunluk_2021_2025.csv` anlık görüntüsünden) |
+| 23 | `python src/make_dashboard.py` | Merve | `reports/dashboard/index.html` (etkileşimli sonuç gezgini; tarayıcıda açılır) |
+| 24 | `python -m unittest discover -s tests -v` | ikisi | otomatik kontroller (71 test) |
 
-**Hepsini tek komutla:** `python src/run_all.py` hücrelerden başlayarak (1, 2 ve 4-9 ile 12 ve 14-23. adımlar) zinciri sırayla çalıştırır; bir adım hata verirse durur ve `--from N` ile kaldığı yerden devam eder (`--list` adımları gösterir). Maç listesi, takvim, etkinlik ve seyirci verisi hücrelere bağlı olmadığı için bu komut onları yeniden toplamaz.
+**Hepsini tek komutla:** `python src/run_all.py` hücrelerden başlayarak (1, 2 ve 4-9 ile 12 ve 14-24. adımlar) zinciri sırayla çalıştırır; bir adım hata verirse durur ve `--from N` ile kaldığı yerden devam eder (`--list` adımları gösterir). Maç listesi, takvim, etkinlik ve seyirci verisi hücrelere bağlı olmadığı için bu komut onları yeniden toplamaz.
 
 > **Düzeltme (27.11.2026):** Beşiktaş stadyumunun boylamı yanlış girilmişti (29,0073 yerine 28,99417; nokta ~1,1 km doğuda, verisi olmayan `sxk9kn` hücresine düşüyordu). Koordinat 5 dosyada düzeltildi, `tests/test_stadiums.py` bunu kontrol ediyor ve bütün zincir yeniden çalıştırıldı. Önce/sonra karşılaştırması: `python src/compare_runs.py --old <eski data/processed yedeği>` → [reports/DUZELTME_KARSILASTIRMA.md](reports/DUZELTME_KARSILASTIRMA.md).
 
 Beklenen kontrol çıktıları (düzeltmeden sonra): 6. adımın sonunda **"295 maç, H1 ana örneklem (overlap=0): 283 maç"**, 8. adımın sonunda
-**"q < 0.05 olan keşifsel test: 15 / 24"**, 12. adımın sonunda **"Model tablosu: 82,389 satır, 276 maç, 14,543 FE grubu"** ve maç sonrası etkisi **-10.5203** (düzeltmeden önce 80,286 satır, 14,161 grup, -9.2455); 13. adımın sonunda **"214 seyircili maçta sayı var, ... 0 skor uyuşmazlığı"**, 14. adımda permütasyon p değerleri **0.0005**; 20. ve 21. adımlarda **"M1_main, model_h1_results.csv ile en büyük fark: ... (AYNI)"**.
+**"q < 0.05 olan keşifsel test: 15 / 24"**, 12. adımın sonunda **"Model tablosu: 82,389 satır, 276 maç, 14,543 FE grubu"** ve maç sonrası etkisi **-10.5203** (düzeltmeden önce 80,286 satır, 14,161 grup, -9.2455); 13. adımın sonunda **"214 seyircili maçta sayı var, ... 0 skor uyuşmazlığı"**, 14. adımda permütasyon p değerleri **0.0005**; 20. ve 21. adımlarda **"M1_main, model_h1_results.csv ile en büyük fark: ... (AYNI)"**; 22. adımda **"seyircili maç: 195"** ve GS Seyrantepe için **16554.5543** fazladan giriş (KAS satırında `adj_p_holm` **0.1475**).
 
 ## Hangi tabloyu ne için kullanırım?
 | Dosya | Bir satır | Ne için |
@@ -86,6 +88,7 @@ Beklenen kontrol çıktıları (düzeltmeden sonra): 6. adımın sonunda **"295 
 | `data/processed/model_h1_event_study.csv` | stadyum × göreli saat | Saat saat regresyon etkisi |
 | `data/processed/konser_h1_saglamlik.csv`, `kapama_h1_saglamlik.csv` | senaryo × pencere | H1'in konserlere ve yol kapamalarına karşı sağlamlığı |
 | `data/processed/kapama_duyurular.csv` | UYM duyurusu | Kategori, yakın stadyumlar, bağlandığı maç ve maça göre zamanı |
+| `data/processed/rail_mac_etkileri.csv` | maç × istasyon grubu × gün | Maç günü (ve ±3 gün) istasyona giriş, kontrol günü medyanı, fark |
 
 Ayrıntılı sütun açıklamaları: [docs/data_dictionary.md](docs/data_dictionary.md).
 
@@ -98,6 +101,7 @@ Ayrıntılı sütun açıklamaları: [docs/data_dictionary.md](docs/data_diction
 - Seyirci sayıları: Wikipedia kulüp sezon sayfaları (`data/external/attendance_wikipedia_2021_2025.csv`)
 - Konserler: setlist.fm (`data/external/concerts_setlistfm_2021_2025.csv`, 27.11.2026'da okundu)
 - Yol kapama duyuruları: İBB Açık Veri Portalı, "Ulaşım Yönetim Merkezi Trafik Duyuruları Verisi" (`data/external/uym_duyurular_2020_2025.csv`, 27.11.2026'da okundu; yeniden indirmek: `python src/collect_uym.py`)
+- Raylı sistem yolcu sayıları: İBB Açık Veri Portalı, "Raylı Sistemler İstasyon Bazlı Yolcu ve Yolculuk Sayıları" (günlük, 2021-2025; `data/external/rail_istasyon_gunluk_2021_2025.csv`, `python src/collect_rail.py` ile indirildi)
 
 ## AI kullanımı
 Bu projede Claude (Merve) ve ChatGPT/Codex (Emre) kullanıldı. Hangi dosyada ne için kullanıldığı ve nasıl
