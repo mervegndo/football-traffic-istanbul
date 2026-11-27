@@ -60,6 +60,11 @@ STEPS = [
     ("Konser eki", ["src/model_concerts.py"], "10-30 dk", "konser_*.csv, KONSER_RAPORU.md"),
     ("Yol kapama eki (İBB UYM)", ["src/model_closures.py"], "1-3 dk", "kapama_*.csv, KAPAMA_RAPORU.md"),
     ("Raylı sistem eki (İBB istasyon yolcu)", ["src/model_rail.py"], "<1 dk", "rail_*.csv, RAYLI_RAPORU.md"),
+    ("Yöntem karşılaştırması (kontrol günü / M1 / ML)", ["src/model_triangulation.py"], "1-3 dk",
+     "triang_*.csv, YONTEM_KARSILASTIRMA.md"),
+    ("Maç profili kümeleme", ["src/ml_cluster.py"], "1-3 dk", "kume_*.csv, ML_KUMELEME.md"),
+    ("Conformal tahmin aralıkları", ["src/ml_conformal.py"], "<1 dk", "conformal_*.csv, CONFORMAL_ARALIKLAR.md"),
+    ("Güç analizi (KAS, IBFK)", ["src/model_power.py"], "<1 dk", "guc_*.csv, GUC_ANALIZI.md"),
     ("Etkileşimli pano", ["src/make_dashboard.py"], "<1 dk", "reports/dashboard/index.html"),
     ("Otomatik testler", ["-m", "unittest", "discover", "-s", "tests"], "<1 dk", "hepsi OK olmalı"),
 ]

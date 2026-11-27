@@ -14,6 +14,7 @@ Galatasaray, Başakşehir, Kasımpaşa), Ağustos 2020 – Ocak 2025, 425 iç sa
 - Makine öğrenmesi: [ML_RAPORU.md](reports/ML_RAPORU.md) (LightGBM + SHAP), [ML_KARSILASTIRMA.md](reports/ML_KARSILASTIRMA.md) (Ridge / Random Forest / LightGBM), [ML_SINIFLANDIRMA.md](reports/ML_SINIFLANDIRMA.md) (anormal yavaşlama, hata analizi), [ML_AYAR_ARAMASI.md](reports/ML_AYAR_ARAMASI.md) (ayar araması)
 - Konser ve yol kapama ekleri: [KONSER_RAPORU.md](reports/KONSER_RAPORU.md) (stadyum çevresindeki konserler), [KAPAMA_RAPORU.md](reports/KAPAMA_RAPORU.md) (İBB UYM yol kapama duyuruları)
 - Raylı sistem eki: [RAYLI_RAPORU.md](reports/RAYLI_RAPORU.md) (maç günü stadyuma yakın metro, Marmaray, tramvay istasyonlarında yolcu artışı)
+- Veri bilimi ekleri: [YONTEM_KARSILASTIRMA.md](reports/YONTEM_KARSILASTIRMA.md) (aynı etki üç yöntemle), [ML_KUMELEME.md](reports/ML_KUMELEME.md) (maç tipleri, k-ortalamalar), [CONFORMAL_ARALIKLAR.md](reports/CONFORMAL_ARALIKLAR.md) (tahmin aralıkları), [GUC_ANALIZI.md](reports/GUC_ANALIZI.md) (KAS ve IBFK için güç analizi)
 - Literatür (APA): [docs/LITERATUR.md](docs/LITERATUR.md)
 
 ⚠️ Repo'yu OneDrive/Google Drive ile senkronize olan bir klasöre koymayın.
@@ -67,15 +68,19 @@ Proje kökünde, `.venv` açıkken:
 | 20 | `python src/model_concerts.py` (hızlı deneme: `--skip-ml`) | Merve | `konser_*.csv`, `reports/KONSER_RAPORU.md` (stadyumların yakınındaki konserler: konserin kendi etkisi, H1 sonucunun konserlere karşı sağlamlığı, LightGBM + konser bilgisi, aynı akşam maç + konser vaka incelemesi; konser listesi `data/external/concerts_setlistfm_2021_2025.csv` anlık görüntüsünden) |
 | 21 | `python src/model_closures.py` (duyuruları yeniden indirmek isterseniz önce `python src/collect_uym.py`) | Merve | `kapama_*.csv`, `reports/KAPAMA_RAPORU.md` (İBB UYM yol kapama duyuruları: maç günü kapamaları ve zamanlaması, events.csv'de olmayan futbol günleri, H1 sonucunun maç dışı kapamalara karşı sağlamlığı; duyurular `data/external/uym_duyurular_2020_2025.csv` anlık görüntüsünden) |
 | 22 | `python src/model_rail.py` (istasyon verisini yeniden indirmek isterseniz önce `python src/collect_rail.py`) | Merve | `rail_*.csv`, `reports/RAYLI_RAPORU.md` (İBB istasyon bazlı günlük yolcu verisi: maç günü stadyuma yakın istasyonlara giren yolcu, maçtan önceki ve sonraki günlerle olay çalışması, seyircinin ne kadarının raylı sistemle döndüğü; veri `data/external/rail_istasyon_gunluk_2021_2025.csv` anlık görüntüsünden) |
-| 23 | `python src/make_dashboard.py` | Merve | `reports/dashboard/index.html` (etkileşimli sonuç gezgini; tarayıcıda açılır) |
-| 24 | `python -m unittest discover -s tests -v` | ikisi | otomatik kontroller (71 test) |
+| 23 | `python src/model_triangulation.py` | Merve | `triang_*.csv`, `reports/YONTEM_KARSILASTIRMA.md` (aynı maç etkisi üç yöntemle: kontrol günleri, panel model M1, maç bilgisi olmayan LightGBM'in "maç olmasaydı" tahmini; ortak maç örneklemi, maç başına uyum, ML plasebo kontrolü) |
+| 24 | `python src/ml_cluster.py` | Merve | `kume_*.csv`, `reports/ML_KUMELEME.md` (maçların saatlik hız eğrisine göre k-ortalamalar kümelemesi, k seçimi, Ward ve bootstrap kararlılığı, kümenin maç öncesi bilgiyle tahmini) |
+| 25 | `python src/ml_conformal.py` | Merve | `conformal_*.csv`, `reports/CONFORMAL_ARALIKLAR.md` (LightGBM tahminlerine bölünmüş ve Mondrian conformal aralıklar; test yılında kapsama ve genişlik) |
+| 26 | `python src/model_power.py` | Merve | `guc_*.csv`, `reports/GUC_ANALIZI.md` (minimum saptanabilir etki: panel model SE'si ve Wilcoxon simülasyonu; seyirci sayısından beklenen etki) |
+| 27 | `python src/make_dashboard.py` | Merve | `reports/dashboard/index.html` (etkileşimli sonuç gezgini; tarayıcıda açılır) |
+| 28 | `python -m unittest discover -s tests -v` | ikisi | otomatik kontroller (84 test) |
 
-**Hepsini tek komutla:** `python src/run_all.py` hücrelerden başlayarak (1, 2 ve 4-9 ile 12 ve 14-24. adımlar) zinciri sırayla çalıştırır; bir adım hata verirse durur ve `--from N` ile kaldığı yerden devam eder (`--list` adımları gösterir). Maç listesi, takvim, etkinlik ve seyirci verisi hücrelere bağlı olmadığı için bu komut onları yeniden toplamaz.
+**Hepsini tek komutla:** `python src/run_all.py` hücrelerden başlayarak (1, 2 ve 4-9 ile 12 ve 14-28. adımlar) zinciri sırayla çalıştırır; bir adım hata verirse durur ve `--from N` ile kaldığı yerden devam eder (`--list` adımları gösterir). Maç listesi, takvim, etkinlik ve seyirci verisi hücrelere bağlı olmadığı için bu komut onları yeniden toplamaz.
 
 > **Düzeltme (27.11.2026):** Beşiktaş stadyumunun boylamı yanlış girilmişti (29,0073 yerine 28,99417; nokta ~1,1 km doğuda, verisi olmayan `sxk9kn` hücresine düşüyordu). Koordinat 5 dosyada düzeltildi, `tests/test_stadiums.py` bunu kontrol ediyor ve bütün zincir yeniden çalıştırıldı. Önce/sonra karşılaştırması: `python src/compare_runs.py --old <eski data/processed yedeği>` → [reports/DUZELTME_KARSILASTIRMA.md](reports/DUZELTME_KARSILASTIRMA.md).
 
 Beklenen kontrol çıktıları (düzeltmeden sonra): 6. adımın sonunda **"295 maç, H1 ana örneklem (overlap=0): 283 maç"**, 8. adımın sonunda
-**"q < 0.05 olan keşifsel test: 15 / 24"**, 12. adımın sonunda **"Model tablosu: 82,389 satır, 276 maç, 14,543 FE grubu"** ve maç sonrası etkisi **-10.5203** (düzeltmeden önce 80,286 satır, 14,161 grup, -9.2455); 13. adımın sonunda **"214 seyircili maçta sayı var, ... 0 skor uyuşmazlığı"**, 14. adımda permütasyon p değerleri **0.0005**; 20. ve 21. adımlarda **"M1_main, model_h1_results.csv ile en büyük fark: ... (AYNI)"**; 22. adımda **"seyircili maç: 195"** ve GS Seyrantepe için **16554.5543** fazladan giriş (KAS satırında `adj_p_holm` **0.1475**).
+**"q < 0.05 olan keşifsel test: 15 / 24"**, 12. adımın sonunda **"Model tablosu: 82,389 satır, 276 maç, 14,543 FE grubu"** ve maç sonrası etkisi **-10.5203** (düzeltmeden önce 80,286 satır, 14,161 grup, -9.2455); 13. adımın sonunda **"214 seyircili maçta sayı var, ... 0 skor uyuşmazlığı"**, 14. adımda permütasyon p değerleri **0.0005**; 20. ve 21. adımlarda **"M1_main, model_h1_results.csv ile en büyük fark: ... (AYNI)"**; 22. adımda **"seyircili maç: 195"** ve GS Seyrantepe için **16554.5543** fazladan giriş (KAS satırında `adj_p_holm` **0.1475**); 23. adımda **"ortak örneklem: 130 maç"** ve maç sonrası satırında **-14.4239 -14.7430 -14.9009**; 24. adımda **"251 maç"** ve lojistik regresyon doğruluğu **0.7956**; 25. adımda "Mondrian, maç bilgisi var" satırında maç sonrası kapsama **0.9135**; 26. adımda KAS maç sonrası MDE **2.390**.
 
 ## Hangi tabloyu ne için kullanırım?
 | Dosya | Bir satır | Ne için |
@@ -89,6 +94,10 @@ Beklenen kontrol çıktıları (düzeltmeden sonra): 6. adımın sonunda **"295 
 | `data/processed/konser_h1_saglamlik.csv`, `kapama_h1_saglamlik.csv` | senaryo × pencere | H1'in konserlere ve yol kapamalarına karşı sağlamlığı |
 | `data/processed/kapama_duyurular.csv` | UYM duyurusu | Kategori, yakın stadyumlar, bağlandığı maç ve maça göre zamanı |
 | `data/processed/rail_mac_etkileri.csv` | maç × istasyon grubu × gün | Maç günü (ve ±3 gün) istasyona giriş, kontrol günü medyanı, fark |
+| `data/processed/triang_mac.csv` | maç × pencere | Aynı maçın kontrol günü (A) ve ML (C) etkisi |
+| `data/processed/kume_maclar.csv` | maç | Maç tipi (küme) ve maç bilgileri |
+| `data/processed/conformal_kapsama.csv` | yöntem × güven düzeyi × grup | Tahmin aralığının kapsaması ve genişliği |
+| `data/processed/guc_panel.csv`, `guc_tasarim.csv` | stadyum (grup) × pencere | Etki, güven aralığı, minimum saptanabilir etki |
 
 Ayrıntılı sütun açıklamaları: [docs/data_dictionary.md](docs/data_dictionary.md).
 
