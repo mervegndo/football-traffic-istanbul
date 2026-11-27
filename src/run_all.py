@@ -16,6 +16,8 @@ Neden?
 Hangi adımlar YOK ve neden?
   - collect_fixtures, collect_calendar, collect_calendar_faz2, collect_events, collect_attendance:
     maç listesi, takvim, etkinlikler ve seyirci sayıları hücrelere bağlı değil; değişmiyorlar.
+  - collect_uym, collect_rail: İBB'den yeniden indirir; analiz data/external altındaki sabit dosyaları
+    (anlık görüntü) okur. İstenirse elle çalıştırılır, sadece farkı gösterir.
   - collect_weather: Open-Meteo verisi 9-25 km çözünürlükte; Beşiktaş noktası 1,1 km kaydı, aynı ızgara
     hücresinde kalıyor. Yeniden indirmek ise diğer stadyumların hava verisini de (sağlayıcı tarafındaki
     güncellemeler yüzünden) değiştirebilir ve önce/sonra karşılaştırmasını bulandırır. İstenirse
@@ -57,6 +59,7 @@ STEPS = [
     ("Araç sayısı modeli", ["src/model_vehicles.py"], "1-3 dk", "model_vehicles_*.csv, ARAC_SAYISI_RAPORU.md"),
     ("Konser eki", ["src/model_concerts.py"], "10-30 dk", "konser_*.csv, KONSER_RAPORU.md"),
     ("Yol kapama eki (İBB UYM)", ["src/model_closures.py"], "1-3 dk", "kapama_*.csv, KAPAMA_RAPORU.md"),
+    ("Raylı sistem eki (İBB istasyon yolcu)", ["src/model_rail.py"], "<1 dk", "rail_*.csv, RAYLI_RAPORU.md"),
     ("Etkileşimli pano", ["src/make_dashboard.py"], "<1 dk", "reports/dashboard/index.html"),
     ("Otomatik testler", ["-m", "unittest", "discover", "-s", "tests"], "<1 dk", "hepsi OK olmalı"),
 ]
